@@ -1,0 +1,33 @@
+#pragma once
+#include <stdint.h>
+void d33_fixed_glDisableClientState(int32_t a0);
+void d33_fixed_glEnableClientState(int32_t a0);
+void d33_fixed_glLoadIdentity(void);
+void d33_fixed_glMatrixMode(int32_t a0);
+void d33_fixed_glOrtho(double a0,double a1,double a2,double a3,double a4,double a5);
+void d33_fixed_glTexEnvi(int32_t a0,int32_t a1,int32_t a2);
+void d33_fixed_glTranslatef(float a0,float a1,float a2);
+void d33_fixed_glBindTexture(int32_t a0,int32_t a1);
+void d33_fixed_glBlendFunc(int32_t a0,int32_t a1);
+void d33_fixed_glClear(int32_t a0);
+void d33_fixed_glClearColor(float a0,float a1,float a2,float a3);
+void d33_fixed_glDepthMask(int8_t a0);
+void d33_fixed_glDisable(int32_t a0);
+void d33_fixed_glEnable(int32_t a0);
+void d33_fixed_glFinish(void);
+void d33_fixed_glFlush(void);
+int32_t d33_fixed_glGetError(void);
+void d33_fixed_glReadBuffer(int32_t a0);
+void d33_fixed_glTexParameteri(int32_t a0,int32_t a1,int32_t a2);
+void d33_fixed_glViewport(int32_t a0,int32_t a1,int32_t a2,int32_t a3);
+void d33_fixed_glActiveTexture(int32_t a0);
+void d33_fixed_glBlendFuncSeparate(int32_t a0,int32_t a1,int32_t a2,int32_t a3);
+int32_t d33_fixed_gen_texture(void);
+void d33_fixed_delete_texture(int32_t texture);
+int32_t d33_fixed_get_int(int32_t name);
+void *d33_fixed_get_string(int32_t name);
+int32_t d33_fixed_pointer(int32_t slot,int32_t size,int32_t type,int32_t stride,void *a,int32_t n);
+int32_t d33_fixed_draw(int32_t mode,int32_t first,int32_t count);
+void d33_fixed_tex_image(int32_t target,int32_t level,int32_t internal,int32_t w,int32_t h,int32_t border,int32_t format,int32_t type,void *p);
+void d33_fixed_tex_sub(int32_t target,int32_t level,int32_t x,int32_t y,int32_t w,int32_t h,int32_t format,int32_t type,void *p);
+int d33_fixed_draw_count(void);
