@@ -1,49 +1,144 @@
-# BALRUM - PS Vita local builder
+# BALRUM — PS Vita V1.0
 
-Digital33 Studios - unofficial port of Balcony Team's Balrum.
+An unofficial PlayStation Vita port of Balcony Team's BALRUM, developed by **Digital33 Studios**.
 
-This source-only kit is a local build recipe, not a game download. It contains no original game JAR, original game resource files, precompiled Vita executable, VPK, generated game C source, or personal saves. It requires a compatible, legally obtained Balrum 1.7 installation. The validated input is the GOG JAR with SHA256 recorded in the builder. Other releases have not been verified.
+This port requires a legally obtained copy of BALRUM 1.7. Original game files and compiled game executables are not included.
 
-## Prerequisites
+## Features
 
+- Native PS Vita gameplay.
+- Optimized rendering and performance.
+- Eight-direction movement using the right analog stick.
+- Left analog stick cursor control and touchscreen support.
+- Dedicated controller shortcuts.
+- Original gameplay, graphics, music and sound effects.
+- Save, load, quicksave and quickload support.
+- Custom PS Vita LiveArea artwork.
+
+## Requirements
+
+### PC
+
+- BALRUM 1.7 (GOG version verified).
 - Windows with WSL (Ubuntu).
-- Python 3, JDK 21, Apache Maven 3.9.x available on Windows PATH.
-- VitaSDK at /usr/local/vitasdk in WSL, with vitaGL, vitaShark, SceShaccCgExt, libvorbis, libogg, libpng, zlib, mathneon, taiHEN and the Vita system import stubs installed. The validated compiler was arm-vita-eabi-gcc 15.2.0.
-- WSL Python 3, CMake, patch, tar and the usual native build tools.
-- Internet access for Maven and the pinned upstream dependency downloads, or supply the exact verified archives and a populated Maven cache. No game downloads are performed.
-- Several GB of free PC disk space for local generated sources and build outputs. Use a new output folder with no spaces.
+- Python 3.
+- Java JDK 21.
+- Apache Maven 3.9.x.
+- VitaSDK installed at `/usr/local/vitasdk` within WSL.
+- Required VitaSDK libraries: vitaGL, vitaShark, SceShaccCgExt, libvorbis, libogg, libpng, zlib, mathneon, taiHEN and Vita system import stubs.
+- Python 3, CMake, patch, tar and native build tools within WSL.
+- Internet connection for development dependencies.
+- Several gigabytes of available disk space.
 
-## Build and install
+### PS Vita
 
-Run Build_Balrum_Vita.bat, enter the original PC installation directory and a new output folder, and allow the local build to complete. Or use:
+- Homebrew-enabled PlayStation Vita.
+- VitaShell.
+- `libshacccg.suprx` installed at `ur0:data/libshacccg.suprx`.
+- At least 600 MB of available storage.
+
+## Installation
+
+### 1. Build the game
+
+Download and extract the latest release.
+
+Run `Build_Balrum_Vita.bat` and enter:
+
+- The directory containing your original BALRUM installation.
+- A new output directory without spaces in its path.
+
+Alternatively, run the following command:
 
 ```powershell
 python Build_Balrum_Vita.py "C:\GOG Games\Balrum" "C:\BalrumVita"
 ```
 
-The script validates the original JAR and all required resources, prepares the original assets and converts 92 maps, regenerates the save schema, patches the user-owned Java bytecode locally, compiles the native sources with TeaVM, applies the tested native runtime patches and controller layout, builds the native executable, and generates a VPK with the supplied custom LiveArea artwork.
+The builder prepares the required game data, converts the maps into a Vita-compatible format and generates the VPK.
 
-If successful, the output contains:
+### 2. Install the VPK
 
-- BALRUM.vpk - generated locally; install using VitaShell.
-- Balrum/ - copy this folder to ux0:data/; the result must be ux0:data/Balrum/files/ and ux0:data/Balrum/data-ready-v1.
-- work/ - private generated source, JARs and objects; do not upload or distribute.
-- BUILD_COMPLETE.txt - success marker.
+Once the build completes, transfer the generated `BALRUM.vpk` to your Vita and install it using VitaShell.
 
-Vita requirements: homebrew-enabled Vita with VitaShell and libshacccg.suprx at ur0:data/libshacccg.suprx. Back up saves/config before installation. Existing prepared data can be reused if it matches this version. See CONTROLS.md for the revised layout.
+### 3. Transfer the game data
 
-## Optional dependency arguments
+Copy the generated `Balrum` folder to `ux0:data/`.
 
-Run python Build_Balrum_Vita.py --help. The builder accepts a Maven cache, Maven executable, a directory of hash-verified upstream archives, or an existing matching OpenAL Vita installation. The preinstalled SDK and dependencies are not bundled. The clean, independently provisioned toolchain path still needs verification.
+Your directory structure should look like this:
 
-## Distribution status
+```
+ux0:data/
+└── Balrum/
+    ├── files/
+    └── data-ready-v1
+```
 
-Local builder candidate; no publication has occurred. Original game binaries and asset payloads are excluded. Patch scripts necessarily refer to original class/field names, selected generated-code matching patterns, and resource metadata; the rights review of those patches and port configuration/branding is not complete. The original Balrum EULA restricts extracting code and game content. The source-only architecture is not a legal clearance determination. Obtain any necessary permissions and complete license review before distribution. Third-party license inventory is incomplete. Do not distribute the generated VPK, prepared game data or intermediate build outputs.
+Launch BALRUM from the LiveArea.
 
-The previous revised controls passed physical Vita testing. The complete source-only launcher has successfully generated a VPK and prepared data using the existing local SDK, Maven cache and OpenAL prefix. Its executable is byte-identical to the freshly compiled production executable that booted in Vita3K. A separate diagnostic build using the same regenerated runtime passed menu-label, Continue, movement and quickload checks. A fresh OpenAL source build also succeeded. Fresh-PC dependency installation and physical testing of the newly generated VPK remain unverified. See BUILD_VALIDATION.md.
+## Controls
 
-## Custom LiveArea artwork
+| Action | PS Vita Control |
+|---|---|
+| Movement | Right analog stick (8 directions) |
+| Mouse cursor | Left analog stick |
+| Left click | Cross |
+| Right click | Circle |
+| Middle click | Square |
+| Escape / Pause | Triangle |
+| Confirm | Start |
+| Inventory | L + D-pad Down |
+| Journal | L + D-pad Right |
+| Spellbook | L + D-pad Left |
+| Character | L + D-pad Up |
+| Building | L + Right Stick Down |
+| Map | L + Right Stick Up |
+| Known Recipes | L + Right Stick Right |
+| Combine | L + Right Stick Left |
+| Quicksave | L + Start |
+| Quickload | L + Select |
+| Take All | L + Cross |
+| Zoom In | D-pad Up (tap) |
+| Zoom Out | D-pad Down (tap) |
+| Scroll | D-pad Up / Down (hold) |
+| Next Inventory Tab | L (tap) |
+| Next Action Bar | R (tap) |
+| Drag and Drop | Cross + Left Stick |
+| Direct Interaction | Front Touchscreen |
+| Text Entry | L + R |
 
-The builder packages the supplied five-file LiveAreaDesigner artwork set unchanged, including its AD0 launch frame and boot picture. The artwork is provided by Digital33 Studios for this local staging task; its independent ownership and redistribution rights have not been verified. Review those rights before publishing.
+## Updating
 
-The latest controller revision adds eight-direction right-stick movement and retains single-direction L+right-stick shortcuts. Host tests and isolated emulator checks passed; the physical test of the diagonal update is pending. See CONTROLS.md and BUILD_VALIDATION.md.
+Back up your saves and configuration before installing an update.
+
+Existing compatible game data does not need to be converted again unless otherwise specified.
+
+## Troubleshooting
+
+- Ensure you are using the supported BALRUM 1.7 installation.
+- Verify that all required development dependencies are installed.
+- Ensure the output directory does not already exist or contain spaces.
+- Check that the prepared game data is located at `ux0:data/Balrum/`.
+- Confirm that `libshacccg.suprx` is installed correctly.
+
+For additional build options, run:
+
+```powershell
+python Build_Balrum_Vita.py --help
+```
+
+## Credits
+
+- **Balcony Team** — Original game, artwork, music and game design.
+- **Digital33 Studios** — PS Vita port, platform adaptations, performance optimizations, controls and conversion utilities.
+- **Rinnegatamante** — vitaGL.
+- **TeaVM, VitaSDK and OpenAL Soft contributors** — Development tools and libraries.
+
+## Disclaimer
+
+This is an unofficial fan-made port and is not affiliated with or endorsed by the original developers.
+
+All original BALRUM content remains the property of its respective copyright holders. Users must supply their own legally obtained copy of the game.
+
+Do not redistribute generated VPKs, original game data or intermediate game build files.
+
+See `COPYRIGHT.md` and `THIRD_PARTY_LICENSES.md` for additional information.
