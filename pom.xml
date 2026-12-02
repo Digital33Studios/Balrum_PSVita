@@ -1,0 +1,6 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+<modelVersion>4.0.0</modelVersion><groupId>digital33</groupId><artifactId>balrum-vita</artifactId><version>0.1.0</version>
+<properties><maven.compiler.release>8</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><entry>digital33.Probe</entry><game.jar>${project.basedir}/build/Balrum-save-schema.jar</game.jar><out>smoke-c</out></properties>
+<dependencies><dependency><groupId>org.teavm</groupId><artifactId>teavm-classlib</artifactId><version>0.17.0</version></dependency><dependency><groupId>local</groupId><artifactId>balrum</artifactId><version>1</version><scope>system</scope><systemPath>${game.jar}</systemPath></dependency><dependency><groupId>net.sf.kxml</groupId><artifactId>kxml2</artifactId><version>2.3.0</version></dependency></dependencies>
+<build><plugins><plugin><groupId>org.teavm</groupId><artifactId>teavm-maven-plugin</artifactId><version>0.17.0</version><configuration><mainClass>${entry}</mainClass><targetType>C</targetType><targetDirectory>${project.basedir}/build/${out}</targetDirectory><optimizationLevel>SIMPLE</optimizationLevel></configuration></plugin></plugins></build>
+</project>

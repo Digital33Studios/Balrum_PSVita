@@ -1,293 +1,49 @@
-# BALRUM — PS Vita Port
+# BALRUM - PS Vita local builder
 
-**Developed by Balcony Team**  
-**PS Vita Port by Digital33 Studios**
+Digital33 Studios - unofficial port of Balcony Team's Balrum.
 
-## About
+This source-only kit is a local build recipe, not a game download. It contains no original game JAR, original game resource files, precompiled Vita executable, VPK, generated game C source, or personal saves. It requires a compatible, legally obtained Balrum 1.7 installation. The validated input is the GOG JAR with SHA256 recorded in the builder. Other releases have not been verified.
 
-BALRUM is an isometric, turn-based, open-world RPG featuring exploration, survival, crafting, farming, building, and tactical combat.
+## Prerequisites
 
-This project brings the original Balrum experience to the PlayStation Vita through a native ARM port utilizing TeaVM and vitaGL, preserving the original game mechanics, graphics, audio, world maps, and content.
+- Windows with WSL (Ubuntu).
+- Python 3, JDK 21, Apache Maven 3.9.x available on Windows PATH.
+- VitaSDK at /usr/local/vitasdk in WSL, with vitaGL, vitaShark, SceShaccCgExt, libvorbis, libogg, libpng, zlib, mathneon, taiHEN and the Vita system import stubs installed. The validated compiler was arm-vita-eabi-gcc 15.2.0.
+- WSL Python 3, CMake, patch, tar and the usual native build tools.
+- Internet access for Maven and the pinned upstream dependency downloads, or supply the exact verified archives and a populated Maven cache. No game downloads are performed.
+- Several GB of free PC disk space for local generated sources and build outputs. Use a new output folder with no spaces.
 
-## Requirements
+## Build and install
 
-### PlayStation Vita
+Run Build_Balrum_Vita.bat, enter the original PC installation directory and a new output folder, and allow the local build to complete. Or use:
 
-- A homebrew-enabled PS Vita or PS TV.
-- VitaShell.
-- `libshacccg.suprx` installed at `ur0:data/libshacccg.suprx`.
-- Approximately 600 MB of available storage, with additional space recommended for save games.
-
-### PC
-
-- A legally obtained, compatible copy of Balrum 1.7.
-- Python 3.
-- Java 11 or newer.
-
-The data preparation utility has been verified using the GOG release of Balrum 1.7. Other distributions have not been independently verified.
-
-## Installation
-
-### Step 1 — Install the VPK
-
-Transfer `BALRUM.vpk` to your PS Vita using VitaShell via USB or FTP.
-
-Navigate to the VPK and press Cross to install it.
-
-Do not launch the game until the required game data has been prepared and transferred.
-
-### Step 2 — Prepare the Game Data
-
-Extract the contents of the standalone release archive to a folder on your PC.
-
-The archive contains:
-
-```text
-BALRUM.vpk
-Prepare_Balrum_Data.bat
-Prepare_Balrum_Data.py
-manifest.json
-converter/
-README.txt
-CONTROLS.md
+```powershell
+python Build_Balrum_Vita.py "C:\GOG Games\Balrum" "C:\BalrumVita"
 ```
 
-Run:
+The script validates the original JAR and all required resources, prepares the original assets and converts 92 maps, regenerates the save schema, patches the user-owned Java bytecode locally, compiles the native sources with TeaVM, applies the tested native runtime patches and controller layout, builds the native executable, and generates a VPK with the supplied custom LiveArea artwork.
 
-```text
-Prepare_Balrum_Data.bat
-```
+If successful, the output contains:
 
-When prompted, enter the full path to your original Balrum installation.
+- BALRUM.vpk - generated locally; install using VitaShell.
+- Balrum/ - copy this folder to ux0:data/; the result must be ux0:data/Balrum/files/ and ux0:data/Balrum/data-ready-v1.
+- work/ - private generated source, JARs and objects; do not upload or distribute.
+- BUILD_COMPLETE.txt - success marker.
 
-For example:
+Vita requirements: homebrew-enabled Vita with VitaShell and libshacccg.suprx at ur0:data/libshacccg.suprx. Back up saves/config before installation. Existing prepared data can be reused if it matches this version. See CONTROLS.md for the revised layout.
 
-```text
-C:\GOG Games\Balrum
-```
+## Optional dependency arguments
 
-The selected directory must contain `Balrum.jar` and the original `files` directory.
+Run python Build_Balrum_Vita.py --help. The builder accepts a Maven cache, Maven executable, a directory of hash-verified upstream archives, or an existing matching OpenAL Vita installation. The preinstalled SDK and dependencies are not bundled. The clean, independently provisioned toolchain path still needs verification.
 
-The preparation utility will automatically:
+## Distribution status
 
-- Validate the original game resources.
-- Copy the required game data.
-- Convert all 92 original world maps into the Vita-compatible D33MAP format.
-- Verify the converted map contents.
-- Generate the required data completion marker.
+Local builder candidate; no publication has occurred. Original game binaries and asset payloads are excluded. Patch scripts necessarily refer to original class/field names, selected generated-code matching patterns, and resource metadata; the rights review of those patches and port configuration/branding is not complete. The original Balrum EULA restricts extracting code and game content. The source-only architecture is not a legal clearance determination. Obtain any necessary permissions and complete license review before distribution. Third-party license inventory is incomplete. Do not distribute the generated VPK, prepared game data or intermediate build outputs.
 
-Once completed, the utility will display a success message.
+The previous revised controls passed physical Vita testing. The complete source-only launcher has successfully generated a VPK and prepared data using the existing local SDK, Maven cache and OpenAL prefix. Its executable is byte-identical to the freshly compiled production executable that booted in Vita3K. A separate diagnostic build using the same regenerated runtime passed menu-label, Continue, movement and quickload checks. A fresh OpenAL source build also succeeded. Fresh-PC dependency installation and physical testing of the newly generated VPK remain unverified. See BUILD_VALIDATION.md.
 
-Your prepared game data will be located in:
+## Custom LiveArea artwork
 
-```text
-prepared\Balrum\
-```
+The builder packages the supplied five-file LiveAreaDesigner artwork set unchanged, including its AD0 launch frame and boot picture. The artwork is provided by Digital33 Studios for this local staging task; its independent ownership and redistribution rights have not been verified. Review those rights before publishing.
 
-### Step 3 — Transfer the Game Data
-
-Using VitaShell, transfer the prepared `Balrum` folder to:
-
-```text
-ux0:data/
-```
-
-Your final directory structure should resemble the following:
-
-```text
-ux0:
-└── data/
-    └── Balrum/
-        ├── data-ready-v1
-        └── files/
-            ├── cache/
-            ├── dialogs/
-            ├── icons/
-            ├── maps/
-            ├── sounds/
-            ├── textures/
-            └── xml/
-```
-
-Additional directories and configuration files will be created automatically by the game.
-
-**Important:** Ensure that you do not accidentally create a duplicate nested Balrum directory.
-
-Correct:
-
-```text
-ux0:data/Balrum/files/
-```
-
-Incorrect:
-
-```text
-ux0:data/Balrum/Balrum/files/
-```
-
-### Step 4 — Launch the Game
-
-Return to the PS Vita LiveArea and launch BALRUM.
-
-The initial launch may take longer while the game initializes its resources and generates the necessary caches.
-
-## Controls
-
-### Standard Controls
-
-| PS Vita | Action |
-|---|---|
-| Left Analog Stick | Move mouse cursor |
-| Right Analog Stick | Character movement |
-| Cross | Left mouse click |
-| Circle | Right mouse click |
-| Square | Middle mouse click |
-| Triangle | Escape / Pause |
-| Start | Confirm |
-| L (Tap) | Next inventory tab |
-| R (Tap) | Next action bar |
-| D-Pad Up (Tap) | Zoom in |
-| D-Pad Down (Tap) | Zoom out |
-| D-Pad Up (Hold) | Scroll up |
-| D-Pad Down (Hold) | Scroll down |
-| Front Touchscreen | Direct interaction |
-| Cross + Left Analog | Drag and drop |
-| L + R | On-screen keyboard when entering text |
-
-### Shortcut Controls
-
-Hold L while pressing the corresponding input.
-
-| Combination | Action |
-|---|---|
-| L + D-Pad Up | Character |
-| L + D-Pad Down | Inventory |
-| L + D-Pad Left | Spellbook |
-| L + D-Pad Right | Journal |
-| L + Right Analog Up | Map |
-| L + Right Analog Down | Building |
-| L + Right Analog Left | Combine |
-| L + Right Analog Right | Known recipes |
-| L + Cross | Take all |
-| L + Start | Quicksave |
-| L + Select | Load quicksave |
-
-The in-game **Options > Controls** menu displays the corresponding PS Vita bindings for supported keyboard actions.
-
-## D33MAP Conversion
-
-The original PC release of Balrum stores its world maps as GZIP-compressed, serialized Java objects using the `.obc` file extension.
-
-To support native map loading on the PS Vita, Digital33 Studios developed a custom binary map format known as **D33MAP**.
-
-The preparation utility converts the original map files:
-
-```text
-example.obc
-```
-
-Into:
-
-```text
-example.obc.d33map
-```
-
-The converted format preserves the original map dimensions, terrain, decorations, objects, NPC identifiers, container locations, and container item identifiers.
-
-All 92 original maps, containing approximately 2.58 million tiles, are converted and validated during the preparation process.
-
-Textures, audio, dialogue, and other required original game resources are copied without modification.
-
-## Updating the Game
-
-If you already have the standalone edition installed, you do not need to prepare or transfer the original game data again unless an update specifically requires it.
-
-Install the updated VPK over your existing installation.
-
-Your save games are stored separately from the application at:
-
-```text
-ux0:data/Balrum/files/saves/
-```
-
-Your game configuration is stored at:
-
-```text
-ux0:data/Balrum/config_new.xml
-```
-
-Backing up your save games and configuration before installing updates is recommended.
-
-## Troubleshooting
-
-### Missing Game Data
-
-Verify that the following directory and marker file exist:
-
-```text
-ux0:data/Balrum/files/
-ux0:data/Balrum/data-ready-v1
-```
-
-Make sure the entire prepared folder has been transferred.
-
-### Python or Java Not Recognized
-
-Ensure Python 3 and Java 11 or newer are installed and available through your system PATH.
-
-You can verify their installation by opening Command Prompt and running:
-
-```bash
-python --version
-java -version
-```
-
-### Resource Validation Failed
-
-The preparation utility validates resources against a known compatible Balrum 1.7 installation.
-
-Modified game resources, incomplete installations, or incompatible game versions may fail validation.
-
-Use a clean, compatible installation of the original game.
-
-### Game Fails to Launch
-
-Verify that `libshacccg.suprx` is installed correctly and that all required game data has been transferred.
-
-### Reporting Issues
-
-When reporting an issue, please include a description of the problem, your game version, and any available logs from:
-
-```text
-ux0:data/Balrum_Performance.log
-ux0:data/Balrum_Loading.log
-ux0:data/Balrum_Game_Runtime.log
-ux0:data/Balrum_Fatal_CallSites.log
-```
-
-## Credits
-
-- **Balcony Team** — Original game development, artwork, music, and content.
-- **Digital33 Studios** — PS Vita port, native runtime adaptation, optimization, controller integration, and D33MAP conversion.
-- **Rinnegatamante** — vitaGL.
-- **VitaSDK Contributors** — PS Vita homebrew development toolchain.
-- **TeaVM Contributors** — Java ahead-of-time compilation technology.
-
-## Disclaimer
-
-This is an unofficial PS Vita port of Balrum.
-
-The standalone release does not include the original PC game resource files. Users are required to obtain their own legally purchased copy of Balrum.
-
-All original game content and intellectual property remain the property of their respective copyright holders.
-
-This project is not affiliated with or endorsed by Balcony Team.
-
-Redistribution remains subject to the applicable rights and licenses of the original game and included software components.
-
-This read-me was generated using AI *It really helps get everything out and gets the point across!*
-
----
-
-**Digital33 Studios**  
-*Bringing games to the PlayStation Vita.*
+The latest controller revision adds eight-direction right-stick movement and retains single-direction L+right-stick shortcuts. Host tests and isolated emulator checks passed; the physical test of the diagonal update is pending. See CONTROLS.md and BUILD_VALIDATION.md.

@@ -1,0 +1,7175 @@
+{
+  "version": "1.7",
+  "files": {
+    "files/cache/gfx/armor_shieldkerek": {
+      "size": 131072,
+      "crc32": "865a44c0"
+    },
+    "files/cache/gfx/armor_shieldromai": {
+      "size": 262144,
+      "crc32": "f8214842"
+    },
+    "files/cache/gfx/armor_shieldromai_black": {
+      "size": 262144,
+      "crc32": "ec471e45"
+    },
+    "files/cache/gfx/armor_shieldromai_blue": {
+      "size": 262144,
+      "crc32": "eca29d7c"
+    },
+    "files/cache/gfx/armor_shieldromai_green": {
+      "size": 262144,
+      "crc32": "b6309480"
+    },
+    "files/cache/gfx/armor_shieldromai_red": {
+      "size": 262144,
+      "crc32": "5d2024fc"
+    },
+    "files/cache/gfx/armor_shieldtower": {
+      "size": 131072,
+      "crc32": "2285c72c"
+    },
+    "files/cache/gfx/armor_shieldtower_ghost": {
+      "size": 131072,
+      "crc32": "37f1e53b"
+    },
+    "files/cache/gfx/axe": {
+      "size": 32768,
+      "crc32": "01591d80"
+    },
+    "files/cache/gfx/balclogo": {
+      "size": 524288,
+      "crc32": "36d2cd36"
+    },
+    "files/cache/gfx/bear": {
+      "size": 1048576,
+      "crc32": "eb2a2aeb"
+    },
+    "files/cache/gfx/bearbig": {
+      "size": 2097152,
+      "crc32": "b03c426b"
+    },
+    "files/cache/gfx/beetleboss": {
+      "size": 2097152,
+      "crc32": "ac7cc800"
+    },
+    "files/cache/gfx/beka": {
+      "size": 1048576,
+      "crc32": "20795748"
+    },
+    "files/cache/gfx/bekabig": {
+      "size": 2097152,
+      "crc32": "111b7faa"
+    },
+    "files/cache/gfx/bennszulott_ferfi": {
+      "size": 524288,
+      "crc32": "1786e494"
+    },
+    "files/cache/gfx/bennszulott_gyerek": {
+      "size": 262144,
+      "crc32": "8822e45f"
+    },
+    "files/cache/gfx/bennszulott_no": {
+      "size": 524288,
+      "crc32": "62fc334d"
+    },
+    "files/cache/gfx/bigdeer": {
+      "size": 1048576,
+      "crc32": "151c8267"
+    },
+    "files/cache/gfx/bigdeerghost": {
+      "size": 1048576,
+      "crc32": "74b3e108"
+    },
+    "files/cache/gfx/bigpig": {
+      "size": 524288,
+      "crc32": "22f4673b"
+    },
+    "files/cache/gfx/bigspider": {
+      "size": 1048576,
+      "crc32": "c0e1d851"
+    },
+    "files/cache/gfx/bigspiderbig": {
+      "size": 2097152,
+      "crc32": "f8ebf9fe"
+    },
+    "files/cache/gfx/black_bear": {
+      "size": 1048576,
+      "crc32": "e0939f7b"
+    },
+    "files/cache/gfx/black_csontvaz_kardfogu": {
+      "size": 524288,
+      "crc32": "ec1f041d"
+    },
+    "files/cache/gfx/black_csontvaz_szarvas": {
+      "size": 2097152,
+      "crc32": "b34e635c"
+    },
+    "files/cache/gfx/black_csontvaz_tricera": {
+      "size": 2097152,
+      "crc32": "c4133091"
+    },
+    "files/cache/gfx/black_dragon": {
+      "size": 4194304,
+      "crc32": "34743c4e"
+    },
+    "files/cache/gfx/black_kigyo": {
+      "size": 262144,
+      "crc32": "e9fc0656"
+    },
+    "files/cache/gfx/black_rozsabogar": {
+      "size": 1048576,
+      "crc32": "232f3d27"
+    },
+    "files/cache/gfx/black_saska": {
+      "size": 1048576,
+      "crc32": "5cf6b693"
+    },
+    "files/cache/gfx/black_szazlabu": {
+      "size": 1048576,
+      "crc32": "4c72982a"
+    },
+    "files/cache/gfx/blue_bigspider": {
+      "size": 1048576,
+      "crc32": "9ed5049a"
+    },
+    "files/cache/gfx/bootb": {
+      "size": 64,
+      "crc32": "96f3bced"
+    },
+    "files/cache/gfx/bootl": {
+      "size": 196608,
+      "crc32": "09abfc41"
+    },
+    "files/cache/gfx/cerapid": {
+      "size": 2097152,
+      "crc32": "7c9e623d"
+    },
+    "files/cache/gfx/claw": {
+      "size": 1048576,
+      "crc32": "fbd8f9c4"
+    },
+    "files/cache/gfx/crystal_golem": {
+      "size": 1048576,
+      "crc32": "6bdc0a3b"
+    },
+    "files/cache/gfx/crystalgolembig": {
+      "size": 2097152,
+      "crc32": "78818f99"
+    },
+    "files/cache/gfx/csontvaz_kardfogu": {
+      "size": 524288,
+      "crc32": "7734bb54"
+    },
+    "files/cache/gfx/csontvaz_szarvas": {
+      "size": 2097152,
+      "crc32": "23fff625"
+    },
+    "files/cache/gfx/csontvaz_tricera": {
+      "size": 2097152,
+      "crc32": "4bb8a4c8"
+    },
+    "files/cache/gfx/demon": {
+      "size": 4194304,
+      "crc32": "733ef826"
+    },
+    "files/cache/gfx/desert_bigspider": {
+      "size": 1048576,
+      "crc32": "8d9bf092"
+    },
+    "files/cache/gfx/desert_gyik": {
+      "size": 1048576,
+      "crc32": "f8a8d08e"
+    },
+    "files/cache/gfx/desert_oriaslepke": {
+      "size": 2097152,
+      "crc32": "4be0eaed"
+    },
+    "files/cache/gfx/desert_rozsabogar": {
+      "size": 1048576,
+      "crc32": "fd720fde"
+    },
+    "files/cache/gfx/desert_saska": {
+      "size": 1048576,
+      "crc32": "8a2d1a27"
+    },
+    "files/cache/gfx/desert_velociraptor": {
+      "size": 2097152,
+      "crc32": "f52a5ed6"
+    },
+    "files/cache/gfx/dragonling": {
+      "size": 1048576,
+      "crc32": "83321ed4"
+    },
+    "files/cache/gfx/effects": {
+      "size": 16777216,
+      "crc32": "8543cc77"
+    },
+    "files/cache/gfx/emberkiserletek": {
+      "size": 4194304,
+      "crc32": "34536674"
+    },
+    "files/cache/gfx/galamb": {
+      "size": 16384,
+      "crc32": "df78a5b2"
+    },
+    "files/cache/gfx/galamb2": {
+      "size": 16384,
+      "crc32": "073162e6"
+    },
+    "files/cache/gfx/ghost": {
+      "size": 524288,
+      "crc32": "8ff72019"
+    },
+    "files/cache/gfx/ghost_sarkany": {
+      "size": 4194304,
+      "crc32": "6e705725"
+    },
+    "files/cache/gfx/green_bigspider": {
+      "size": 1048576,
+      "crc32": "e0c6fc5a"
+    },
+    "files/cache/gfx/green_larva": {
+      "size": 524288,
+      "crc32": "daaa0869"
+    },
+    "files/cache/gfx/gui": {
+      "size": 16777216,
+      "crc32": "1b21945b"
+    },
+    "files/cache/gfx/gyik": {
+      "size": 1048576,
+      "crc32": "e23809f7"
+    },
+    "files/cache/gfx/gyikboss": {
+      "size": 2097152,
+      "crc32": "11122537"
+    },
+    "files/cache/gfx/head_crystal": {
+      "size": 131072,
+      "crc32": "e1f0f8d4"
+    },
+    "files/cache/gfx/head_mas": {
+      "size": 131072,
+      "crc32": "4b02db3a"
+    },
+    "files/cache/gfx/head_stone": {
+      "size": 131072,
+      "crc32": "ae7d01e1"
+    },
+    "files/cache/gfx/headwear_armor": {
+      "size": 131072,
+      "crc32": "b06f57b8"
+    },
+    "files/cache/gfx/headwear_armor_black": {
+      "size": 131072,
+      "crc32": "458778b3"
+    },
+    "files/cache/gfx/headwear_armor_blue": {
+      "size": 131072,
+      "crc32": "b92e44e6"
+    },
+    "files/cache/gfx/headwear_armor_ghostly": {
+      "size": 131072,
+      "crc32": "2a20cd7e"
+    },
+    "files/cache/gfx/headwear_armor_gold": {
+      "size": 131072,
+      "crc32": "9d2a9cd1"
+    },
+    "files/cache/gfx/headwear_armour_2": {
+      "size": 131072,
+      "crc32": "313bf32e"
+    },
+    "files/cache/gfx/headwear_armour_2_red": {
+      "size": 131072,
+      "crc32": "4f7ef21e"
+    },
+    "files/cache/gfx/headwear_black_leather": {
+      "size": 262144,
+      "crc32": "4ab7fc68"
+    },
+    "files/cache/gfx/headwear_demon": {
+      "size": 131072,
+      "crc32": "c46867b0"
+    },
+    "files/cache/gfx/headwear_green": {
+      "size": 131072,
+      "crc32": "dc9a61c8"
+    },
+    "files/cache/gfx/headwear_hunter": {
+      "size": 131072,
+      "crc32": "7407a922"
+    },
+    "files/cache/gfx/headwear_hunter_black": {
+      "size": 131072,
+      "crc32": "06eec7fc"
+    },
+    "files/cache/gfx/headwear_hunter_red": {
+      "size": 131072,
+      "crc32": "cc3ff544"
+    },
+    "files/cache/gfx/headwear_wizard": {
+      "size": 262144,
+      "crc32": "01971d18"
+    },
+    "files/cache/gfx/headwear_wizard_2": {
+      "size": 131072,
+      "crc32": "627e8d9c"
+    },
+    "files/cache/gfx/headwear_wizard_2_blue": {
+      "size": 131072,
+      "crc32": "47d0490d"
+    },
+    "files/cache/gfx/headwear_wizard_blackred": {
+      "size": 262144,
+      "crc32": "ca4d41fb"
+    },
+    "files/cache/gfx/headwear_wizard_bluecyan": {
+      "size": 262144,
+      "crc32": "aa0dad3d"
+    },
+    "files/cache/gfx/headwear_wizard_red": {
+      "size": 262144,
+      "crc32": "65db5bd5"
+    },
+    "files/cache/gfx/headwear_wizard_white": {
+      "size": 262144,
+      "crc32": "b69e7b2d"
+    },
+    "files/cache/gfx/headwear_wood": {
+      "size": 131072,
+      "crc32": "28dfb231"
+    },
+    "files/cache/gfx/installing": {
+      "size": 16384,
+      "crc32": "e1cd7f23"
+    },
+    "files/cache/gfx/kacsa": {
+      "size": 131072,
+      "crc32": "a3043766"
+    },
+    "files/cache/gfx/kigyo": {
+      "size": 262144,
+      "crc32": "77ee499e"
+    },
+    "files/cache/gfx/kisfiu": {
+      "size": 262144,
+      "crc32": "059e2014"
+    },
+    "files/cache/gfx/kislany": {
+      "size": 262144,
+      "crc32": "e5666962"
+    },
+    "files/cache/gfx/kisoreg": {
+      "size": 524288,
+      "crc32": "69693348"
+    },
+    "files/cache/gfx/kistehen": {
+      "size": 524288,
+      "crc32": "5d9f9ee0"
+    },
+    "files/cache/gfx/krokodil": {
+      "size": 1048576,
+      "crc32": "f9e91295"
+    },
+    "files/cache/gfx/krokodil_fire": {
+      "size": 1048576,
+      "crc32": "70edc9a5"
+    },
+    "files/cache/gfx/kullancs": {
+      "size": 524288,
+      "crc32": "c230d0e1"
+    },
+    "files/cache/gfx/kullancs_green": {
+      "size": 524288,
+      "crc32": "44a6d8b9"
+    },
+    "files/cache/gfx/kullancsbig": {
+      "size": 1048576,
+      "crc32": "ffc0f493"
+    },
+    "files/cache/gfx/lantman": {
+      "size": 524288,
+      "crc32": "c3c10c64"
+    },
+    "files/cache/gfx/larva": {
+      "size": 524288,
+      "crc32": "ebf6d8ef"
+    },
+    "files/cache/gfx/larvabig": {
+      "size": 1048576,
+      "crc32": "334914d6"
+    },
+    "files/cache/gfx/layer0": {
+      "size": 4194304,
+      "crc32": "f69c5558"
+    },
+    "files/cache/gfx/layer1": {
+      "size": 16777216,
+      "crc32": "439858e9"
+    },
+    "files/cache/gfx/layer1g": {
+      "size": 16777216,
+      "crc32": "e9b434c0"
+    },
+    "files/cache/gfx/lepkeboss": {
+      "size": 4194304,
+      "crc32": "77470e51"
+    },
+    "files/cache/gfx/manoken": {
+      "size": 65536,
+      "crc32": "974b55d6"
+    },
+    "files/cache/gfx/minispider": {
+      "size": 524288,
+      "crc32": "3834a0f9"
+    },
+    "files/cache/gfx/necromancer": {
+      "size": 1048576,
+      "crc32": "1c00927a"
+    },
+    "files/cache/gfx/necromancer_black": {
+      "size": 1048576,
+      "crc32": "49edcafb"
+    },
+    "files/cache/gfx/nyulsas": {
+      "size": 524288,
+      "crc32": "a6100fca"
+    },
+    "files/cache/gfx/oriaslepke": {
+      "size": 2097152,
+      "crc32": "3ebd13b6"
+    },
+    "files/cache/gfx/papa": {
+      "size": 524288,
+      "crc32": "1101edcf"
+    },
+    "files/cache/gfx/patkany": {
+      "size": 1048576,
+      "crc32": "eef7bd88"
+    },
+    "files/cache/gfx/pickaxe": {
+      "size": 32768,
+      "crc32": "864e565b"
+    },
+    "files/cache/gfx/piros_sarkany_boss": {
+      "size": 4194304,
+      "crc32": "73eebacd"
+    },
+    "files/cache/gfx/playerbody": {
+      "size": 2097152,
+      "crc32": "9c9b04f3"
+    },
+    "files/cache/gfx/playerbodyghost": {
+      "size": 2097152,
+      "crc32": "dc431ff2"
+    },
+    "files/cache/gfx/rak": {
+      "size": 2097152,
+      "crc32": "b18c2b32"
+    },
+    "files/cache/gfx/rak_grey": {
+      "size": 2097152,
+      "crc32": "5cbaf298"
+    },
+    "files/cache/gfx/rakboss": {
+      "size": 4194304,
+      "crc32": "753fc9d3"
+    },
+    "files/cache/gfx/raptorboss": {
+      "size": 4194304,
+      "crc32": "90a759fd"
+    },
+    "files/cache/gfx/rozsabogar": {
+      "size": 1048576,
+      "crc32": "fa822a03"
+    },
+    "files/cache/gfx/rozsabogar_gold": {
+      "size": 1048576,
+      "crc32": "00c456af"
+    },
+    "files/cache/gfx/saman": {
+      "size": 1048576,
+      "crc32": "81f09f06"
+    },
+    "files/cache/gfx/saska": {
+      "size": 1048576,
+      "crc32": "2217bbd9"
+    },
+    "files/cache/gfx/saskaember": {
+      "size": 1048576,
+      "crc32": "97e9bc89"
+    },
+    "files/cache/gfx/savageogre": {
+      "size": 1048576,
+      "crc32": "cf376129"
+    },
+    "files/cache/gfx/skeleton": {
+      "size": 524288,
+      "crc32": "ce29a734"
+    },
+    "files/cache/gfx/skeleton_boss": {
+      "size": 2097152,
+      "crc32": "7947eb83"
+    },
+    "files/cache/gfx/skeleton_boss_blue": {
+      "size": 2097152,
+      "crc32": "cdfa4ce5"
+    },
+    "files/cache/gfx/skeleton_boss_ghost": {
+      "size": 2097152,
+      "crc32": "7e9221c1"
+    },
+    "files/cache/gfx/smalldeer": {
+      "size": 524288,
+      "crc32": "ff5c4f5d"
+    },
+    "files/cache/gfx/smallpig": {
+      "size": 262144,
+      "crc32": "0fdc4e4a"
+    },
+    "files/cache/gfx/smallspider": {
+      "size": 1048576,
+      "crc32": "5d73a6a6"
+    },
+    "files/cache/gfx/stealthwoman": {
+      "size": 1048576,
+      "crc32": "f2687372"
+    },
+    "files/cache/gfx/stonegolem": {
+      "size": 1048576,
+      "crc32": "c76c152d"
+    },
+    "files/cache/gfx/stonegolembig": {
+      "size": 2097152,
+      "crc32": "8d083ac6"
+    },
+    "files/cache/gfx/swamp_golem": {
+      "size": 1048576,
+      "crc32": "ba3a5884"
+    },
+    "files/cache/gfx/szazlabu": {
+      "size": 1048576,
+      "crc32": "dfb7ed05"
+    },
+    "files/cache/gfx/szazlabu_diseased": {
+      "size": 1048576,
+      "crc32": "c37d99d7"
+    },
+    "files/cache/gfx/tehen": {
+      "size": 1048576,
+      "crc32": "713910e3"
+    },
+    "files/cache/gfx/troll": {
+      "size": 1048576,
+      "crc32": "5cd4c3e7"
+    },
+    "files/cache/gfx/twoface": {
+      "size": 1048576,
+      "crc32": "f679db7b"
+    },
+    "files/cache/gfx/tyuk": {
+      "size": 65536,
+      "crc32": "97415ff3"
+    },
+    "files/cache/gfx/velociraptor": {
+      "size": 2097152,
+      "crc32": "08866afa"
+    },
+    "files/cache/gfx/velociraptor_red": {
+      "size": 2097152,
+      "crc32": "e50508e3"
+    },
+    "files/cache/gfx/villager_female_1": {
+      "size": 524288,
+      "crc32": "230280b3"
+    },
+    "files/cache/gfx/villager_female_2": {
+      "size": 524288,
+      "crc32": "1f2f19e2"
+    },
+    "files/cache/gfx/villager_female_3": {
+      "size": 524288,
+      "crc32": "5c112f35"
+    },
+    "files/cache/gfx/villager_female_fat": {
+      "size": 524288,
+      "crc32": "4b1ce41e"
+    },
+    "files/cache/gfx/villager_male_1": {
+      "size": 1048576,
+      "crc32": "71b76f70"
+    },
+    "files/cache/gfx/villager_male_2": {
+      "size": 524288,
+      "crc32": "2faf4087"
+    },
+    "files/cache/gfx/villager_male_3": {
+      "size": 524288,
+      "crc32": "3d7398cd"
+    },
+    "files/cache/gfx/villager_male_4": {
+      "size": 524288,
+      "crc32": "a7122725"
+    },
+    "files/cache/gfx/villager_male_fat": {
+      "size": 524288,
+      "crc32": "530cdf73"
+    },
+    "files/cache/gfx/void": {
+      "size": 4096,
+      "crc32": "ea2afb9e"
+    },
+    "files/cache/gfx/weapon_bigsword": {
+      "size": 262144,
+      "crc32": "3ad3931c"
+    },
+    "files/cache/gfx/weapon_bow": {
+      "size": 262144,
+      "crc32": "2b1c47df"
+    },
+    "files/cache/gfx/weapon_crystalstaff": {
+      "size": 262144,
+      "crc32": "cccbb64b"
+    },
+    "files/cache/gfx/weapon_crystalstaff_black": {
+      "size": 262144,
+      "crc32": "27ea666d"
+    },
+    "files/cache/gfx/weapon_crystalstaff_red": {
+      "size": 262144,
+      "crc32": "8c3ec861"
+    },
+    "files/cache/gfx/weapon_crystalstaff_white": {
+      "size": 262144,
+      "crc32": "2f7eef5f"
+    },
+    "files/cache/gfx/weapon_dagger": {
+      "size": 65536,
+      "crc32": "56582b5b"
+    },
+    "files/cache/gfx/weapon_greataxe": {
+      "size": 262144,
+      "crc32": "3a408c30"
+    },
+    "files/cache/gfx/weapon_greataxe_blue": {
+      "size": 262144,
+      "crc32": "f6484bfa"
+    },
+    "files/cache/gfx/weapon_greataxe_red": {
+      "size": 262144,
+      "crc32": "17d568f5"
+    },
+    "files/cache/gfx/weapon_skullstaff": {
+      "size": 262144,
+      "crc32": "c7a83577"
+    },
+    "files/cache/gfx/weapon_skullsword": {
+      "size": 262144,
+      "crc32": "58914798"
+    },
+    "files/cache/gfx/weapon_smallsword": {
+      "size": 131072,
+      "crc32": "10827a86"
+    },
+    "files/cache/gfx/weapon_smallsword_ghostly": {
+      "size": 131072,
+      "crc32": "47eea637"
+    },
+    "files/cache/gfx/weapon_specialsword": {
+      "size": 131072,
+      "crc32": "0c87844c"
+    },
+    "files/cache/gfx/weapon_woodstaff": {
+      "size": 262144,
+      "crc32": "ece8cbe7"
+    },
+    "files/cache/gfx/weapon_woodstaff_blue": {
+      "size": 262144,
+      "crc32": "e45b9097"
+    },
+    "files/cache/gfx/weapon_woodstaff_green": {
+      "size": 262144,
+      "crc32": "3586ce18"
+    },
+    "files/cache/gfx/wear_armor_mas": {
+      "size": 1048576,
+      "crc32": "790aa58e"
+    },
+    "files/cache/gfx/wear_armour": {
+      "size": 1048576,
+      "crc32": "31dcc3c5"
+    },
+    "files/cache/gfx/wear_armour_2": {
+      "size": 1048576,
+      "crc32": "a5bb4c39"
+    },
+    "files/cache/gfx/wear_armour_2_red": {
+      "size": 1048576,
+      "crc32": "f58a15dc"
+    },
+    "files/cache/gfx/wear_armour_black": {
+      "size": 1048576,
+      "crc32": "03bab2da"
+    },
+    "files/cache/gfx/wear_armour_blue": {
+      "size": 1048576,
+      "crc32": "0e888c22"
+    },
+    "files/cache/gfx/wear_armour_darkblack": {
+      "size": 1048576,
+      "crc32": "23ab06cd"
+    },
+    "files/cache/gfx/wear_armour_ghostly": {
+      "size": 1048576,
+      "crc32": "d61bb6c4"
+    },
+    "files/cache/gfx/wear_blackleather": {
+      "size": 1048576,
+      "crc32": "351b047b"
+    },
+    "files/cache/gfx/wear_crystal": {
+      "size": 1048576,
+      "crc32": "7e4cc1b8"
+    },
+    "files/cache/gfx/wear_demon": {
+      "size": 2097152,
+      "crc32": "e7433b55"
+    },
+    "files/cache/gfx/wear_green": {
+      "size": 2097152,
+      "crc32": "eba5d6bf"
+    },
+    "files/cache/gfx/wear_hunter": {
+      "size": 1048576,
+      "crc32": "403b3aa2"
+    },
+    "files/cache/gfx/wear_hunter_black": {
+      "size": 1048576,
+      "crc32": "5a15770f"
+    },
+    "files/cache/gfx/wear_hunter_red": {
+      "size": 1048576,
+      "crc32": "01aaedd1"
+    },
+    "files/cache/gfx/wear_stone": {
+      "size": 1048576,
+      "crc32": "36a60819"
+    },
+    "files/cache/gfx/wear_wizard": {
+      "size": 1048576,
+      "crc32": "b76b8c3b"
+    },
+    "files/cache/gfx/wear_wizard_2": {
+      "size": 1048576,
+      "crc32": "bd154789"
+    },
+    "files/cache/gfx/wear_wizard_2_blue": {
+      "size": 1048576,
+      "crc32": "e20edbdd"
+    },
+    "files/cache/gfx/wear_wizard_blackred": {
+      "size": 1048576,
+      "crc32": "edeef89f"
+    },
+    "files/cache/gfx/wear_wizard_bluecyan": {
+      "size": 1048576,
+      "crc32": "d108852b"
+    },
+    "files/cache/gfx/wear_wizard_red": {
+      "size": 1048576,
+      "crc32": "bc7f6af2"
+    },
+    "files/cache/gfx/wear_wizard_white": {
+      "size": 1048576,
+      "crc32": "bf871646"
+    },
+    "files/cache/gfx/wear_wood": {
+      "size": 524288,
+      "crc32": "7f0af88c"
+    },
+    "files/cache/gfx/white_dragon": {
+      "size": 4194304,
+      "crc32": "be8fbda5"
+    },
+    "files/cache/gfx/widowspiderbig": {
+      "size": 2097152,
+      "crc32": "e9c39ec4"
+    },
+    "files/cache/gfx/wolf": {
+      "size": 524288,
+      "crc32": "7e147d24"
+    },
+    "files/cache/gfx/wolfbig": {
+      "size": 1048576,
+      "crc32": "1d8f7396"
+    },
+    "files/cache/gfx/womanhs": {
+      "size": 524288,
+      "crc32": "9e7ddc2e"
+    },
+    "files/cache/gfx/womaninblack": {
+      "size": 524288,
+      "crc32": "c9b3c526"
+    },
+    "files/cache/gfx/womanwg": {
+      "size": 524288,
+      "crc32": "d4c22898"
+    },
+    "files/cache/gfx/zombi": {
+      "size": 524288,
+      "crc32": "83e9cdcf"
+    },
+    "files/cache/sounds/a_deadly_dance": {
+      "size": 5716038,
+      "crc32": "9d14dcd5"
+    },
+    "files/cache/sounds/a_test_of_strength": {
+      "size": 4087518,
+      "crc32": "1affef9c"
+    },
+    "files/cache/sounds/ambient_01": {
+      "size": 493920,
+      "crc32": "7c3ba018"
+    },
+    "files/cache/sounds/ambient_02": {
+      "size": 952776,
+      "crc32": "c978b074"
+    },
+    "files/cache/sounds/ambient_03": {
+      "size": 987840,
+      "crc32": "a6ad49ec"
+    },
+    "files/cache/sounds/ambient_beehive": {
+      "size": 963114,
+      "crc32": "326b6f08"
+    },
+    "files/cache/sounds/ambient_bird_01": {
+      "size": 34582,
+      "crc32": "c896c76b"
+    },
+    "files/cache/sounds/ambient_bird_02": {
+      "size": 30320,
+      "crc32": "270e2b47"
+    },
+    "files/cache/sounds/ambient_bird_03": {
+      "size": 22050,
+      "crc32": "8f3ff180"
+    },
+    "files/cache/sounds/ambient_bird_04": {
+      "size": 24214,
+      "crc32": "ba6e8b1d"
+    },
+    "files/cache/sounds/ambient_bird_05": {
+      "size": 46264,
+      "crc32": "c7d229e2"
+    },
+    "files/cache/sounds/ambient_bird_06": {
+      "size": 15092,
+      "crc32": "116b9578"
+    },
+    "files/cache/sounds/ambient_bird_07": {
+      "size": 66342,
+      "crc32": "81fe109b"
+    },
+    "files/cache/sounds/ambient_fly_01": {
+      "size": 69820,
+      "crc32": "45eeffd8"
+    },
+    "files/cache/sounds/ambient_fly_02": {
+      "size": 30562,
+      "crc32": "9dff2253"
+    },
+    "files/cache/sounds/ambient_inn": {
+      "size": 382580,
+      "crc32": "a9656375"
+    },
+    "files/cache/sounds/ambient_jungle01": {
+      "size": 44100,
+      "crc32": "aa370134"
+    },
+    "files/cache/sounds/ambient_jungle02": {
+      "size": 108592,
+      "crc32": "e8a33472"
+    },
+    "files/cache/sounds/ambient_nightbird_01": {
+      "size": 70560,
+      "crc32": "08ac3c62"
+    },
+    "files/cache/sounds/ambient_nightbird_02": {
+      "size": 92610,
+      "crc32": "1ebccb60"
+    },
+    "files/cache/sounds/ambient_raven_01": {
+      "size": 14112,
+      "crc32": "c53e3c62"
+    },
+    "files/cache/sounds/ambient_raven_02": {
+      "size": 14112,
+      "crc32": "76e2461a"
+    },
+    "files/cache/sounds/ambient_swamp": {
+      "size": 1242082,
+      "crc32": "0bd48dca"
+    },
+    "files/cache/sounds/ambient_temple": {
+      "size": 332088,
+      "crc32": "520e7668"
+    },
+    "files/cache/sounds/ambient_undergroundcity": {
+      "size": 325316,
+      "crc32": "57bf1876"
+    },
+    "files/cache/sounds/ambient_water": {
+      "size": 683550,
+      "crc32": "ce4a84ec"
+    },
+    "files/cache/sounds/ambient_wind": {
+      "size": 147880,
+      "crc32": "2108e776"
+    },
+    "files/cache/sounds/arrow_hit": {
+      "size": 21760,
+      "crc32": "2269dbb4"
+    },
+    "files/cache/sounds/ask": {
+      "size": 79380,
+      "crc32": "38ce4718"
+    },
+    "files/cache/sounds/balrum_main_theme": {
+      "size": 7210166,
+      "crc32": "9c9e7767"
+    },
+    "files/cache/sounds/barrel_close": {
+      "size": 39014,
+      "crc32": "87cab674"
+    },
+    "files/cache/sounds/barrel_open": {
+      "size": 34644,
+      "crc32": "e1b46f8e"
+    },
+    "files/cache/sounds/bear_hit_01": {
+      "size": 44642,
+      "crc32": "28f05057"
+    },
+    "files/cache/sounds/bear_hit_02": {
+      "size": 37044,
+      "crc32": "50118598"
+    },
+    "files/cache/sounds/bear_hit_03": {
+      "size": 30870,
+      "crc32": "608cdc40"
+    },
+    "files/cache/sounds/bear_hit_04": {
+      "size": 37624,
+      "crc32": "7c652417"
+    },
+    "files/cache/sounds/bear_hit_05": {
+      "size": 33070,
+      "crc32": "f348cc36"
+    },
+    "files/cache/sounds/bear_killed_01": {
+      "size": 63572,
+      "crc32": "d44f8d0f"
+    },
+    "files/cache/sounds/bear_killed_02": {
+      "size": 42256,
+      "crc32": "fdb1e305"
+    },
+    "files/cache/sounds/bear_step1": {
+      "size": 25016,
+      "crc32": "83cffaec"
+    },
+    "files/cache/sounds/bear_step2": {
+      "size": 29810,
+      "crc32": "714e9ca0"
+    },
+    "files/cache/sounds/beetle_hit_01": {
+      "size": 17460,
+      "crc32": "47a06342"
+    },
+    "files/cache/sounds/beetle_hit_02": {
+      "size": 19792,
+      "crc32": "4c92b402"
+    },
+    "files/cache/sounds/beetle_hit_03": {
+      "size": 16598,
+      "crc32": "6c412675"
+    },
+    "files/cache/sounds/beetle_step_01": {
+      "size": 33208,
+      "crc32": "14aa5ed5"
+    },
+    "files/cache/sounds/beetle_step_02": {
+      "size": 33140,
+      "crc32": "b3248546"
+    },
+    "files/cache/sounds/birdsong": {
+      "size": 103680,
+      "crc32": "7e553a78"
+    },
+    "files/cache/sounds/blacksmithing_01": {
+      "size": 49590,
+      "crc32": "72d9599c"
+    },
+    "files/cache/sounds/blacksmithing_02": {
+      "size": 49570,
+      "crc32": "bc0b4e2a"
+    },
+    "files/cache/sounds/blacksmithing_03": {
+      "size": 49576,
+      "crc32": "ff9935de"
+    },
+    "files/cache/sounds/bloodboom": {
+      "size": 88200,
+      "crc32": "0cf67914"
+    },
+    "files/cache/sounds/bone_fracture": {
+      "size": 15666,
+      "crc32": "3e6d1e35"
+    },
+    "files/cache/sounds/bonecreatures_step_01": {
+      "size": 24514,
+      "crc32": "c17272af"
+    },
+    "files/cache/sounds/bonecreatures_step_02": {
+      "size": 19788,
+      "crc32": "48cefeea"
+    },
+    "files/cache/sounds/bookshelf_open": {
+      "size": 31546,
+      "crc32": "29017830"
+    },
+    "files/cache/sounds/cave_ambient": {
+      "size": 1536000,
+      "crc32": "2a9113d5"
+    },
+    "files/cache/sounds/centipede_hit_01": {
+      "size": 32360,
+      "crc32": "3fa49f23"
+    },
+    "files/cache/sounds/centipede_hit_02": {
+      "size": 24256,
+      "crc32": "a0f9a8cd"
+    },
+    "files/cache/sounds/centipede_hit_03": {
+      "size": 18522,
+      "crc32": "c2633754"
+    },
+    "files/cache/sounds/centipede_hit_04": {
+      "size": 24322,
+      "crc32": "8ab2fc30"
+    },
+    "files/cache/sounds/centipede_step_01": {
+      "size": 8820,
+      "crc32": "1fdeeb5a"
+    },
+    "files/cache/sounds/centipede_step_02": {
+      "size": 15638,
+      "crc32": "54e9ac9c"
+    },
+    "files/cache/sounds/chest_close": {
+      "size": 55296,
+      "crc32": "abc61320"
+    },
+    "files/cache/sounds/chest_open": {
+      "size": 28672,
+      "crc32": "da35f398"
+    },
+    "files/cache/sounds/chicken_idle_01": {
+      "size": 95406,
+      "crc32": "57c117bb"
+    },
+    "files/cache/sounds/chicken_idle_02": {
+      "size": 33076,
+      "crc32": "0ab32880"
+    },
+    "files/cache/sounds/chicken_idle_03": {
+      "size": 19404,
+      "crc32": "f7da3338"
+    },
+    "files/cache/sounds/chicken_idle_04": {
+      "size": 18668,
+      "crc32": "00b704c9"
+    },
+    "files/cache/sounds/chicken_killed_01": {
+      "size": 31376,
+      "crc32": "7ca5e078"
+    },
+    "files/cache/sounds/chicken_killed_02": {
+      "size": 42366,
+      "crc32": "c8a7f542"
+    },
+    "files/cache/sounds/closed_door_chest": {
+      "size": 26460,
+      "crc32": "351cec92"
+    },
+    "files/cache/sounds/clothinventory": {
+      "size": 29952,
+      "crc32": "313047c2"
+    },
+    "files/cache/sounds/cock": {
+      "size": 83790,
+      "crc32": "6aebb9ae"
+    },
+    "files/cache/sounds/combat_bow_fire": {
+      "size": 12088,
+      "crc32": "e43a2077"
+    },
+    "files/cache/sounds/combat_bow_fire_02": {
+      "size": 12088,
+      "crc32": "6cd58c2b"
+    },
+    "files/cache/sounds/combat_miss_01": {
+      "size": 37188,
+      "crc32": "b0a32054"
+    },
+    "files/cache/sounds/combat_miss_02": {
+      "size": 10584,
+      "crc32": "5ba814fa"
+    },
+    "files/cache/sounds/combat_parry": {
+      "size": 34048,
+      "crc32": "0bf7a8c6"
+    },
+    "files/cache/sounds/combat_trap": {
+      "size": 20748,
+      "crc32": "8973a6f7"
+    },
+    "files/cache/sounds/combat_trap_activate": {
+      "size": 49532,
+      "crc32": "59843cae"
+    },
+    "files/cache/sounds/combat_trap_deactivate_failed": {
+      "size": 36514,
+      "crc32": "9251c757"
+    },
+    "files/cache/sounds/combat_trap_deactivate_success": {
+      "size": 26768,
+      "crc32": "235e4a7e"
+    },
+    "files/cache/sounds/combat_trap_fire": {
+      "size": 74968,
+      "crc32": "84721b52"
+    },
+    "files/cache/sounds/combat_trap_freeze": {
+      "size": 60624,
+      "crc32": "3354e7db"
+    },
+    "files/cache/sounds/combat_trap_poison": {
+      "size": 74972,
+      "crc32": "270c49cd"
+    },
+    "files/cache/sounds/combat_trap_web": {
+      "size": 41496,
+      "crc32": "08aa77c3"
+    },
+    "files/cache/sounds/combined": {
+      "size": 29548,
+      "crc32": "ed54f2b3"
+    },
+    "files/cache/sounds/cow_idle_01": {
+      "size": 79380,
+      "crc32": "4cf9c17f"
+    },
+    "files/cache/sounds/cow_idle_02": {
+      "size": 97020,
+      "crc32": "d6417152"
+    },
+    "files/cache/sounds/cow_idle_03": {
+      "size": 105840,
+      "crc32": "2dbcb5e4"
+    },
+    "files/cache/sounds/cow_idle_04": {
+      "size": 74970,
+      "crc32": "c62b2ab5"
+    },
+    "files/cache/sounds/cow_varient1_step_01": {
+      "size": 25016,
+      "crc32": "4ec654b2"
+    },
+    "files/cache/sounds/cow_varient1_step_02": {
+      "size": 29810,
+      "crc32": "14d5566b"
+    },
+    "files/cache/sounds/cow_varient2_step_01": {
+      "size": 25016,
+      "crc32": "922ef8e9"
+    },
+    "files/cache/sounds/cow_varient2_step_02": {
+      "size": 29810,
+      "crc32": "4d29080e"
+    },
+    "files/cache/sounds/crafting_fire": {
+      "size": 1323000,
+      "crc32": "bced7a3a"
+    },
+    "files/cache/sounds/crafting_meat": {
+      "size": 823552,
+      "crc32": "dc52986f"
+    },
+    "files/cache/sounds/crafting_potions": {
+      "size": 386522,
+      "crc32": "4119ed5d"
+    },
+    "files/cache/sounds/crafting_tomb": {
+      "size": 6656,
+      "crc32": "7f352874"
+    },
+    "files/cache/sounds/critical_craft": {
+      "size": 134946,
+      "crc32": "78cbd055"
+    },
+    "files/cache/sounds/crocodile_hit_01": {
+      "size": 41862,
+      "crc32": "2eb2591c"
+    },
+    "files/cache/sounds/crocodile_hit_02": {
+      "size": 40188,
+      "crc32": "ba60a011"
+    },
+    "files/cache/sounds/crocodile_hit_03": {
+      "size": 66512,
+      "crc32": "d7d580b9"
+    },
+    "files/cache/sounds/crocodile_step_01": {
+      "size": 25016,
+      "crc32": "2f71ba38"
+    },
+    "files/cache/sounds/crocodile_step_02": {
+      "size": 29810,
+      "crc32": "0bb74752"
+    },
+    "files/cache/sounds/csepp": {
+      "size": 91328,
+      "crc32": "73e6d4b7"
+    },
+    "files/cache/sounds/csepp2": {
+      "size": 52544,
+      "crc32": "943bc06c"
+    },
+    "files/cache/sounds/curious_explorer": {
+      "size": 7215310,
+      "crc32": "423174ab"
+    },
+    "files/cache/sounds/deer_idle_01": {
+      "size": 97020,
+      "crc32": "b8d3924e"
+    },
+    "files/cache/sounds/digging01": {
+      "size": 40572,
+      "crc32": "ca80347c"
+    },
+    "files/cache/sounds/digging02": {
+      "size": 36538,
+      "crc32": "885efdc4"
+    },
+    "files/cache/sounds/digging03": {
+      "size": 36242,
+      "crc32": "917300b9"
+    },
+    "files/cache/sounds/dragon_hit_01": {
+      "size": 40124,
+      "crc32": "79e9e3e5"
+    },
+    "files/cache/sounds/dragon_hit_02": {
+      "size": 37854,
+      "crc32": "22dc80a1"
+    },
+    "files/cache/sounds/dragon_hit_03": {
+      "size": 26542,
+      "crc32": "051c8293"
+    },
+    "files/cache/sounds/dragon_idle_01": {
+      "size": 162288,
+      "crc32": "8f366cfd"
+    },
+    "files/cache/sounds/dragon_idle_02": {
+      "size": 160800,
+      "crc32": "ecba2ecf"
+    },
+    "files/cache/sounds/drums": {
+      "size": 140556,
+      "crc32": "7c8872c0"
+    },
+    "files/cache/sounds/duck_idle_01": {
+      "size": 18962,
+      "crc32": "c3182938"
+    },
+    "files/cache/sounds/duck_idle_02": {
+      "size": 16154,
+      "crc32": "68fcca9e"
+    },
+    "files/cache/sounds/duck_idle_03": {
+      "size": 21168,
+      "crc32": "1864f6ac"
+    },
+    "files/cache/sounds/duck_idle_04": {
+      "size": 31874,
+      "crc32": "2b523fd7"
+    },
+    "files/cache/sounds/duck_idle_05": {
+      "size": 43020,
+      "crc32": "9f090e7b"
+    },
+    "files/cache/sounds/dungeon_dark": {
+      "size": 544512,
+      "crc32": "d5311933"
+    },
+    "files/cache/sounds/effect_building": {
+      "size": 58652,
+      "crc32": "665ced61"
+    },
+    "files/cache/sounds/explosived_barrel": {
+      "size": 46306,
+      "crc32": "36ba0aa9"
+    },
+    "files/cache/sounds/fire": {
+      "size": 516566,
+      "crc32": "f8a6e5f0"
+    },
+    "files/cache/sounds/fire_extincion": {
+      "size": 50716,
+      "crc32": "4e1bfe4c"
+    },
+    "files/cache/sounds/fire_ignite": {
+      "size": 57514,
+      "crc32": "eefa56e1"
+    },
+    "files/cache/sounds/frog_hit_01": {
+      "size": 4450,
+      "crc32": "e084eb62"
+    },
+    "files/cache/sounds/frog_hit_02": {
+      "size": 12578,
+      "crc32": "13259604"
+    },
+    "files/cache/sounds/frog_hit_03": {
+      "size": 11860,
+      "crc32": "b8c527c6"
+    },
+    "files/cache/sounds/frog_idle_01": {
+      "size": 14112,
+      "crc32": "52a1237a"
+    },
+    "files/cache/sounds/frog_idle_02": {
+      "size": 37484,
+      "crc32": "3456a257"
+    },
+    "files/cache/sounds/frog_idle_03": {
+      "size": 35280,
+      "crc32": "2cd0370b"
+    },
+    "files/cache/sounds/frog_step1": {
+      "size": 8820,
+      "crc32": "b6002637"
+    },
+    "files/cache/sounds/frog_step2": {
+      "size": 7938,
+      "crc32": "aa8e2390"
+    },
+    "files/cache/sounds/gathering": {
+      "size": 16110,
+      "crc32": "a5c31efa"
+    },
+    "files/cache/sounds/golem_attack_throw_rock": {
+      "size": 127240,
+      "crc32": "39a6a65f"
+    },
+    "files/cache/sounds/golem_step1": {
+      "size": 25016,
+      "crc32": "f390b6ac"
+    },
+    "files/cache/sounds/golem_step2": {
+      "size": 29786,
+      "crc32": "3a0377ea"
+    },
+    "files/cache/sounds/grunt_deeper": {
+      "size": 11520,
+      "crc32": "c39ac820"
+    },
+    "files/cache/sounds/gui_checkbox": {
+      "size": 34048,
+      "crc32": "f2c8c8bd"
+    },
+    "files/cache/sounds/gui_click": {
+      "size": 29952,
+      "crc32": "d10c6304"
+    },
+    "files/cache/sounds/gui_close": {
+      "size": 30528,
+      "crc32": "dfb714df"
+    },
+    "files/cache/sounds/gui_fail": {
+      "size": 7488,
+      "crc32": "207dca86"
+    },
+    "files/cache/sounds/gui_lapozas": {
+      "size": 37632,
+      "crc32": "50a33c5d"
+    },
+    "files/cache/sounds/gui_open": {
+      "size": 15296,
+      "crc32": "099d3f3d"
+    },
+    "files/cache/sounds/hit": {
+      "size": 17664,
+      "crc32": "89c628cc"
+    },
+    "files/cache/sounds/hit_flesh_with_sword": {
+      "size": 111616,
+      "crc32": "f17ec46a"
+    },
+    "files/cache/sounds/humanexperiment_hit_01": {
+      "size": 34152,
+      "crc32": "4a2d28e9"
+    },
+    "files/cache/sounds/humanexperiment_hit_02": {
+      "size": 43194,
+      "crc32": "7cbada3f"
+    },
+    "files/cache/sounds/humanexperiment_hit_03": {
+      "size": 48510,
+      "crc32": "8b53d394"
+    },
+    "files/cache/sounds/humanexperiment_hit_04": {
+      "size": 33076,
+      "crc32": "5ffb2522"
+    },
+    "files/cache/sounds/humanexperiment_hit_05": {
+      "size": 39690,
+      "crc32": "53d8f37a"
+    },
+    "files/cache/sounds/illuminated_by_magic": {
+      "size": 6394150,
+      "crc32": "3158d237"
+    },
+    "files/cache/sounds/kardfogutigris_hit_01": {
+      "size": 70560,
+      "crc32": "95216792"
+    },
+    "files/cache/sounds/kardfogutigris_hit_02": {
+      "size": 83274,
+      "crc32": "2259dd0b"
+    },
+    "files/cache/sounds/kardfogutigris_hit_03": {
+      "size": 83790,
+      "crc32": "eb3b8b9a"
+    },
+    "files/cache/sounds/kardfogutigris_hit_04": {
+      "size": 83274,
+      "crc32": "66d3e6ec"
+    },
+    "files/cache/sounds/kardfogutigris_hit_05": {
+      "size": 74618,
+      "crc32": "acc3195b"
+    },
+    "files/cache/sounds/key": {
+      "size": 25296,
+      "crc32": "9ce7010d"
+    },
+    "files/cache/sounds/larva_hit_01": {
+      "size": 63696,
+      "crc32": "8bacabe8"
+    },
+    "files/cache/sounds/larva_hit_02": {
+      "size": 90892,
+      "crc32": "b69d948a"
+    },
+    "files/cache/sounds/larva_hit_03": {
+      "size": 48308,
+      "crc32": "7fec8499"
+    },
+    "files/cache/sounds/larva_hit_04": {
+      "size": 73656,
+      "crc32": "d6281680"
+    },
+    "files/cache/sounds/layer1_door2_close": {
+      "size": 19422,
+      "crc32": "fad2e798"
+    },
+    "files/cache/sounds/layer1_door2_open": {
+      "size": 42284,
+      "crc32": "c0d52b81"
+    },
+    "files/cache/sounds/layer1_lever_off": {
+      "size": 31488,
+      "crc32": "13ed3063"
+    },
+    "files/cache/sounds/layer1_lever_on": {
+      "size": 33024,
+      "crc32": "81457a93"
+    },
+    "files/cache/sounds/layer1_metal_door_close": {
+      "size": 46124,
+      "crc32": "f72f955f"
+    },
+    "files/cache/sounds/layer1_metal_door_open": {
+      "size": 39538,
+      "crc32": "6215a01d"
+    },
+    "files/cache/sounds/leavecave": {
+      "size": 100326,
+      "crc32": "0fe63ae3"
+    },
+    "files/cache/sounds/lehutes": {
+      "size": 102656,
+      "crc32": "05aee30b"
+    },
+    "files/cache/sounds/lepke_hit_01": {
+      "size": 23836,
+      "crc32": "37cecac9"
+    },
+    "files/cache/sounds/lepke_hit_02": {
+      "size": 22540,
+      "crc32": "ea56f890"
+    },
+    "files/cache/sounds/lepke_hit_03": {
+      "size": 20142,
+      "crc32": "bdc62d4c"
+    },
+    "files/cache/sounds/lepke_step1": {
+      "size": 22358,
+      "crc32": "aed6a0fa"
+    },
+    "files/cache/sounds/lepke_step2": {
+      "size": 24254,
+      "crc32": "edf17f0d"
+    },
+    "files/cache/sounds/levelup": {
+      "size": 255780,
+      "crc32": "693f500d"
+    },
+    "files/cache/sounds/lizard_hit_01": {
+      "size": 29162,
+      "crc32": "8df5c63a"
+    },
+    "files/cache/sounds/lizard_hit_02": {
+      "size": 28996,
+      "crc32": "58204c32"
+    },
+    "files/cache/sounds/lizard_hit_03": {
+      "size": 41368,
+      "crc32": "429c5834"
+    },
+    "files/cache/sounds/lizard_step_01": {
+      "size": 28090,
+      "crc32": "ba651775"
+    },
+    "files/cache/sounds/lizard_step_02": {
+      "size": 29810,
+      "crc32": "d94a6d6a"
+    },
+    "files/cache/sounds/lockpicking_correct_01": {
+      "size": 89900,
+      "crc32": "a8045da8"
+    },
+    "files/cache/sounds/lockpicking_correct_02": {
+      "size": 20368,
+      "crc32": "65674ff9"
+    },
+    "files/cache/sounds/lockpicking_correct_03": {
+      "size": 113160,
+      "crc32": "bad71a9d"
+    },
+    "files/cache/sounds/lockpicking_correct_04": {
+      "size": 101228,
+      "crc32": "dfd8ca4b"
+    },
+    "files/cache/sounds/lockpicking_correct_05": {
+      "size": 58960,
+      "crc32": "16ce76ac"
+    },
+    "files/cache/sounds/lockpicking_correct_06": {
+      "size": 130880,
+      "crc32": "149a37c4"
+    },
+    "files/cache/sounds/lockpicking_fail": {
+      "size": 56660,
+      "crc32": "2d5ee207"
+    },
+    "files/cache/sounds/mantis_idle_01": {
+      "size": 74970,
+      "crc32": "2452bb50"
+    },
+    "files/cache/sounds/mantis_idle_02": {
+      "size": 41670,
+      "crc32": "ea81925d"
+    },
+    "files/cache/sounds/mantis_idle_03": {
+      "size": 23174,
+      "crc32": "f3f95cf3"
+    },
+    "files/cache/sounds/mantis_idle_04": {
+      "size": 23498,
+      "crc32": "4c3310fc"
+    },
+    "files/cache/sounds/mining": {
+      "size": 370936,
+      "crc32": "0eb662c9"
+    },
+    "files/cache/sounds/morning": {
+      "size": 789760,
+      "crc32": "4b901e05"
+    },
+    "files/cache/sounds/nasrus_laugh_01": {
+      "size": 127552,
+      "crc32": "30aa2163"
+    },
+    "files/cache/sounds/nasrus_laugh_02": {
+      "size": 129882,
+      "crc32": "1254a733"
+    },
+    "files/cache/sounds/newquest": {
+      "size": 59534,
+      "crc32": "974c6904"
+    },
+    "files/cache/sounds/night": {
+      "size": 1051904,
+      "crc32": "44f21751"
+    },
+    "files/cache/sounds/nightmare": {
+      "size": 117964,
+      "crc32": "98866ebd"
+    },
+    "files/cache/sounds/nightstand_close": {
+      "size": 21052,
+      "crc32": "e220cede"
+    },
+    "files/cache/sounds/nightstand_open": {
+      "size": 24564,
+      "crc32": "34091af2"
+    },
+    "files/cache/sounds/npc_man_hitted_01": {
+      "size": 23814,
+      "crc32": "e689f959"
+    },
+    "files/cache/sounds/npc_man_hitted_02": {
+      "size": 19404,
+      "crc32": "82bc9b5b"
+    },
+    "files/cache/sounds/npc_mining_01": {
+      "size": 27786,
+      "crc32": "74e000d9"
+    },
+    "files/cache/sounds/npc_mining_02": {
+      "size": 28410,
+      "crc32": "7a69a37f"
+    },
+    "files/cache/sounds/npc_mining_03": {
+      "size": 30994,
+      "crc32": "e7c1f18a"
+    },
+    "files/cache/sounds/npc_woman_hitted_01": {
+      "size": 16758,
+      "crc32": "40c9859b"
+    },
+    "files/cache/sounds/npc_woman_hitted_02": {
+      "size": 22050,
+      "crc32": "1e471108"
+    },
+    "files/cache/sounds/npc_woodcut_01": {
+      "size": 24176,
+      "crc32": "02f47c4d"
+    },
+    "files/cache/sounds/npc_woodcut_02": {
+      "size": 27268,
+      "crc32": "ebc84d18"
+    },
+    "files/cache/sounds/npc_woodcut_03": {
+      "size": 16808,
+      "crc32": "753a82be"
+    },
+    "files/cache/sounds/objects_drinking": {
+      "size": 23814,
+      "crc32": "704ce146"
+    },
+    "files/cache/sounds/objects_eating": {
+      "size": 16996,
+      "crc32": "065e9019"
+    },
+    "files/cache/sounds/open_map": {
+      "size": 48510,
+      "crc32": "c6c76323"
+    },
+    "files/cache/sounds/owl1": {
+      "size": 77568,
+      "crc32": "2864a96e"
+    },
+    "files/cache/sounds/owl2": {
+      "size": 76544,
+      "crc32": "6beb9a1b"
+    },
+    "files/cache/sounds/pickaxe": {
+      "size": 42752,
+      "crc32": "d1090f11"
+    },
+    "files/cache/sounds/pig_attacked1": {
+      "size": 39168,
+      "crc32": "97c44268"
+    },
+    "files/cache/sounds/pig_attacked2": {
+      "size": 62720,
+      "crc32": "e177009a"
+    },
+    "files/cache/sounds/pig_attacked3": {
+      "size": 49920,
+      "crc32": "f93bb98e"
+    },
+    "files/cache/sounds/pig_standby": {
+      "size": 7168,
+      "crc32": "2b7a72e5"
+    },
+    "files/cache/sounds/pig_standby2": {
+      "size": 23040,
+      "crc32": "2a391b1e"
+    },
+    "files/cache/sounds/pig_standby3": {
+      "size": 25088,
+      "crc32": "4cb1f26f"
+    },
+    "files/cache/sounds/player_dead": {
+      "size": 83790,
+      "crc32": "bc735d6c"
+    },
+    "files/cache/sounds/player_hit_01": {
+      "size": 80144,
+      "crc32": "c536c077"
+    },
+    "files/cache/sounds/player_hit_02": {
+      "size": 70808,
+      "crc32": "dbd70b07"
+    },
+    "files/cache/sounds/player_hit_03": {
+      "size": 87796,
+      "crc32": "68897ffe"
+    },
+    "files/cache/sounds/player_hitted_01": {
+      "size": 18114,
+      "crc32": "5ea99e1f"
+    },
+    "files/cache/sounds/player_hitted_02": {
+      "size": 16758,
+      "crc32": "0dbc2dfc"
+    },
+    "files/cache/sounds/player_hitted_03": {
+      "size": 16468,
+      "crc32": "a552a047"
+    },
+    "files/cache/sounds/player_hitted_04": {
+      "size": 13960,
+      "crc32": "f14a71e1"
+    },
+    "files/cache/sounds/player_hitted_05": {
+      "size": 12624,
+      "crc32": "8a924949"
+    },
+    "files/cache/sounds/player_hitted_06": {
+      "size": 20146,
+      "crc32": "9ef4b6ff"
+    },
+    "files/cache/sounds/player_hitted_07": {
+      "size": 22252,
+      "crc32": "fce4d954"
+    },
+    "files/cache/sounds/player_hitted_08": {
+      "size": 18252,
+      "crc32": "568b8154"
+    },
+    "files/cache/sounds/player_hitted_09": {
+      "size": 19404,
+      "crc32": "d21a0146"
+    },
+    "files/cache/sounds/player_step1_varient_1": {
+      "size": 25016,
+      "crc32": "5c9a4786"
+    },
+    "files/cache/sounds/player_step1_varient_1_echo": {
+      "size": 25016,
+      "crc32": "ced9743c"
+    },
+    "files/cache/sounds/player_step1_varient_2": {
+      "size": 25016,
+      "crc32": "00436eb0"
+    },
+    "files/cache/sounds/player_step1_varient_2_echo": {
+      "size": 25016,
+      "crc32": "29e20b6f"
+    },
+    "files/cache/sounds/player_step1_varient_3": {
+      "size": 25016,
+      "crc32": "9327ef11"
+    },
+    "files/cache/sounds/player_step1_varient_3_echo": {
+      "size": 25016,
+      "crc32": "0e888fec"
+    },
+    "files/cache/sounds/player_step1_water_01": {
+      "size": 26460,
+      "crc32": "bb115322"
+    },
+    "files/cache/sounds/player_step1_water_02": {
+      "size": 28664,
+      "crc32": "6ceea627"
+    },
+    "files/cache/sounds/player_step2_varient_1": {
+      "size": 29810,
+      "crc32": "346ea484"
+    },
+    "files/cache/sounds/player_step2_varient_1_echo": {
+      "size": 29810,
+      "crc32": "b1d346c4"
+    },
+    "files/cache/sounds/player_step2_varient_2": {
+      "size": 29810,
+      "crc32": "471de183"
+    },
+    "files/cache/sounds/player_step2_varient_2_echo": {
+      "size": 29810,
+      "crc32": "ae81442f"
+    },
+    "files/cache/sounds/player_step2_varient_3": {
+      "size": 29810,
+      "crc32": "88a4d28b"
+    },
+    "files/cache/sounds/player_step2_varient_3_echo": {
+      "size": 29810,
+      "crc32": "223385a1"
+    },
+    "files/cache/sounds/player_step2_water_01": {
+      "size": 27928,
+      "crc32": "81a259d3"
+    },
+    "files/cache/sounds/player_step2_water_02": {
+      "size": 28898,
+      "crc32": "a595ee58"
+    },
+    "files/cache/sounds/pulse": {
+      "size": 125560,
+      "crc32": "e60b3be4"
+    },
+    "files/cache/sounds/push_stone_01": {
+      "size": 30870,
+      "crc32": "8fef694b"
+    },
+    "files/cache/sounds/push_stone_02": {
+      "size": 26460,
+      "crc32": "0b0659c2"
+    },
+    "files/cache/sounds/putcampfirewithstone": {
+      "size": 123106,
+      "crc32": "a1b802b9"
+    },
+    "files/cache/sounds/puttent": {
+      "size": 59054,
+      "crc32": "ed2fc8a5"
+    },
+    "files/cache/sounds/rain": {
+      "size": 480768,
+      "crc32": "1cc0ba62"
+    },
+    "files/cache/sounds/raptornew1": {
+      "size": 18522,
+      "crc32": "a67a6512"
+    },
+    "files/cache/sounds/raptornew2": {
+      "size": 33074,
+      "crc32": "ae05292a"
+    },
+    "files/cache/sounds/raptornew3": {
+      "size": 9400,
+      "crc32": "bd18c2d2"
+    },
+    "files/cache/sounds/rat_hit_01": {
+      "size": 44100,
+      "crc32": "ceea4a9a"
+    },
+    "files/cache/sounds/rat_hit_02": {
+      "size": 30014,
+      "crc32": "dfe021ee"
+    },
+    "files/cache/sounds/rat_hit_03": {
+      "size": 27684,
+      "crc32": "fc561a3e"
+    },
+    "files/cache/sounds/rat_hit_04": {
+      "size": 41038,
+      "crc32": "93fd8757"
+    },
+    "files/cache/sounds/rat_idle_01": {
+      "size": 14912,
+      "crc32": "6ad18b7d"
+    },
+    "files/cache/sounds/rat_idle_02": {
+      "size": 12562,
+      "crc32": "7e174a60"
+    },
+    "files/cache/sounds/rat_idle_03": {
+      "size": 10066,
+      "crc32": "bfcdeade"
+    },
+    "files/cache/sounds/rat_killed_01": {
+      "size": 24696,
+      "crc32": "32bd4cfe"
+    },
+    "files/cache/sounds/rat_killed_02": {
+      "size": 24986,
+      "crc32": "8bba15d7"
+    },
+    "files/cache/sounds/rat_killed_03": {
+      "size": 25578,
+      "crc32": "5a90b6c0"
+    },
+    "files/cache/sounds/ringinventory": {
+      "size": 11008,
+      "crc32": "efc8f14c"
+    },
+    "files/cache/sounds/rockcave_wind": {
+      "size": 1452288,
+      "crc32": "024c742e"
+    },
+    "files/cache/sounds/seesomething": {
+      "size": 57330,
+      "crc32": "f9b0491a"
+    },
+    "files/cache/sounds/sell_buy": {
+      "size": 49152,
+      "crc32": "ff80051d"
+    },
+    "files/cache/sounds/sick": {
+      "size": 43776,
+      "crc32": "3f08bc89"
+    },
+    "files/cache/sounds/skeleton_step_01": {
+      "size": 19788,
+      "crc32": "8dc72daa"
+    },
+    "files/cache/sounds/skeleton_step_02": {
+      "size": 24514,
+      "crc32": "69715a71"
+    },
+    "files/cache/sounds/skeletondeer_hit_01": {
+      "size": 46136,
+      "crc32": "0ec49ac9"
+    },
+    "files/cache/sounds/skeletondeer_hit_02": {
+      "size": 48510,
+      "crc32": "328edd68"
+    },
+    "files/cache/sounds/skeletondeer_hit_03": {
+      "size": 34658,
+      "crc32": "58dc1551"
+    },
+    "files/cache/sounds/skeletonscoming1": {
+      "size": 73984,
+      "crc32": "31cc921d"
+    },
+    "files/cache/sounds/skeletonscoming2": {
+      "size": 72960,
+      "crc32": "5d91b624"
+    },
+    "files/cache/sounds/sleep": {
+      "size": 124348,
+      "crc32": "34dcea62"
+    },
+    "files/cache/sounds/snake_hit_01": {
+      "size": 41998,
+      "crc32": "4edbe4de"
+    },
+    "files/cache/sounds/snake_hit_02": {
+      "size": 41374,
+      "crc32": "e9073a5f"
+    },
+    "files/cache/sounds/snake_hit_03": {
+      "size": 40130,
+      "crc32": "bc45c1b2"
+    },
+    "files/cache/sounds/snake_idle_01": {
+      "size": 100956,
+      "crc32": "fefa8e8a"
+    },
+    "files/cache/sounds/snake_moving": {
+      "size": 33208,
+      "crc32": "397ff63d"
+    },
+    "files/cache/sounds/snake_moving_02": {
+      "size": 33140,
+      "crc32": "516c4119"
+    },
+    "files/cache/sounds/spell01": {
+      "size": 67830,
+      "crc32": "7aed0297"
+    },
+    "files/cache/sounds/spell02": {
+      "size": 66150,
+      "crc32": "69885413"
+    },
+    "files/cache/sounds/spell03": {
+      "size": 88200,
+      "crc32": "c4b18192"
+    },
+    "files/cache/sounds/spell04": {
+      "size": 65330,
+      "crc32": "45cc3e7f"
+    },
+    "files/cache/sounds/spell05": {
+      "size": 51196,
+      "crc32": "c642cf97"
+    },
+    "files/cache/sounds/spell06_fireball": {
+      "size": 60826,
+      "crc32": "fdcba63e"
+    },
+    "files/cache/sounds/spell07": {
+      "size": 105840,
+      "crc32": "5ac61d28"
+    },
+    "files/cache/sounds/spell08": {
+      "size": 39580,
+      "crc32": "9aa7ccb8"
+    },
+    "files/cache/sounds/spell09": {
+      "size": 77196,
+      "crc32": "3cdebcfe"
+    },
+    "files/cache/sounds/spell10": {
+      "size": 66040,
+      "crc32": "b215fc46"
+    },
+    "files/cache/sounds/spell11": {
+      "size": 94368,
+      "crc32": "6c7003dc"
+    },
+    "files/cache/sounds/spell_bear_roar": {
+      "size": 61396,
+      "crc32": "8179ac1e"
+    },
+    "files/cache/sounds/spell_breath_of_cold": {
+      "size": 325420,
+      "crc32": "67aff433"
+    },
+    "files/cache/sounds/spell_drain_mana": {
+      "size": 44100,
+      "crc32": "dffce9ff"
+    },
+    "files/cache/sounds/spell_fear": {
+      "size": 238284,
+      "crc32": "524f6262"
+    },
+    "files/cache/sounds/spell_fireball": {
+      "size": 217720,
+      "crc32": "1dd8292b"
+    },
+    "files/cache/sounds/spell_freeze": {
+      "size": 121252,
+      "crc32": "87be96df"
+    },
+    "files/cache/sounds/spell_frog_poison": {
+      "size": 30870,
+      "crc32": "5e30653f"
+    },
+    "files/cache/sounds/spell_heal": {
+      "size": 77672,
+      "crc32": "ed2c859a"
+    },
+    "files/cache/sounds/spell_miss": {
+      "size": 53252,
+      "crc32": "fcbe018c"
+    },
+    "files/cache/sounds/spell_mob_stun": {
+      "size": 26460,
+      "crc32": "0f46336c"
+    },
+    "files/cache/sounds/spell_nightfall": {
+      "size": 257232,
+      "crc32": "b815e4d5"
+    },
+    "files/cache/sounds/spell_polymorph": {
+      "size": 85764,
+      "crc32": "ba05b6a0"
+    },
+    "files/cache/sounds/spell_pure": {
+      "size": 210476,
+      "crc32": "298e977c"
+    },
+    "files/cache/sounds/spell_slash": {
+      "size": 67032,
+      "crc32": "d8a96a2e"
+    },
+    "files/cache/sounds/spell_spider_web": {
+      "size": 25768,
+      "crc32": "b22a1f0f"
+    },
+    "files/cache/sounds/spell_teleport": {
+      "size": 232088,
+      "crc32": "ebae2fb0"
+    },
+    "files/cache/sounds/spider_hit_01": {
+      "size": 20992,
+      "crc32": "46741dcc"
+    },
+    "files/cache/sounds/spider_hit_02": {
+      "size": 34560,
+      "crc32": "9448650f"
+    },
+    "files/cache/sounds/spider_hit_03": {
+      "size": 45312,
+      "crc32": "824e9c27"
+    },
+    "files/cache/sounds/spider_step1": {
+      "size": 24254,
+      "crc32": "73ac2f94"
+    },
+    "files/cache/sounds/spider_step2": {
+      "size": 30418,
+      "crc32": "da50b858"
+    },
+    "files/cache/sounds/step1_wood": {
+      "size": 23808,
+      "crc32": "a7a348d6"
+    },
+    "files/cache/sounds/step2_wood": {
+      "size": 12544,
+      "crc32": "d3ac1c89"
+    },
+    "files/cache/sounds/step_soft1": {
+      "size": 25344,
+      "crc32": "22c69b47"
+    },
+    "files/cache/sounds/step_soft2": {
+      "size": 29952,
+      "crc32": "7a6a428f"
+    },
+    "files/cache/sounds/stomachgrumble": {
+      "size": 17842,
+      "crc32": "ce980c61"
+    },
+    "files/cache/sounds/thaler": {
+      "size": 60856,
+      "crc32": "3ecb807f"
+    },
+    "files/cache/sounds/the_grasses_of_balrum": {
+      "size": 9579002,
+      "crc32": "86fd4087"
+    },
+    "files/cache/sounds/the_quietest_hour": {
+      "size": 10386238,
+      "crc32": "95f860a7"
+    },
+    "files/cache/sounds/thunder": {
+      "size": 614144,
+      "crc32": "ea6711e9"
+    },
+    "files/cache/sounds/tick_hit_01": {
+      "size": 12686,
+      "crc32": "7ec8f3dc"
+    },
+    "files/cache/sounds/tick_hit_02": {
+      "size": 7872,
+      "crc32": "8b2daa34"
+    },
+    "files/cache/sounds/tick_hit_03": {
+      "size": 13714,
+      "crc32": "8af2ab89"
+    },
+    "files/cache/sounds/tick_idle_01": {
+      "size": 41010,
+      "crc32": "504d40c5"
+    },
+    "files/cache/sounds/tick_idle_02": {
+      "size": 39944,
+      "crc32": "e5bd42b2"
+    },
+    "files/cache/sounds/tick_idle_03": {
+      "size": 38858,
+      "crc32": "18369805"
+    },
+    "files/cache/sounds/tick_idle_04": {
+      "size": 20906,
+      "crc32": "2e586b97"
+    },
+    "files/cache/sounds/torchontheground": {
+      "size": 44100,
+      "crc32": "2bf2fce3"
+    },
+    "files/cache/sounds/trade": {
+      "size": 76390,
+      "crc32": "c41a6d0e"
+    },
+    "files/cache/sounds/tricera_hit_01": {
+      "size": 56166,
+      "crc32": "f7f54ae8"
+    },
+    "files/cache/sounds/tricera_hit_02": {
+      "size": 51126,
+      "crc32": "262aed15"
+    },
+    "files/cache/sounds/tricera_hit_03": {
+      "size": 59878,
+      "crc32": "52e2fb9d"
+    },
+    "files/cache/sounds/troll_hitted_01": {
+      "size": 12624,
+      "crc32": "8bdf8f1f"
+    },
+    "files/cache/sounds/troll_hitted_02": {
+      "size": 23814,
+      "crc32": "7292e048"
+    },
+    "files/cache/sounds/troll_hitted_03": {
+      "size": 22252,
+      "crc32": "518b3967"
+    },
+    "files/cache/sounds/troll_hitted_04": {
+      "size": 13960,
+      "crc32": "af5a5ab7"
+    },
+    "files/cache/sounds/troll_step_01": {
+      "size": 25016,
+      "crc32": "7e6a31a2"
+    },
+    "files/cache/sounds/troll_step_02": {
+      "size": 29810,
+      "crc32": "150f94cf"
+    },
+    "files/cache/sounds/upApparel": {
+      "size": 13230,
+      "crc32": "5ff81d83"
+    },
+    "files/cache/sounds/up_clothes": {
+      "size": 16758,
+      "crc32": "2c9f5107"
+    },
+    "files/cache/sounds/up_ring": {
+      "size": 23814,
+      "crc32": "642f750d"
+    },
+    "files/cache/sounds/up_sword": {
+      "size": 45772,
+      "crc32": "cde49624"
+    },
+    "files/cache/sounds/vase_open": {
+      "size": 17146,
+      "crc32": "e23e94cf"
+    },
+    "files/cache/sounds/walkingarmor_varient1_step_01": {
+      "size": 9396,
+      "crc32": "278cbe05"
+    },
+    "files/cache/sounds/walkingarmor_varient1_step_02": {
+      "size": 9362,
+      "crc32": "869022a5"
+    },
+    "files/cache/sounds/walkingarmor_varient2_step_01": {
+      "size": 8788,
+      "crc32": "ff5ddf91"
+    },
+    "files/cache/sounds/walkingarmor_varient2_step_02": {
+      "size": 16580,
+      "crc32": "1a5ac9a9"
+    },
+    "files/cache/sounds/waterdrip": {
+      "size": 12228,
+      "crc32": "35ed8fd6"
+    },
+    "files/cache/sounds/whistle": {
+      "size": 37486,
+      "crc32": "7153615d"
+    },
+    "files/cache/sounds/wolf": {
+      "size": 220928,
+      "crc32": "7a421ce2"
+    },
+    "files/cache/sounds/wolf_hit_01": {
+      "size": 37574,
+      "crc32": "a27250a3"
+    },
+    "files/cache/sounds/wolf_hit_02": {
+      "size": 42930,
+      "crc32": "675ba090"
+    },
+    "files/cache/sounds/wolf_hit_03": {
+      "size": 49728,
+      "crc32": "784fdb7f"
+    },
+    "files/cache/sounds/wolf_idle_01": {
+      "size": 132918,
+      "crc32": "4e8137ae"
+    },
+    "files/cache/sounds/wolf_idle_02": {
+      "size": 142452,
+      "crc32": "2f956334"
+    },
+    "files/cache/sounds/wolf_idle_03": {
+      "size": 115836,
+      "crc32": "88fce5fe"
+    },
+    "files/cache/sounds/woodcut": {
+      "size": 94218,
+      "crc32": "3e658870"
+    },
+    "files/cache/sounds/zombi_idle_01": {
+      "size": 57330,
+      "crc32": "6dc98cfd"
+    },
+    "files/cache/sounds/zombi_idle_02": {
+      "size": 42318,
+      "crc32": "6f2eb876"
+    },
+    "files/cache/sounds/zombie_hit_01": {
+      "size": 40208,
+      "crc32": "a657e602"
+    },
+    "files/cache/sounds/zombie_hit_02": {
+      "size": 30870,
+      "crc32": "3d4872e2"
+    },
+    "files/cache/sounds/zombie_hit_03": {
+      "size": 42918,
+      "crc32": "d3731942"
+    },
+    "files/cache/spritedata/xml_allinonecache.chc": {
+      "size": 1260121,
+      "crc32": "1f666c44"
+    },
+    "files/dialogs/en/adia/adiahereisymoney.xml": {
+      "size": 434,
+      "crc32": "390ff882"
+    },
+    "files/dialogs/en/adia/adiathemilssour.xml": {
+      "size": 848,
+      "crc32": "c57aaa98"
+    },
+    "files/dialogs/en/aida/aidaattherebelparty.xml": {
+      "size": 685,
+      "crc32": "51c17de0"
+    },
+    "files/dialogs/en/arda/cooking.xml": {
+      "size": 706,
+      "crc32": "39df40f0"
+    },
+    "files/dialogs/en/arda/sweetcake.xml": {
+      "size": 1030,
+      "crc32": "3b7c1697"
+    },
+    "files/dialogs/en/arda/sweetcake_final.xml": {
+      "size": 419,
+      "crc32": "31b05cbf"
+    },
+    "files/dialogs/en/arda/sweetcakequest.xml": {
+      "size": 311,
+      "crc32": "7164a169"
+    },
+    "files/dialogs/en/arlo/arlo_s_name_in_the_necromancers_letter.xml": {
+      "size": 888,
+      "crc32": "cf75b443"
+    },
+    "files/dialogs/en/arlo/fires.xml": {
+      "size": 704,
+      "crc32": "c1731972"
+    },
+    "files/dialogs/en/arlo/packs.xml": {
+      "size": 807,
+      "crc32": "1d6d02a7"
+    },
+    "files/dialogs/en/arlo/stonetablets.xml": {
+      "size": 692,
+      "crc32": "b05215fc"
+    },
+    "files/dialogs/en/arlo/thetruth.xml": {
+      "size": 2985,
+      "crc32": "7a8db84e"
+    },
+    "files/dialogs/en/aron/asimplekey.xml": {
+      "size": 815,
+      "crc32": "1689d500"
+    },
+    "files/dialogs/en/aron/nailsandlocks.xml": {
+      "size": 1030,
+      "crc32": "fc082e49"
+    },
+    "files/dialogs/en/aron/packsandthefires.xml": {
+      "size": 912,
+      "crc32": "219849de"
+    },
+    "files/dialogs/en/aron/stonetablets.xml": {
+      "size": 373,
+      "crc32": "3bea9e3e"
+    },
+    "files/dialogs/en/aron/thegreatadventurersarmour.xml": {
+      "size": 2393,
+      "crc32": "822ea897"
+    },
+    "files/dialogs/en/aron/thegreatadventurersarmouringredients.xml": {
+      "size": 799,
+      "crc32": "05ce8c2f"
+    },
+    "files/dialogs/en/artie/artiegoodolddays.xml": {
+      "size": 1277,
+      "crc32": "86556c95"
+    },
+    "files/dialogs/en/artie/artiehereisthemedicine.xml": {
+      "size": 267,
+      "crc32": "6715c92c"
+    },
+    "files/dialogs/en/artie/artieneedanything.xml": {
+      "size": 1043,
+      "crc32": "50f48c8e"
+    },
+    "files/dialogs/en/ayla/aylakilledrs.xml": {
+      "size": 342,
+      "crc32": "712697c5"
+    },
+    "files/dialogs/en/ayla/aylastolendocuments.xml": {
+      "size": 431,
+      "crc32": "3cc24d74"
+    },
+    "files/dialogs/en/ayla/aylawelcome.xml": {
+      "size": 1621,
+      "crc32": "06aafd4d"
+    },
+    "files/dialogs/en/bardan/bardangarettlie.xml": {
+      "size": 530,
+      "crc32": "c73408f9"
+    },
+    "files/dialogs/en/bardan/bardangaretttruth.xml": {
+      "size": 507,
+      "crc32": "fe927c12"
+    },
+    "files/dialogs/en/bardan/bardanthemilkyousells.xml": {
+      "size": 985,
+      "crc32": "229c6ec8"
+    },
+    "files/dialogs/en/barnabas/dyingwomanbarnabas.xml": {
+      "size": 493,
+      "crc32": "c6044cad"
+    },
+    "files/dialogs/en/barnabas/dyingwomanbarnabasifnobarkquest.xml": {
+      "size": 429,
+      "crc32": "97bdf60d"
+    },
+    "files/dialogs/en/barnabas/fertilityofthewoods.xml": {
+      "size": 454,
+      "crc32": "6b32f7a2"
+    },
+    "files/dialogs/en/barnabas/fletaturnedintoamantis.xml": {
+      "size": 1174,
+      "crc32": "9ad8abf2"
+    },
+    "files/dialogs/en/barnabas/givesampleofspectree.xml": {
+      "size": 284,
+      "crc32": "1a4a9787"
+    },
+    "files/dialogs/en/barnabas/herearethemushrooms1.xml": {
+      "size": 307,
+      "crc32": "de5bf67e"
+    },
+    "files/dialogs/en/barnabas/herearethemushrooms2.xml": {
+      "size": 367,
+      "crc32": "a0b4c5c4"
+    },
+    "files/dialogs/en/barnabas/sampleofspectree.xml": {
+      "size": 888,
+      "crc32": "57d61a02"
+    },
+    "files/dialogs/en/barnabas/specialtreeexperiment.xml": {
+      "size": 933,
+      "crc32": "44e2252c"
+    },
+    "files/dialogs/en/barnabas/wispbottle.xml": {
+      "size": 418,
+      "crc32": "990cbbf7"
+    },
+    "files/dialogs/en/barnabas/youoweleonard.xml": {
+      "size": 1420,
+      "crc32": "4bba7484"
+    },
+    "files/dialogs/en/beggar/beggarcombined.xml": {
+      "size": 1081,
+      "crc32": "fdb31694"
+    },
+    "files/dialogs/en/beggar/beggarhello.xml": {
+      "size": 290,
+      "crc32": "05b2beef"
+    },
+    "files/dialogs/en/beggar/beggaryouneedthese.xml": {
+      "size": 197,
+      "crc32": "8e49c1cd"
+    },
+    "files/dialogs/en/benn/bennbowready.xml": {
+      "size": 372,
+      "crc32": "60cf103e"
+    },
+    "files/dialogs/en/benn/benngotthesilverbark.xml": {
+      "size": 320,
+      "crc32": "a3445e4a"
+    },
+    "files/dialogs/en/benn/bennsilverbarkbow.xml": {
+      "size": 1649,
+      "crc32": "d27ba1d1"
+    },
+    "files/dialogs/en/bigstone/bigstonealwaysgrow.xml": {
+      "size": 210,
+      "crc32": "a693d6e9"
+    },
+    "files/dialogs/en/bigstone/bigstonemorebones.xml": {
+      "size": 222,
+      "crc32": "2b742429"
+    },
+    "files/dialogs/en/bingham/secret_love_iflied.xml": {
+      "size": 313,
+      "crc32": "8f367247"
+    },
+    "files/dialogs/en/bingham/secret_love_ifliedtwo.xml": {
+      "size": 444,
+      "crc32": "d4c8f49e"
+    },
+    "files/dialogs/en/bingham/secret_love_morecoragous.xml": {
+      "size": 366,
+      "crc32": "e45b9743"
+    },
+    "files/dialogs/en/bingham/secret_love_start.xml": {
+      "size": 1242,
+      "crc32": "c5b70020"
+    },
+    "files/dialogs/en/binghamelfreda/secret_lovesuccess.xml": {
+      "size": 280,
+      "crc32": "b3de3dde"
+    },
+    "files/dialogs/en/bishop/bishopherearethepigs.xml": {
+      "size": 364,
+      "crc32": "29ad179e"
+    },
+    "files/dialogs/en/bishop/bishoptenpigs.xml": {
+      "size": 868,
+      "crc32": "0954a8ad"
+    },
+    "files/dialogs/en/blessingdialogs.xml": {
+      "size": 216,
+      "crc32": "623fc610"
+    },
+    "files/dialogs/en/bolt/boltbackfromthemine.xml": {
+      "size": 1037,
+      "crc32": "41054f96"
+    },
+    "files/dialogs/en/bolt/boltfoundthetieves.xml": {
+      "size": 1501,
+      "crc32": "c79776b9"
+    },
+    "files/dialogs/en/bolt/boltifmage.xml": {
+      "size": 1010,
+      "crc32": "58692e1f"
+    },
+    "files/dialogs/en/bolt/boltkilledivar.xml": {
+      "size": 572,
+      "crc32": "22bfb5dc"
+    },
+    "files/dialogs/en/bolt/boltreadytojoin.xml": {
+      "size": 1120,
+      "crc32": "5259c0b0"
+    },
+    "files/dialogs/en/bolt/boltwarriorifnotmage.xml": {
+      "size": 1228,
+      "crc32": "f2fe0c08"
+    },
+    "files/dialogs/en/bolt/boltwedonttrustyou.xml": {
+      "size": 221,
+      "crc32": "49e7249d"
+    },
+    "files/dialogs/en/brown/alchemylessons.xml": {
+      "size": 877,
+      "crc32": "dd8f54d8"
+    },
+    "files/dialogs/en/brown/alchemylessonscomplete.xml": {
+      "size": 394,
+      "crc32": "caf7c7b3"
+    },
+    "files/dialogs/en/brown/dyingwomanbrown.xml": {
+      "size": 555,
+      "crc32": "a0c2f547"
+    },
+    "files/dialogs/en/brown/packsandfires.xml": {
+      "size": 812,
+      "crc32": "6751f8e7"
+    },
+    "files/dialogs/en/brown/stonetablets.xml": {
+      "size": 1070,
+      "crc32": "a0550a87"
+    },
+    "files/dialogs/en/buck/explain_yourself.xml": {
+      "size": 1443,
+      "crc32": "4d48b552"
+    },
+    "files/dialogs/en/buck/smell.xml": {
+      "size": 236,
+      "crc32": "c5097b80"
+    },
+    "files/dialogs/en/cara/carastrangenoises.xml": {
+      "size": 918,
+      "crc32": "8d4fdf74"
+    },
+    "files/dialogs/en/cardew/cardewsring.xml": {
+      "size": 583,
+      "crc32": "96c42dcb"
+    },
+    "files/dialogs/en/cardew/cardewsringgiveback.xml": {
+      "size": 740,
+      "crc32": "b2152bce"
+    },
+    "files/dialogs/en/cardew/hugosdeathcardew.xml": {
+      "size": 678,
+      "crc32": "a6c1ea5e"
+    },
+    "files/dialogs/en/cardew/seenorheardanyt.xml": {
+      "size": 1058,
+      "crc32": "fb8805f7"
+    },
+    "files/dialogs/en/chief/nativesbeastisdead.xml": {
+      "size": 512,
+      "crc32": "1e1ccab9"
+    },
+    "files/dialogs/en/chief/nativestrouble.xml": {
+      "size": 999,
+      "crc32": "db38e2dd"
+    },
+    "files/dialogs/en/clay/the_betrayed_son.xml": {
+      "size": 2134,
+      "crc32": "00b3851f"
+    },
+    "files/dialogs/en/cory/coryeveryonedie.xml": {
+      "size": 393,
+      "crc32": "32fca49b"
+    },
+    "files/dialogs/en/cory/corytheforge.xml": {
+      "size": 495,
+      "crc32": "5cd6367d"
+    },
+    "files/dialogs/en/crazyoldwitch/crazyoldwitch.xml": {
+      "size": 908,
+      "crc32": "0daf476d"
+    },
+    "files/dialogs/en/creed/creedupstairs.xml": {
+      "size": 271,
+      "crc32": "c00822a6"
+    },
+    "files/dialogs/en/curerdialogs.xml": {
+      "size": 188,
+      "crc32": "005ee11a"
+    },
+    "files/dialogs/en/dane/danedeliverydone.xml": {
+      "size": 268,
+      "crc32": "ed419483"
+    },
+    "files/dialogs/en/dane/daneweedfarm.xml": {
+      "size": 1372,
+      "crc32": "07b9eb2f"
+    },
+    "files/dialogs/en/daralis/daralishelpteleportrune.xml": {
+      "size": 1800,
+      "crc32": "c31f09a7"
+    },
+    "files/dialogs/en/daralis/daralisifoundtherunes.xml": {
+      "size": 724,
+      "crc32": "30660cde"
+    },
+    "files/dialogs/en/daralis/daralistheruneiscomplete.xml": {
+      "size": 738,
+      "crc32": "07e36526"
+    },
+    "files/dialogs/en/darkhoodedfigureprismd/darkhoodedfigureprismd.xml": {
+      "size": 1045,
+      "crc32": "f27eb464"
+    },
+    "files/dialogs/en/dayna/daynainthecave.xml": {
+      "size": 593,
+      "crc32": "7f102c67"
+    },
+    "files/dialogs/en/dayna/grandpatoldmetalesaboutdruids.xml": {
+      "size": 1068,
+      "crc32": "f620eb2c"
+    },
+    "files/dialogs/en/dayna/ifoundaplaceforyou.xml": {
+      "size": 537,
+      "crc32": "6b057dda"
+    },
+    "files/dialogs/en/dayna/iheardyoucantalktoanimals.xml": {
+      "size": 504,
+      "crc32": "8fd4c98e"
+    },
+    "files/dialogs/en/dex/dexfoundtheessence.xml": {
+      "size": 614,
+      "crc32": "dac10b72"
+    },
+    "files/dialogs/en/dex/deximlookingforwork.xml": {
+      "size": 685,
+      "crc32": "261b430c"
+    },
+    "files/dialogs/en/dex/dexresurectingagolem.xml": {
+      "size": 783,
+      "crc32": "d316ab13"
+    },
+    "files/dialogs/en/diego/diegojilianhasyourbear.xml": {
+      "size": 527,
+      "crc32": "3efe45aa"
+    },
+    "files/dialogs/en/diego/diegojiliantoldeveryt.xml": {
+      "size": 620,
+      "crc32": "d54bdb29"
+    },
+    "files/dialogs/en/diego/diegothebiggestbear.xml": {
+      "size": 755,
+      "crc32": "d2241cb3"
+    },
+    "files/dialogs/en/doyle/camping.xml": {
+      "size": 507,
+      "crc32": "fede0fa7"
+    },
+    "files/dialogs/en/doyle/giantfrogs.xml": {
+      "size": 359,
+      "crc32": "5d3b6c0b"
+    },
+    "files/dialogs/en/dudley/exploretheruinswithdudley.xml": {
+      "size": 687,
+      "crc32": "ec3b4100"
+    },
+    "files/dialogs/en/dudley/rhys_picklock.xml": {
+      "size": 515,
+      "crc32": "e1c0eb83"
+    },
+    "files/dialogs/en/edith/talktoedith.xml": {
+      "size": 2044,
+      "crc32": "33960287"
+    },
+    "files/dialogs/en/edmundwinnie/beescompleted.xml": {
+      "size": 292,
+      "crc32": "fa9e0cb5"
+    },
+    "files/dialogs/en/edmundwinnie/beesforedmundandwinnie.xml": {
+      "size": 637,
+      "crc32": "1b154bde"
+    },
+    "files/dialogs/en/edmundwinnie/foodforedmundandwinnie.xml": {
+      "size": 1170,
+      "crc32": "e5f77738"
+    },
+    "files/dialogs/en/elestterr/elestterwelcome.xml": {
+      "size": 1597,
+      "crc32": "94882391"
+    },
+    "files/dialogs/en/elfreda/secret_love_message.xml": {
+      "size": 860,
+      "crc32": "94ec6747"
+    },
+    "files/dialogs/en/elfreda/secret_love_message_lie.xml": {
+      "size": 360,
+      "crc32": "f78cf981"
+    },
+    "files/dialogs/en/eliza/elizagotthewisp.xml": {
+      "size": 395,
+      "crc32": "1f9e9725"
+    },
+    "files/dialogs/en/eliza/elizarebeldemands.xml": {
+      "size": 1122,
+      "crc32": "ed6a233b"
+    },
+    "files/dialogs/en/eric/ericaftertheparty.xml": {
+      "size": 383,
+      "crc32": "8b113088"
+    },
+    "files/dialogs/en/eric/ericattherebelparty.xml": {
+      "size": 657,
+      "crc32": "acb2d39f"
+    },
+    "files/dialogs/en/eric/ericinfoonrebelparty.xml": {
+      "size": 1224,
+      "crc32": "c643ab8b"
+    },
+    "files/dialogs/en/eric/ericletsgo.xml": {
+      "size": 227,
+      "crc32": "c9e99ff4"
+    },
+    "files/dialogs/en/ewald/ewaldtheotherrealms.xml": {
+      "size": 1458,
+      "crc32": "98471949"
+    },
+    "files/dialogs/en/fay/fayimlookingforwork.xml": {
+      "size": 1152,
+      "crc32": "ffd522e4"
+    },
+    "files/dialogs/en/fay/faytransformerinfo.xml": {
+      "size": 776,
+      "crc32": "7a9d2bc8"
+    },
+    "files/dialogs/en/fitz/fiztonthefarm.xml": {
+      "size": 709,
+      "crc32": "f8bc5358"
+    },
+    "files/dialogs/en/fleming/flemingsarmournotrepaired.xml": {
+      "size": 656,
+      "crc32": "baa6a515"
+    },
+    "files/dialogs/en/fleming/flemingsarmourrepaired.xml": {
+      "size": 1159,
+      "crc32": "6410e03f"
+    },
+    "files/dialogs/en/fleming/theoldadventurerfleming.xml": {
+      "size": 2453,
+      "crc32": "b53cf231"
+    },
+    "files/dialogs/en/fleta/dyingwoman.xml": {
+      "size": 483,
+      "crc32": "e545a0f5"
+    },
+    "files/dialogs/en/fleta/givepotion.xml": {
+      "size": 435,
+      "crc32": "d90b113f"
+    },
+    "files/dialogs/en/fox/golems.xml": {
+      "size": 1193,
+      "crc32": "4cc05ce1"
+    },
+    "files/dialogs/en/fred/downthewell.xml": {
+      "size": 1502,
+      "crc32": "2aa87bd2"
+    },
+    "files/dialogs/en/fred/hugosdeath_fred.xml": {
+      "size": 1676,
+      "crc32": "2050ed22"
+    },
+    "files/dialogs/en/fred/rentaroom.xml": {
+      "size": 265,
+      "crc32": "e09b1b2b"
+    },
+    "files/dialogs/en/frogkingnightmare/frogkingnightmare.xml": {
+      "size": 644,
+      "crc32": "03e05f76"
+    },
+    "files/dialogs/en/gail/gailbackfromthemonas.xml": {
+      "size": 1500,
+      "crc32": "43fb487b"
+    },
+    "files/dialogs/en/gail/gailiwanttojoin.xml": {
+      "size": 1801,
+      "crc32": "70c09f2d"
+    },
+    "files/dialogs/en/gardener/thegardenerstory.xml": {
+      "size": 1003,
+      "crc32": "cb71a6a5"
+    },
+    "files/dialogs/en/garett/garettbackatthechurch.xml": {
+      "size": 1057,
+      "crc32": "dafe476a"
+    },
+    "files/dialogs/en/garett/garettqueeniewillbethere.xml": {
+      "size": 722,
+      "crc32": "c4e2d7b6"
+    },
+    "files/dialogs/en/garett/garettyourfathersentme.xml": {
+      "size": 1073,
+      "crc32": "7bc27c30"
+    },
+    "files/dialogs/en/gerald/abodyinhalf.xml": {
+      "size": 1309,
+      "crc32": "8645e92f"
+    },
+    "files/dialogs/en/gosfrid/overworking.xml": {
+      "size": 1458,
+      "crc32": "710e0ff3"
+    },
+    "files/dialogs/en/grandpa/cantdecode.xml": {
+      "size": 601,
+      "crc32": "e608de24"
+    },
+    "files/dialogs/en/grandpa/didthepackleave.xml": {
+      "size": 1865,
+      "crc32": "bdf7a51d"
+    },
+    "files/dialogs/en/grandpa/donewithrepairshome.xml": {
+      "size": 357,
+      "crc32": "88280142"
+    },
+    "files/dialogs/en/grandpa/foundstonetablet.xml": {
+      "size": 1173,
+      "crc32": "794580a5"
+    },
+    "files/dialogs/en/grandpa/givethreedeermeatafterhunt.xml": {
+      "size": 476,
+      "crc32": "b8230f08"
+    },
+    "files/dialogs/en/grandpa/hugosdeathgrandpa.xml": {
+      "size": 1454,
+      "crc32": "45c1011c"
+    },
+    "files/dialogs/en/grandpa/infoonstonetablets.xml": {
+      "size": 1002,
+      "crc32": "8e4c6c36"
+    },
+    "files/dialogs/en/grandpa/smokedporksausagegrandpa.xml": {
+      "size": 324,
+      "crc32": "9b7a2dd8"
+    },
+    "files/dialogs/en/grandpa/the_truth_about_darkwood.xml": {
+      "size": 2014,
+      "crc32": "cc48e379"
+    },
+    "files/dialogs/en/grandpa/thetruth.xml": {
+      "size": 1863,
+      "crc32": "f027d8d5"
+    },
+    "files/dialogs/en/grandpa/whathappened.xml": {
+      "size": 2858,
+      "crc32": "56010671"
+    },
+    "files/dialogs/en/grandpa/wherebuymaterials.xml": {
+      "size": 577,
+      "crc32": "307cc1d5"
+    },
+    "files/dialogs/en/guard_second_village/the_guard_at_the_second_village.xml": {
+      "size": 1956,
+      "crc32": "f61202d4"
+    },
+    "files/dialogs/en/guard_second_village/the_guard_s_ring.xml": {
+      "size": 893,
+      "crc32": "2af54859"
+    },
+    "files/dialogs/en/guard_warriors_camp/guardwarriorswelcome.xml": {
+      "size": 396,
+      "crc32": "3f38b567"
+    },
+    "files/dialogs/en/gui/after_release.xml": {
+      "size": 9722,
+      "crc32": "8abe7834"
+    },
+    "files/dialogs/en/gui/automatic_dialogs.xml": {
+      "size": 2716,
+      "crc32": "264e2bd6"
+    },
+    "files/dialogs/en/gui/buffs.xml": {
+      "size": 22298,
+      "crc32": "90d75533"
+    },
+    "files/dialogs/en/gui/credits.xml": {
+      "size": 5703,
+      "crc32": "b9cfbd9f"
+    },
+    "files/dialogs/en/gui/effects.xml": {
+      "size": 316,
+      "crc32": "e702336d"
+    },
+    "files/dialogs/en/gui/floating_texts.xml": {
+      "size": 20963,
+      "crc32": "f99ba1de"
+    },
+    "files/dialogs/en/gui/gui_texts.xml": {
+      "size": 47773,
+      "crc32": "e8ea09c4"
+    },
+    "files/dialogs/en/gui/layer1.xml": {
+      "size": 11496,
+      "crc32": "a7c97543"
+    },
+    "files/dialogs/en/gui/lore.xml": {
+      "size": 30010,
+      "crc32": "b4bdcfbf"
+    },
+    "files/dialogs/en/gui/npc_description.xml": {
+      "size": 31951,
+      "crc32": "e7e5115a"
+    },
+    "files/dialogs/en/gui/npc_names.xml": {
+      "size": 10423,
+      "crc32": "65a977bc"
+    },
+    "files/dialogs/en/gui/objects.xml": {
+      "size": 107392,
+      "crc32": "bbfb0c1f"
+    },
+    "files/dialogs/en/gui/quest_descriptions.xml": {
+      "size": 20834,
+      "crc32": "4fbb53bb"
+    },
+    "files/dialogs/en/gui/spells.xml": {
+      "size": 19236,
+      "crc32": "0fea4e96"
+    },
+    "files/dialogs/en/hain/the_betrayed_son_cruel.xml": {
+      "size": 430,
+      "crc32": "76e3bc9f"
+    },
+    "files/dialogs/en/hain/the_betrayed_son_where.xml": {
+      "size": 1229,
+      "crc32": "2085e56e"
+    },
+    "files/dialogs/en/harad/haradcavesmithy.xml": {
+      "size": 689,
+      "crc32": "56889686"
+    },
+    "files/dialogs/en/harad/haradcorydead.xml": {
+      "size": 498,
+      "crc32": "6a6bd045"
+    },
+    "files/dialogs/en/harad/haradtheforge.xml": {
+      "size": 586,
+      "crc32": "97555b0f"
+    },
+    "files/dialogs/en/harry/books.xml": {
+      "size": 646,
+      "crc32": "b1c0429e"
+    },
+    "files/dialogs/en/harry/tele_book.xml": {
+      "size": 896,
+      "crc32": "c5c5d5b8"
+    },
+    "files/dialogs/en/helperdialogs/howtocraftweaparm.xml": {
+      "size": 1027,
+      "crc32": "5bb7c271"
+    },
+    "files/dialogs/en/helperdialogs/howtofarm.xml": {
+      "size": 659,
+      "crc32": "9e09c701"
+    },
+    "files/dialogs/en/helperdialogs/howtosmelt.xml": {
+      "size": 837,
+      "crc32": "d29232af"
+    },
+    "files/dialogs/en/helperdialogs/howtotaimanimals.xml": {
+      "size": 1023,
+      "crc32": "7a6f51ee"
+    },
+    "files/dialogs/en/helperdialogs/howtotrap.xml": {
+      "size": 561,
+      "crc32": "20f4208c"
+    },
+    "files/dialogs/en/henry/henrygolemproblem.xml": {
+      "size": 1591,
+      "crc32": "d8a5414e"
+    },
+    "files/dialogs/en/henry/henrythegolemisdead.xml": {
+      "size": 496,
+      "crc32": "b4ab4c0d"
+    },
+    "files/dialogs/en/hugh/hugh_weapon_complete.xml": {
+      "size": 304,
+      "crc32": "50e4beaf"
+    },
+    "files/dialogs/en/hugh/the_secret_of_the_crystals_ingredients.xml": {
+      "size": 331,
+      "crc32": "67dcacd9"
+    },
+    "files/dialogs/en/hugh/the_secret_of_thecrystals.xml": {
+      "size": 1448,
+      "crc32": "5ec5457e"
+    },
+    "files/dialogs/en/ida/idasfence.xml": {
+      "size": 967,
+      "crc32": "e1a94f49"
+    },
+    "files/dialogs/en/ida/idasfencequest.xml": {
+      "size": 284,
+      "crc32": "ccf55da3"
+    },
+    "files/dialogs/en/ida/thepacksandfires.xml": {
+      "size": 588,
+      "crc32": "40978a0f"
+    },
+    "files/dialogs/en/isaac/isaacancientlinenart.xml": {
+      "size": 698,
+      "crc32": "5282d002"
+    },
+    "files/dialogs/en/isaac/isacancientlinen.xml": {
+      "size": 1299,
+      "crc32": "47efd0cc"
+    },
+    "files/dialogs/en/ivar/ivariwanttojoinwarrs.xml": {
+      "size": 915,
+      "crc32": "150ebb58"
+    },
+    "files/dialogs/en/ivo/ivoartiesmedicine.xml": {
+      "size": 364,
+      "crc32": "99da7b30"
+    },
+    "files/dialogs/en/ivo/ivomothdust.xml": {
+      "size": 1221,
+      "crc32": "86925ac0"
+    },
+    "files/dialogs/en/ivo/ivonewspirit.xml": {
+      "size": 938,
+      "crc32": "7d47ed01"
+    },
+    "files/dialogs/en/ivo/ivonotgoodenough.xml": {
+      "size": 381,
+      "crc32": "ea28054e"
+    },
+    "files/dialogs/en/ivo/ivoweed.xml": {
+      "size": 1165,
+      "crc32": "8093a64d"
+    },
+    "files/dialogs/en/ivy/ivyhello.xml": {
+      "size": 587,
+      "crc32": "8a02ad24"
+    },
+    "files/dialogs/en/jack/jacktheoldgodwood.xml": {
+      "size": 1138,
+      "crc32": "31d0b58b"
+    },
+    "files/dialogs/en/jago/jagolinen.xml": {
+      "size": 324,
+      "crc32": "b436cd12"
+    },
+    "files/dialogs/en/jilian/jilianbearkilled.xml": {
+      "size": 1399,
+      "crc32": "94d247eb"
+    },
+    "files/dialogs/en/jilian/jiliandontdoit.xml": {
+      "size": 415,
+      "crc32": "03d12e05"
+    },
+    "files/dialogs/en/jilian/jilianexoticprey.xml": {
+      "size": 1152,
+      "crc32": "384d1c6d"
+    },
+    "files/dialogs/en/jilian/jilianifbearstillalive.xml": {
+      "size": 669,
+      "crc32": "334bb142"
+    },
+    "files/dialogs/en/joana/joanaherearethebe.xml": {
+      "size": 276,
+      "crc32": "c0f542f2"
+    },
+    "files/dialogs/en/joana/joanahermet.xml": {
+      "size": 1803,
+      "crc32": "cbb07c92"
+    },
+    "files/dialogs/en/jones/furniture.xml": {
+      "size": 938,
+      "crc32": "8eafa8f2"
+    },
+    "files/dialogs/en/jones/markedtrees.xml": {
+      "size": 906,
+      "crc32": "44ba85d6"
+    },
+    "files/dialogs/en/jones/markedtreesquest.xml": {
+      "size": 303,
+      "crc32": "6d9254dd"
+    },
+    "files/dialogs/en/jones/packsandfires.xml": {
+      "size": 639,
+      "crc32": "6ef5ae54"
+    },
+    "files/dialogs/en/jorick/jorick_and_the_runes.xml": {
+      "size": 3214,
+      "crc32": "a35ec27d"
+    },
+    "files/dialogs/en/ketty/kettydestroyed.xml": {
+      "size": 317,
+      "crc32": "206f4f64"
+    },
+    "files/dialogs/en/ketty/kettythesmell.xml": {
+      "size": 497,
+      "crc32": "45e3713d"
+    },
+    "files/dialogs/en/knox/getout.xml": {
+      "size": 209,
+      "crc32": "1434fcd6"
+    },
+    "files/dialogs/en/knox/knoxhelpmefindtheremails.xml": {
+      "size": 1214,
+      "crc32": "1b70db63"
+    },
+    "files/dialogs/en/kotf/reddragonwelcome.xml": {
+      "size": 2438,
+      "crc32": "2cee6600"
+    },
+    "files/dialogs/en/kots/kotshello.xml": {
+      "size": 512,
+      "crc32": "e423753a"
+    },
+    "files/dialogs/en/kotv/kotvwelcome.xml": {
+      "size": 1230,
+      "crc32": "e4b3f862"
+    },
+    "files/dialogs/en/kyler/buck_the_murderer.xml": {
+      "size": 577,
+      "crc32": "5e4490b2"
+    },
+    "files/dialogs/en/kyler/kyler_s_information.xml": {
+      "size": 3021,
+      "crc32": "af69f7cb"
+    },
+    "files/dialogs/en/kyler/the_betrayed_son.xml": {
+      "size": 833,
+      "crc32": "fb6c156e"
+    },
+    "files/dialogs/en/lander/landerafterpayed.xml": {
+      "size": 1022,
+      "crc32": "896f87bc"
+    },
+    "files/dialogs/en/lee/leewedonttrustyou.xml": {
+      "size": 221,
+      "crc32": "49e7249d"
+    },
+    "files/dialogs/en/lee/leewelcome.xml": {
+      "size": 1759,
+      "crc32": "84357a12"
+    },
+    "files/dialogs/en/lee/leewelcomeifwarrior.xml": {
+      "size": 1192,
+      "crc32": "f74155fe"
+    },
+    "files/dialogs/en/leonard/decode_the_letter_with_leonard.xml": {
+      "size": 3466,
+      "crc32": "c23daf27"
+    },
+    "files/dialogs/en/leonard/mushrooms_for_leonard_and_the_tablet.xml": {
+      "size": 2833,
+      "crc32": "db8dc9b8"
+    },
+    "files/dialogs/en/leonard/thefires.xml": {
+      "size": 847,
+      "crc32": "14c88156"
+    },
+    "files/dialogs/en/leonard/thetruth.xml": {
+      "size": 2346,
+      "crc32": "b4fdbf46"
+    },
+    "files/dialogs/en/leonard/translatetablet.xml": {
+      "size": 1247,
+      "crc32": "f3df10df"
+    },
+    "files/dialogs/en/lew/lewdalantium.xml": {
+      "size": 771,
+      "crc32": "df11b516"
+    },
+    "files/dialogs/en/lew/lewdalantiumbars.xml": {
+      "size": 522,
+      "crc32": "201a599d"
+    },
+    "files/dialogs/en/lia/liaherbsberries.xml": {
+      "size": 353,
+      "crc32": "4d041588"
+    },
+    "files/dialogs/en/lia/liawelcome.xml": {
+      "size": 2050,
+      "crc32": "b4f813c8"
+    },
+    "files/dialogs/en/lona/lonabooksforschool.xml": {
+      "size": 1095,
+      "crc32": "2fa4d8bf"
+    },
+    "files/dialogs/en/lona/lonadonerepairs.xml": {
+      "size": 319,
+      "crc32": "2c3c0dd3"
+    },
+    "files/dialogs/en/lona/lonafoundbooks.xml": {
+      "size": 1344,
+      "crc32": "a112d1d4"
+    },
+    "files/dialogs/en/lona/lonafoundyourletter.xml": {
+      "size": 471,
+      "crc32": "b06373bb"
+    },
+    "files/dialogs/en/lyre/lyrehereisyourbeer.xml": {
+      "size": 379,
+      "crc32": "f42b0ffc"
+    },
+    "files/dialogs/en/lyre/lyreiwantojoin.xml": {
+      "size": 736,
+      "crc32": "b4856c0c"
+    },
+    "files/dialogs/en/malvin/malvinafterpriebutnosabri.xml": {
+      "size": 402,
+      "crc32": "9e19d995"
+    },
+    "files/dialogs/en/malvin/malvinafterpriestsandsabrina.xml": {
+      "size": 417,
+      "crc32": "3cdff2a0"
+    },
+    "files/dialogs/en/malvin/malvinfishyrectory.xml": {
+      "size": 1974,
+      "crc32": "a563066b"
+    },
+    "files/dialogs/en/malvin/malvinstolenornament.xml": {
+      "size": 636,
+      "crc32": "e5382135"
+    },
+    "files/dialogs/en/marry/edgars_present.xml": {
+      "size": 830,
+      "crc32": "fa27926e"
+    },
+    "files/dialogs/en/marry/found_edgars_present.xml": {
+      "size": 432,
+      "crc32": "c1eb6716"
+    },
+    "files/dialogs/en/max/maxthieveswelcome.xml": {
+      "size": 1661,
+      "crc32": "90f3ca2e"
+    },
+    "files/dialogs/en/mick/mickhelpwithbarrels.xml": {
+      "size": 1852,
+      "crc32": "88e8e72e"
+    },
+    "files/dialogs/en/mick/mickhereisthewood.xml": {
+      "size": 296,
+      "crc32": "6bd42fe1"
+    },
+    "files/dialogs/en/miller/master_thief.xml": {
+      "size": 2444,
+      "crc32": "f7729156"
+    },
+    "files/dialogs/en/miller/miller_stealbook_complete.xml": {
+      "size": 546,
+      "crc32": "981a7934"
+    },
+    "files/dialogs/en/morven/morvenaftertalkedtomalvin.xml": {
+      "size": 345,
+      "crc32": "b9f16b7e"
+    },
+    "files/dialogs/en/morven/morvenhelperofthekids.xml": {
+      "size": 478,
+      "crc32": "34d086e3"
+    },
+    "files/dialogs/en/morven/morvenimonamissionmage.xml": {
+      "size": 669,
+      "crc32": "1ba43f74"
+    },
+    "files/dialogs/en/morven/morvenimonamissionwarr.xml": {
+      "size": 672,
+      "crc32": "df7658fb"
+    },
+    "files/dialogs/en/morven/morveniwanttojoin.xml": {
+      "size": 703,
+      "crc32": "486474a8"
+    },
+    "files/dialogs/en/morven/morvennomission.xml": {
+      "size": 1364,
+      "crc32": "6d9d0a6a"
+    },
+    "files/dialogs/en/moulton/moultonhereisthepois.xml": {
+      "size": 378,
+      "crc32": "8e3757e1"
+    },
+    "files/dialogs/en/moulton/moultonpoisontherebels.xml": {
+      "size": 2473,
+      "crc32": "10655ad1"
+    },
+    "files/dialogs/en/murray/hellomurray.xml": {
+      "size": 652,
+      "crc32": "74249669"
+    },
+    "files/dialogs/en/necromancer/necromancers.xml": {
+      "size": 7037,
+      "crc32": "a16e8aa3"
+    },
+    "files/dialogs/en/neil/history.xml": {
+      "size": 1859,
+      "crc32": "623e739b"
+    },
+    "files/dialogs/en/neil/historyfirstdoc.xml": {
+      "size": 530,
+      "crc32": "764b94f9"
+    },
+    "files/dialogs/en/neil/historyseconddoc.xml": {
+      "size": 722,
+      "crc32": "a2e83352"
+    },
+    "files/dialogs/en/neil/historystart.xml": {
+      "size": 1333,
+      "crc32": "7fc6fd4c"
+    },
+    "files/dialogs/en/neil/historythirddoc.xml": {
+      "size": 805,
+      "crc32": "12200d39"
+    },
+    "files/dialogs/en/norcross/norcrossoldmona.xml": {
+      "size": 1037,
+      "crc32": "6ea18baf"
+    },
+    "files/dialogs/en/ora/orathehistoryasy.xml": {
+      "size": 563,
+      "crc32": "6f9d27c6"
+    },
+    "files/dialogs/en/orran/orranislandsgo.xml": {
+      "size": 267,
+      "crc32": "12edc8ad"
+    },
+    "files/dialogs/en/orran/orrantakemehome.xml": {
+      "size": 220,
+      "crc32": "0de3f14d"
+    },
+    "files/dialogs/en/orran/orranwelcome.xml": {
+      "size": 1095,
+      "crc32": "bba236c1"
+    },
+    "files/dialogs/en/osric/feedthepigs.xml": {
+      "size": 598,
+      "crc32": "45f876cb"
+    },
+    "files/dialogs/en/osric/feedthepigsquest.xml": {
+      "size": 441,
+      "crc32": "f9bfe222"
+    },
+    "files/dialogs/en/osric/ifoundourpig.xml": {
+      "size": 252,
+      "crc32": "954c9161"
+    },
+    "files/dialogs/en/osric/packsandfires.xml": {
+      "size": 1010,
+      "crc32": "9c48bd03"
+    },
+    "files/dialogs/en/osric/peskychickens.xml": {
+      "size": 625,
+      "crc32": "9ccd02bc"
+    },
+    "files/dialogs/en/osric/peskychickensfoundquest.xml": {
+      "size": 329,
+      "crc32": "00e543b0"
+    },
+    "files/dialogs/en/osric/stonetablets.xml": {
+      "size": 735,
+      "crc32": "36c4b637"
+    },
+    "files/dialogs/en/oswin/oswinhappenedtothewarrs.xml": {
+      "size": 752,
+      "crc32": "ffa0f6c6"
+    },
+    "files/dialogs/en/patch/patch_compatibility.xml": {
+      "size": 303,
+      "crc32": "1777c94a"
+    },
+    "files/dialogs/en/paton/patongamblingden.xml": {
+      "size": 865,
+      "crc32": "5baebfe3"
+    },
+    "files/dialogs/en/paton/patonhavethemoney.xml": {
+      "size": 755,
+      "crc32": "bf529d5e"
+    },
+    "files/dialogs/en/pell/pellduty.xml": {
+      "size": 644,
+      "crc32": "a680deb6"
+    },
+    "files/dialogs/en/pell/pellhappy.xml": {
+      "size": 410,
+      "crc32": "29cc39b4"
+    },
+    "files/dialogs/en/priests/priestsmalvinsplan.xml": {
+      "size": 1029,
+      "crc32": "1517bb01"
+    },
+    "files/dialogs/en/puby/pubydelivery.xml": {
+      "size": 691,
+      "crc32": "45a85577"
+    },
+    "files/dialogs/en/queenie/queeniegarettwouldlike.xml": {
+      "size": 485,
+      "crc32": "693f674c"
+    },
+    "files/dialogs/en/raven/ravenfoodforthechildren.xml": {
+      "size": 1038,
+      "crc32": "a3e81627"
+    },
+    "files/dialogs/en/raven/ravenhereissomefood.xml": {
+      "size": 364,
+      "crc32": "4cf883dc"
+    },
+    "files/dialogs/en/recipestrainingdialogs.xml": {
+      "size": 212,
+      "crc32": "706f1faa"
+    },
+    "files/dialogs/en/redtree/redtreebad.xml": {
+      "size": 263,
+      "crc32": "85362f00"
+    },
+    "files/dialogs/en/redtree/redtreegood.xml": {
+      "size": 266,
+      "crc32": "df9d3fea"
+    },
+    "files/dialogs/en/repairerdialogs.xml": {
+      "size": 209,
+      "crc32": "373709ce"
+    },
+    "files/dialogs/en/rhys/cardewsringrhys.xml": {
+      "size": 2132,
+      "crc32": "a0608bbb"
+    },
+    "files/dialogs/en/rhys/rhyssbusiness.xml": {
+      "size": 648,
+      "crc32": "229c7d5a"
+    },
+    "files/dialogs/en/rhys/rhyssnewequipment.xml": {
+      "size": 280,
+      "crc32": "c5d5cbaa"
+    },
+    "files/dialogs/en/rider/riderdefeated.xml": {
+      "size": 379,
+      "crc32": "bb2a60e5"
+    },
+    "files/dialogs/en/rider/ridereadytofight.xml": {
+      "size": 202,
+      "crc32": "ffdc2322"
+    },
+    "files/dialogs/en/rider/rideriwanttojoin.xml": {
+      "size": 962,
+      "crc32": "2d1e286f"
+    },
+    "files/dialogs/en/rigg/riggtheasylum.xml": {
+      "size": 909,
+      "crc32": "e83c4bac"
+    },
+    "files/dialogs/en/roberta/robertadoyouhaveacure.xml": {
+      "size": 577,
+      "crc32": "6c24c364"
+    },
+    "files/dialogs/en/roberta/robertaherearetheglands.xml": {
+      "size": 298,
+      "crc32": "0397993a"
+    },
+    "files/dialogs/en/roberta/robertahereisthepet.xml": {
+      "size": 879,
+      "crc32": "3e463428"
+    },
+    "files/dialogs/en/roberta/robertaimback.xml": {
+      "size": 253,
+      "crc32": "440e8bee"
+    },
+    "files/dialogs/en/roberta/robertaneedspet.xml": {
+      "size": 1589,
+      "crc32": "f08920cb"
+    },
+    "files/dialogs/en/rod/rodimlookingforwork.xml": {
+      "size": 891,
+      "crc32": "2a5c51e2"
+    },
+    "files/dialogs/en/rod/rodwakenupgar.xml": {
+      "size": 523,
+      "crc32": "df9fc20d"
+    },
+    "files/dialogs/en/rolf/rolfwelcome.xml": {
+      "size": 1040,
+      "crc32": "afaee616"
+    },
+    "files/dialogs/en/rolf/trollcarcass.xml": {
+      "size": 490,
+      "crc32": "41befa41"
+    },
+    "files/dialogs/en/ronius/hereismurray.xml": {
+      "size": 948,
+      "crc32": "a92ec061"
+    },
+    "files/dialogs/en/ronius/nomurray.xml": {
+      "size": 1008,
+      "crc32": "944a0a08"
+    },
+    "files/dialogs/en/ronius/whatareyoudoing.xml": {
+      "size": 1424,
+      "crc32": "53824729"
+    },
+    "files/dialogs/en/sabrina/sabrinaaftertalkedmalvin.xml": {
+      "size": 691,
+      "crc32": "813aba0a"
+    },
+    "files/dialogs/en/sabrina/sabrinaaftertherebpart.xml": {
+      "size": 450,
+      "crc32": "f50fffeb"
+    },
+    "files/dialogs/en/sabrina/sabrinaattherebelpa.xml": {
+      "size": 561,
+      "crc32": "0c9f6d4c"
+    },
+    "files/dialogs/en/sabrina/sabrinazelmamissing.xml": {
+      "size": 751,
+      "crc32": "f55825b5"
+    },
+    "files/dialogs/en/spelltrainer.xml": {
+      "size": 218,
+      "crc32": "ef331419"
+    },
+    "files/dialogs/en/spike/a_noisy_troll.xml": {
+      "size": 867,
+      "crc32": "1c5e2577"
+    },
+    "files/dialogs/en/spike/a_noisy_troll_completed.xml": {
+      "size": 333,
+      "crc32": "b05d1e85"
+    },
+    "files/dialogs/en/spike/alone_player.xml": {
+      "size": 1102,
+      "crc32": "8856169d"
+    },
+    "files/dialogs/en/strangethaler.xml": {
+      "size": 154,
+      "crc32": "14170513"
+    },
+    "files/dialogs/en/thurza/haveyouseenanything.xml": {
+      "size": 1445,
+      "crc32": "068213fb"
+    },
+    "files/dialogs/en/thurza/missinghusband.xml": {
+      "size": 982,
+      "crc32": "3eb7ec14"
+    },
+    "files/dialogs/en/thurza/missinghusband2.xml": {
+      "size": 624,
+      "crc32": "68d4ab28"
+    },
+    "files/dialogs/en/thurza/missinghusband3.xml": {
+      "size": 1065,
+      "crc32": "bd0b108b"
+    },
+    "files/dialogs/en/thurza/missinghusband4.xml": {
+      "size": 363,
+      "crc32": "02aa446a"
+    },
+    "files/dialogs/en/tilford/tilfordrebelattacks.xml": {
+      "size": 927,
+      "crc32": "459cb95f"
+    },
+    "files/dialogs/en/tina/tinamissingfriends.xml": {
+      "size": 1853,
+      "crc32": "4a5b76d7"
+    },
+    "files/dialogs/en/tina/tinatrollcasaend.xml": {
+      "size": 615,
+      "crc32": "0fe1c3b7"
+    },
+    "files/dialogs/en/torric/torricarena.xml": {
+      "size": 512,
+      "crc32": "3c6f6364"
+    },
+    "files/dialogs/en/torric/torrichello.xml": {
+      "size": 282,
+      "crc32": "3942f3fc"
+    },
+    "files/dialogs/en/torric/torricwine.xml": {
+      "size": 942,
+      "crc32": "4c31e07d"
+    },
+    "files/dialogs/en/tot/tot.xml": {
+      "size": 206,
+      "crc32": "848258ba"
+    },
+    "files/dialogs/en/tradedialogs.xml": {
+      "size": 536,
+      "crc32": "e531f1cb"
+    },
+    "files/dialogs/en/trainingdialogs.xml": {
+      "size": 286,
+      "crc32": "9d85fa43"
+    },
+    "files/dialogs/en/ulger/ulgeraftertalkharad.xml": {
+      "size": 1205,
+      "crc32": "e9a45ce3"
+    },
+    "files/dialogs/en/ulger/ulgerdalantiumarmor.xml": {
+      "size": 474,
+      "crc32": "a09584ef"
+    },
+    "files/dialogs/en/ulger/ulgersmreadytalkedtoharad.xml": {
+      "size": 439,
+      "crc32": "a5c0783d"
+    },
+    "files/dialogs/en/ulger/ulgerthearmor.xml": {
+      "size": 388,
+      "crc32": "5db6145d"
+    },
+    "files/dialogs/en/ulger/ulgertheforgeneedsnewbl.xml": {
+      "size": 914,
+      "crc32": "9b77f8a4"
+    },
+    "files/dialogs/en/ullok/ullokkilledthemonst.xml": {
+      "size": 314,
+      "crc32": "cd2e2706"
+    },
+    "files/dialogs/en/ullok/ullokmonsterofthedeep.xml": {
+      "size": 1375,
+      "crc32": "3dcb92d1"
+    },
+    "files/dialogs/en/una/unafishing.xml": {
+      "size": 1240,
+      "crc32": "2bbd5165"
+    },
+    "files/dialogs/en/una/unalinen.xml": {
+      "size": 305,
+      "crc32": "0ce26950"
+    },
+    "files/dialogs/en/van/vangotthreevotes.xml": {
+      "size": 1146,
+      "crc32": "ebf1aa44"
+    },
+    "files/dialogs/en/van/vanhereisxy.xml": {
+      "size": 503,
+      "crc32": "87de4bcf"
+    },
+    "files/dialogs/en/van/vanrecruits.xml": {
+      "size": 1303,
+      "crc32": "15be81e7"
+    },
+    "files/dialogs/en/vega/vegawelcome.xml": {
+      "size": 224,
+      "crc32": "0cca086f"
+    },
+    "files/dialogs/en/vena/cantsleep.xml": {
+      "size": 516,
+      "crc32": "63efde32"
+    },
+    "files/dialogs/en/vena/cantsleepquest.xml": {
+      "size": 297,
+      "crc32": "fb274f0e"
+    },
+    "files/dialogs/en/verne/verneghostofawoman.xml": {
+      "size": 842,
+      "crc32": "8b60d1e6"
+    },
+    "files/dialogs/en/vernon/vernoninn.xml": {
+      "size": 399,
+      "crc32": "46cf357e"
+    },
+    "files/dialogs/en/videl/videltheoldmona.xml": {
+      "size": 2147,
+      "crc32": "bd8a8c0f"
+    },
+    "files/dialogs/en/walker/a_cape_of_a_warlock.xml": {
+      "size": 466,
+      "crc32": "08157557"
+    },
+    "files/dialogs/en/walker/a_human_skull_for_walker.xml": {
+      "size": 773,
+      "crc32": "2bbbe941"
+    },
+    "files/dialogs/en/walker/black_blindweed_for_walker.xml": {
+      "size": 600,
+      "crc32": "0ea98614"
+    },
+    "files/dialogs/en/walker/walker_the_alchemist_start.xml": {
+      "size": 981,
+      "crc32": "45ccc0ec"
+    },
+    "files/dialogs/en/ward/wardhereistheweed.xml": {
+      "size": 443,
+      "crc32": "f14149f8"
+    },
+    "files/dialogs/en/ward/wardiwanttojoin.xml": {
+      "size": 1459,
+      "crc32": "c3417945"
+    },
+    "files/dialogs/en/whiteguardian/dragonsgettheremains.xml": {
+      "size": 255,
+      "crc32": "f3ba91e8"
+    },
+    "files/dialogs/en/whiteguardian/dragonsgotallremains.xml": {
+      "size": 386,
+      "crc32": "27028b1a"
+    },
+    "files/dialogs/en/whiteguardian/whiteguardianbackfromtc.xml": {
+      "size": 2391,
+      "crc32": "14ba92c4"
+    },
+    "files/dialogs/en/whiteguardian/whiteguardianwelcome.xml": {
+      "size": 1131,
+      "crc32": "f2a0dee4"
+    },
+    "files/dialogs/en/wilson/ask_wilson_about_arlo.xml": {
+      "size": 1096,
+      "crc32": "c00c82be"
+    },
+    "files/dialogs/en/workersdarkwood/overworking_convincedgosfrid.xml": {
+      "size": 344,
+      "crc32": "45901835"
+    },
+    "files/dialogs/en/workersdarkwood/overworking_failed.xml": {
+      "size": 286,
+      "crc32": "7b25b47a"
+    },
+    "files/dialogs/en/workersdarkwood/overworking_start.xml": {
+      "size": 1323,
+      "crc32": "cf49124c"
+    },
+    "files/dialogs/en/worldbosses/blackclaw.xml": {
+      "size": 323,
+      "crc32": "66070a5e"
+    },
+    "files/dialogs/en/worldbosses/blackwidow.xml": {
+      "size": 296,
+      "crc32": "4e4ba034"
+    },
+    "files/dialogs/en/worldbosses/clott.xml": {
+      "size": 355,
+      "crc32": "51b0922e"
+    },
+    "files/dialogs/en/worldbosses/leaderofthepack.xml": {
+      "size": 273,
+      "crc32": "93e07af4"
+    },
+    "files/dialogs/en/worldbosses/queenoftheworms.xml": {
+      "size": 358,
+      "crc32": "ceee0e5f"
+    },
+    "files/dialogs/en/worldbosses/themountain.xml": {
+      "size": 398,
+      "crc32": "fbfffe05"
+    },
+    "files/dialogs/en/worldbosses/thetoad.xml": {
+      "size": 410,
+      "crc32": "67055988"
+    },
+    "files/dialogs/en/worrel/worreldestroyed.xml": {
+      "size": 240,
+      "crc32": "372e68bd"
+    },
+    "files/dialogs/en/worrel/worrelthesmell.xml": {
+      "size": 523,
+      "crc32": "ea0f008b"
+    },
+    "files/dialogs/en/xander/xanderhistory.xml": {
+      "size": 1458,
+      "crc32": "351576d9"
+    },
+    "files/dialogs/en/zayin/zayinhereisguitar.xml": {
+      "size": 920,
+      "crc32": "59384ae3"
+    },
+    "files/dialogs/en/zayin/zayinwelcome.xml": {
+      "size": 965,
+      "crc32": "eb89550e"
+    },
+    "files/dialogs/en/zelma/zelmatrollcasa.xml": {
+      "size": 797,
+      "crc32": "4b44ed09"
+    },
+    "files/editor/mapediticon.GIF": {
+      "size": 996,
+      "crc32": "c836632c"
+    },
+    "files/icons/mac_icon.png": {
+      "size": 33503,
+      "crc32": "47695095"
+    },
+    "files/icons/win_icon1.png": {
+      "size": 19322,
+      "crc32": "14354b40"
+    },
+    "files/icons/win_icon2.png": {
+      "size": 19518,
+      "crc32": "6c1f8036"
+    },
+    "files/maps/balance.obc": {
+      "size": 13476,
+      "crc32": "6e6e88c4"
+    },
+    "files/maps/balrum0.obc": {
+      "size": 14241,
+      "crc32": "b57810b4"
+    },
+    "files/maps/balrum1.obc": {
+      "size": 263159,
+      "crc32": "2c1c5880"
+    },
+    "files/maps/balrum2.obc": {
+      "size": 282713,
+      "crc32": "746bce9a"
+    },
+    "files/maps/balrum2underg.obc": {
+      "size": 7428,
+      "crc32": "8cf6ec4d"
+    },
+    "files/maps/balrum3.obc": {
+      "size": 270847,
+      "crc32": "c39db3db"
+    },
+    "files/maps/balrum3underg.obc": {
+      "size": 7881,
+      "crc32": "b566897d"
+    },
+    "files/maps/balrum4.obc": {
+      "size": 267676,
+      "crc32": "8b613fc3"
+    },
+    "files/maps/balrum4underg.obc": {
+      "size": 88270,
+      "crc32": "06b66eba"
+    },
+    "files/maps/balrumpalm1.obc": {
+      "size": 45492,
+      "crc32": "a96944ee"
+    },
+    "files/maps/balrumpassage.obc": {
+      "size": 1984,
+      "crc32": "fa03ea2f"
+    },
+    "files/maps/balrumplains1.obc": {
+      "size": 83117,
+      "crc32": "c2c78e25"
+    },
+    "files/maps/barrels.obc": {
+      "size": 3410,
+      "crc32": "0f531f37"
+    },
+    "files/maps/bearcave01.obc": {
+      "size": 4097,
+      "crc32": "c2be1b52"
+    },
+    "files/maps/beetlecave.obc": {
+      "size": 12262,
+      "crc32": "c2e988a3"
+    },
+    "files/maps/big_stonegolemdungeon.obc": {
+      "size": 10098,
+      "crc32": "aa3e9734"
+    },
+    "files/maps/bodyinhalfdungeon.obc": {
+      "size": 3233,
+      "crc32": "ae54b459"
+    },
+    "files/maps/caveofthemissmage.obc": {
+      "size": 12249,
+      "crc32": "6441abd5"
+    },
+    "files/maps/changingcorridors.obc": {
+      "size": 6182,
+      "crc32": "0c54d42e"
+    },
+    "files/maps/completedark.obc": {
+      "size": 1609,
+      "crc32": "aa2d2002"
+    },
+    "files/maps/countdown.obc": {
+      "size": 2034,
+      "crc32": "5e91d04a"
+    },
+    "files/maps/crazyoldwitch.obc": {
+      "size": 5556,
+      "crc32": "7533636c"
+    },
+    "files/maps/crypts1.obc": {
+      "size": 3195,
+      "crc32": "2d63a75b"
+    },
+    "files/maps/crystaldungeon01.obc": {
+      "size": 10889,
+      "crc32": "32f4ff38"
+    },
+    "files/maps/darkwood1.obc": {
+      "size": 269879,
+      "crc32": "2f58ebd9"
+    },
+    "files/maps/darkwood1cs.obc": {
+      "size": 263453,
+      "crc32": "0e5c7b70"
+    },
+    "files/maps/darkwood2.obc": {
+      "size": 238538,
+      "crc32": "e97dd9fc"
+    },
+    "files/maps/darkwood3.obc": {
+      "size": 237702,
+      "crc32": "80aa0965"
+    },
+    "files/maps/darkwood4.obc": {
+      "size": 252404,
+      "crc32": "bfe98a6d"
+    },
+    "files/maps/daynascave.obc": {
+      "size": 3623,
+      "crc32": "9390e8f7"
+    },
+    "files/maps/desert1.obc": {
+      "size": 158203,
+      "crc32": "c93df23d"
+    },
+    "files/maps/desert2.obc": {
+      "size": 41985,
+      "crc32": "c48e7ea3"
+    },
+    "files/maps/desert_dung1.obc": {
+      "size": 14571,
+      "crc32": "17b84b68"
+    },
+    "files/maps/dooropenwithlight.obc": {
+      "size": 2833,
+      "crc32": "c77fe57a"
+    },
+    "files/maps/downthewell.obc": {
+      "size": 813,
+      "crc32": "5bf1ec78"
+    },
+    "files/maps/everchangingwalls.obc": {
+      "size": 3235,
+      "crc32": "01a5c4a5"
+    },
+    "files/maps/exploration.obc": {
+      "size": 6472,
+      "crc32": "38aabb2d"
+    },
+    "files/maps/faceyourself.obc": {
+      "size": 2080,
+      "crc32": "603fb487"
+    },
+    "files/maps/frogkingnightmare.obc": {
+      "size": 1073,
+      "crc32": "66365e36"
+    },
+    "files/maps/frogkingnightmarecs.obc": {
+      "size": 1074,
+      "crc32": "5f0d2b10"
+    },
+    "files/maps/frogsswampcave.obc": {
+      "size": 5130,
+      "crc32": "5fe54e5c"
+    },
+    "files/maps/ghostbox.obc": {
+      "size": 1618,
+      "crc32": "58bdf090"
+    },
+    "files/maps/ghostrealm.obc": {
+      "size": 2191,
+      "crc32": "1ee16168"
+    },
+    "files/maps/goldgolem.obc": {
+      "size": 2014,
+      "crc32": "21fcd225"
+    },
+    "files/maps/illusionofdanger.obc": {
+      "size": 9002,
+      "crc32": "6bec7b6d"
+    },
+    "files/maps/intro.obc": {
+      "size": 2954,
+      "crc32": "a2fe3f9d"
+    },
+    "files/maps/iseeyou.obc": {
+      "size": 2752,
+      "crc32": "e16b88d8"
+    },
+    "files/maps/islands1.obc": {
+      "size": 34429,
+      "crc32": "feb0f6d1"
+    },
+    "files/maps/kingscrypt.obc": {
+      "size": 1607,
+      "crc32": "73f53cc4"
+    },
+    "files/maps/labirinth.obc": {
+      "size": 10718,
+      "crc32": "23664f6e"
+    },
+    "files/maps/larvadungeon01.obc": {
+      "size": 11154,
+      "crc32": "ac1fc643"
+    },
+    "files/maps/leverdungeon.obc": {
+      "size": 2840,
+      "crc32": "01b47745"
+    },
+    "files/maps/lightsdungeon.obc": {
+      "size": 7962,
+      "crc32": "40614069"
+    },
+    "files/maps/lizardcave.obc": {
+      "size": 42011,
+      "crc32": "aa85047c"
+    },
+    "files/maps/loop.obc": {
+      "size": 24325,
+      "crc32": "65afd7da"
+    },
+    "files/maps/lowercrypts1.obc": {
+      "size": 13804,
+      "crc32": "83c671e6"
+    },
+    "files/maps/lowercryptscs.obc": {
+      "size": 13274,
+      "crc32": "ba7afe84"
+    },
+    "files/maps/magetower0.obc": {
+      "size": 8423,
+      "crc32": "714ceccf"
+    },
+    "files/maps/magetower1.obc": {
+      "size": 2510,
+      "crc32": "c2171b1f"
+    },
+    "files/maps/magetower2.obc": {
+      "size": 4257,
+      "crc32": "a487158b"
+    },
+    "files/maps/mainmenu.obc": {
+      "size": 3287,
+      "crc32": "1f7cf846"
+    },
+    "files/maps/nasrusvessel.obc": {
+      "size": 3267,
+      "crc32": "629ea149"
+    },
+    "files/maps/oldcoalmine.obc": {
+      "size": 12170,
+      "crc32": "9e061640"
+    },
+    "files/maps/oldmine.obc": {
+      "size": 23284,
+      "crc32": "9323701c"
+    },
+    "files/maps/onlyarat.obc": {
+      "size": 2404,
+      "crc32": "20d47163"
+    },
+    "files/maps/poisongas.obc": {
+      "size": 2990,
+      "crc32": "846f8591"
+    },
+    "files/maps/pressureplatepet.obc": {
+      "size": 3372,
+      "crc32": "9cac7cfb"
+    },
+    "files/maps/prismdung.obc": {
+      "size": 3116,
+      "crc32": "73dd8a71"
+    },
+    "files/maps/raptorcave.obc": {
+      "size": 12073,
+      "crc32": "b7d47c9d"
+    },
+    "files/maps/rebelparty.obc": {
+      "size": 963,
+      "crc32": "c057ee2f"
+    },
+    "files/maps/reddragonlair.obc": {
+      "size": 4337,
+      "crc32": "3825f00c"
+    },
+    "files/maps/safeplace.obc": {
+      "size": 17024,
+      "crc32": "13f44b6d"
+    },
+    "files/maps/scarabswarm.obc": {
+      "size": 4030,
+      "crc32": "57af2afe"
+    },
+    "files/maps/secretmageslibrary.obc": {
+      "size": 3033,
+      "crc32": "c5f27383"
+    },
+    "files/maps/smallcave.obc": {
+      "size": 837,
+      "crc32": "300675f1"
+    },
+    "files/maps/spiderdungeon01.obc": {
+      "size": 9593,
+      "crc32": "2e1c053a"
+    },
+    "files/maps/spiderdungupper.obc": {
+      "size": 704,
+      "crc32": "fb4dcf63"
+    },
+    "files/maps/spidernightmare.obc": {
+      "size": 849,
+      "crc32": "238af14a"
+    },
+    "files/maps/stonegolemdungeon01.obc": {
+      "size": 4730,
+      "crc32": "f267e5c0"
+    },
+    "files/maps/thevoid.obc": {
+      "size": 3007,
+      "crc32": "57bac025"
+    },
+    "files/maps/theyneedfood.obc": {
+      "size": 3117,
+      "crc32": "0cc44442"
+    },
+    "files/maps/thousandtraps.obc": {
+      "size": 3033,
+      "crc32": "2a8cd0e0"
+    },
+    "files/maps/topofthetower.obc": {
+      "size": 2048,
+      "crc32": "682cefa4"
+    },
+    "files/maps/torture.obc": {
+      "size": 3007,
+      "crc32": "644f6dbe"
+    },
+    "files/maps/trailerdragon.obc": {
+      "size": 3107,
+      "crc32": "ecaa0d86"
+    },
+    "files/maps/undead1.obc": {
+      "size": 31691,
+      "crc32": "7b32628c"
+    },
+    "files/maps/undeadlands1.obc": {
+      "size": 87491,
+      "crc32": "66d0fef0"
+    },
+    "files/maps/undergroundcity.obc": {
+      "size": 46640,
+      "crc32": "a4498cf5"
+    },
+    "files/maps/undpathchurch.obc": {
+      "size": 1424,
+      "crc32": "fb103859"
+    },
+    "files/maps/wallsnightmare.obc": {
+      "size": 869,
+      "crc32": "f729c83a"
+    },
+    "files/maps/watercellar.obc": {
+      "size": 1982,
+      "crc32": "1ef31352"
+    },
+    "files/maps/wolfcave.obc": {
+      "size": 10558,
+      "crc32": "f095b42f"
+    },
+    "files/sounds/a_deadly_dance": {
+      "size": 1329598,
+      "crc32": "85e5cbee"
+    },
+    "files/sounds/a_test_of_strength": {
+      "size": 996674,
+      "crc32": "096cc551"
+    },
+    "files/sounds/ambient_01": {
+      "size": 43225,
+      "crc32": "34eac36b"
+    },
+    "files/sounds/ambient_02": {
+      "size": 81919,
+      "crc32": "3ce3e78c"
+    },
+    "files/sounds/ambient_03": {
+      "size": 64917,
+      "crc32": "b439fae6"
+    },
+    "files/sounds/ambient_beehive": {
+      "size": 218529,
+      "crc32": "73352651"
+    },
+    "files/sounds/ambient_bird_01": {
+      "size": 11246,
+      "crc32": "a6105889"
+    },
+    "files/sounds/ambient_bird_02": {
+      "size": 6926,
+      "crc32": "d5f2294e"
+    },
+    "files/sounds/ambient_bird_03": {
+      "size": 9357,
+      "crc32": "c2d28c8e"
+    },
+    "files/sounds/ambient_bird_04": {
+      "size": 6413,
+      "crc32": "c0a5942b"
+    },
+    "files/sounds/ambient_bird_05": {
+      "size": 11888,
+      "crc32": "40cfa7b0"
+    },
+    "files/sounds/ambient_bird_06": {
+      "size": 5911,
+      "crc32": "148a295d"
+    },
+    "files/sounds/ambient_bird_07": {
+      "size": 17770,
+      "crc32": "47ee4092"
+    },
+    "files/sounds/ambient_fly_01": {
+      "size": 19182,
+      "crc32": "647d258c"
+    },
+    "files/sounds/ambient_fly_02": {
+      "size": 10364,
+      "crc32": "412b87e5"
+    },
+    "files/sounds/ambient_inn": {
+      "size": 89778,
+      "crc32": "8ae7b912"
+    },
+    "files/sounds/ambient_jungle01": {
+      "size": 14734,
+      "crc32": "a86d840e"
+    },
+    "files/sounds/ambient_jungle02": {
+      "size": 32526,
+      "crc32": "b8afc8fe"
+    },
+    "files/sounds/ambient_nightbird_01": {
+      "size": 16033,
+      "crc32": "98e3c24d"
+    },
+    "files/sounds/ambient_nightbird_02": {
+      "size": 20819,
+      "crc32": "4ec710de"
+    },
+    "files/sounds/ambient_raven_01": {
+      "size": 5581,
+      "crc32": "52d3c970"
+    },
+    "files/sounds/ambient_raven_02": {
+      "size": 5626,
+      "crc32": "56a4cc77"
+    },
+    "files/sounds/ambient_swamp": {
+      "size": 322841,
+      "crc32": "3a475855"
+    },
+    "files/sounds/ambient_temple": {
+      "size": 75486,
+      "crc32": "ecabd10a"
+    },
+    "files/sounds/ambient_undergroundcity": {
+      "size": 81752,
+      "crc32": "4fb4fa90"
+    },
+    "files/sounds/ambient_water": {
+      "size": 169022,
+      "crc32": "b64c16ee"
+    },
+    "files/sounds/ambient_wind": {
+      "size": 11081,
+      "crc32": "171bcb6d"
+    },
+    "files/sounds/arrow_hit": {
+      "size": 9693,
+      "crc32": "cd00eebd"
+    },
+    "files/sounds/ask": {
+      "size": 20012,
+      "crc32": "849f6d87"
+    },
+    "files/sounds/balrum_main_theme": {
+      "size": 1729606,
+      "crc32": "cef605c7"
+    },
+    "files/sounds/barrel_close": {
+      "size": 14837,
+      "crc32": "9be06ab6"
+    },
+    "files/sounds/barrel_open": {
+      "size": 14089,
+      "crc32": "9e6a322d"
+    },
+    "files/sounds/bear_hit_01": {
+      "size": 13258,
+      "crc32": "2c3381fa"
+    },
+    "files/sounds/bear_hit_02": {
+      "size": 13825,
+      "crc32": "d64d3f1f"
+    },
+    "files/sounds/bear_hit_03": {
+      "size": 11663,
+      "crc32": "0c66f403"
+    },
+    "files/sounds/bear_hit_04": {
+      "size": 13341,
+      "crc32": "b4ba67f4"
+    },
+    "files/sounds/bear_hit_05": {
+      "size": 12381,
+      "crc32": "13b261a2"
+    },
+    "files/sounds/bear_killed_01": {
+      "size": 10612,
+      "crc32": "e16e3b1a"
+    },
+    "files/sounds/bear_killed_02": {
+      "size": 7934,
+      "crc32": "d85a4368"
+    },
+    "files/sounds/bear_step1": {
+      "size": 10093,
+      "crc32": "256079ce"
+    },
+    "files/sounds/bear_step2": {
+      "size": 11311,
+      "crc32": "0e1fbfd1"
+    },
+    "files/sounds/beetle_hit_01": {
+      "size": 10422,
+      "crc32": "8486e208"
+    },
+    "files/sounds/beetle_hit_02": {
+      "size": 11171,
+      "crc32": "83bbd961"
+    },
+    "files/sounds/beetle_hit_03": {
+      "size": 10136,
+      "crc32": "5fbc922d"
+    },
+    "files/sounds/beetle_step_01": {
+      "size": 11552,
+      "crc32": "4daeb190"
+    },
+    "files/sounds/beetle_step_02": {
+      "size": 12162,
+      "crc32": "aa5c3235"
+    },
+    "files/sounds/birdsong": {
+      "size": 32031,
+      "crc32": "263de2af"
+    },
+    "files/sounds/blacksmithing_01": {
+      "size": 14409,
+      "crc32": "3685b95d"
+    },
+    "files/sounds/blacksmithing_02": {
+      "size": 14689,
+      "crc32": "8ca123d7"
+    },
+    "files/sounds/blacksmithing_03": {
+      "size": 14921,
+      "crc32": "8e90abae"
+    },
+    "files/sounds/bloodboom": {
+      "size": 23351,
+      "crc32": "5d9607b0"
+    },
+    "files/sounds/bone_fracture": {
+      "size": 8901,
+      "crc32": "10aee86e"
+    },
+    "files/sounds/bonecreatures_step_01": {
+      "size": 10022,
+      "crc32": "770b9bcc"
+    },
+    "files/sounds/bonecreatures_step_02": {
+      "size": 9716,
+      "crc32": "6028baf4"
+    },
+    "files/sounds/bookshelf_open": {
+      "size": 12181,
+      "crc32": "d246b927"
+    },
+    "files/sounds/cave_ambient": {
+      "size": 355810,
+      "crc32": "8da1303f"
+    },
+    "files/sounds/centipede_hit_01": {
+      "size": 13077,
+      "crc32": "f15f5c94"
+    },
+    "files/sounds/centipede_hit_02": {
+      "size": 12402,
+      "crc32": "eaf88b21"
+    },
+    "files/sounds/centipede_hit_03": {
+      "size": 9862,
+      "crc32": "21e5b789"
+    },
+    "files/sounds/centipede_hit_04": {
+      "size": 12426,
+      "crc32": "8f2191b6"
+    },
+    "files/sounds/centipede_step_01": {
+      "size": 7058,
+      "crc32": "67c49cd8"
+    },
+    "files/sounds/centipede_step_02": {
+      "size": 9298,
+      "crc32": "75d2b049"
+    },
+    "files/sounds/chest_close": {
+      "size": 19669,
+      "crc32": "d0caa1e1"
+    },
+    "files/sounds/chest_open": {
+      "size": 12456,
+      "crc32": "440c3c58"
+    },
+    "files/sounds/chicken_idle_01": {
+      "size": 18839,
+      "crc32": "474b663b"
+    },
+    "files/sounds/chicken_idle_02": {
+      "size": 8229,
+      "crc32": "f6621743"
+    },
+    "files/sounds/chicken_idle_03": {
+      "size": 6406,
+      "crc32": "071229ef"
+    },
+    "files/sounds/chicken_idle_04": {
+      "size": 5323,
+      "crc32": "22e684e8"
+    },
+    "files/sounds/chicken_killed_01": {
+      "size": 9113,
+      "crc32": "c1e40ada"
+    },
+    "files/sounds/chicken_killed_02": {
+      "size": 10017,
+      "crc32": "7d65147e"
+    },
+    "files/sounds/closed_door_chest": {
+      "size": 11807,
+      "crc32": "1bc78aad"
+    },
+    "files/sounds/clothinventory": {
+      "size": 11466,
+      "crc32": "26323f84"
+    },
+    "files/sounds/cock": {
+      "size": 23425,
+      "crc32": "cb4e76d7"
+    },
+    "files/sounds/combat_bow_fire": {
+      "size": 7208,
+      "crc32": "432ff273"
+    },
+    "files/sounds/combat_bow_fire_02": {
+      "size": 7315,
+      "crc32": "fdfd7c72"
+    },
+    "files/sounds/combat_miss_01": {
+      "size": 13898,
+      "crc32": "0e58b106"
+    },
+    "files/sounds/combat_miss_02": {
+      "size": 6631,
+      "crc32": "9296c49e"
+    },
+    "files/sounds/combat_parry": {
+      "size": 10259,
+      "crc32": "cad11a14"
+    },
+    "files/sounds/combat_trap": {
+      "size": 9770,
+      "crc32": "a8a232d9"
+    },
+    "files/sounds/combat_trap_activate": {
+      "size": 20839,
+      "crc32": "9fadfa59"
+    },
+    "files/sounds/combat_trap_deactivate_failed": {
+      "size": 14926,
+      "crc32": "32cc204d"
+    },
+    "files/sounds/combat_trap_deactivate_success": {
+      "size": 12857,
+      "crc32": "12bdfaa6"
+    },
+    "files/sounds/combat_trap_fire": {
+      "size": 15855,
+      "crc32": "c6410810"
+    },
+    "files/sounds/combat_trap_freeze": {
+      "size": 15106,
+      "crc32": "2ddf47ed"
+    },
+    "files/sounds/combat_trap_poison": {
+      "size": 15140,
+      "crc32": "5fcf2e3f"
+    },
+    "files/sounds/combat_trap_web": {
+      "size": 11336,
+      "crc32": "296df695"
+    },
+    "files/sounds/combined": {
+      "size": 12486,
+      "crc32": "0ad269a6"
+    },
+    "files/sounds/cow_idle_01": {
+      "size": 26022,
+      "crc32": "966b5073"
+    },
+    "files/sounds/cow_idle_02": {
+      "size": 27577,
+      "crc32": "ae893f92"
+    },
+    "files/sounds/cow_idle_03": {
+      "size": 28082,
+      "crc32": "24ea75fb"
+    },
+    "files/sounds/cow_idle_04": {
+      "size": 29760,
+      "crc32": "b4682879"
+    },
+    "files/sounds/cow_varient1_step_01": {
+      "size": 10480,
+      "crc32": "6c920358"
+    },
+    "files/sounds/cow_varient1_step_02": {
+      "size": 10989,
+      "crc32": "169e7c35"
+    },
+    "files/sounds/cow_varient2_step_01": {
+      "size": 10235,
+      "crc32": "63bec060"
+    },
+    "files/sounds/cow_varient2_step_02": {
+      "size": 11083,
+      "crc32": "6957cfff"
+    },
+    "files/sounds/crafting_fire": {
+      "size": 408917,
+      "crc32": "f9c2c492"
+    },
+    "files/sounds/crafting_meat": {
+      "size": 251199,
+      "crc32": "3c393fdf"
+    },
+    "files/sounds/crafting_potions": {
+      "size": 77332,
+      "crc32": "d8ccc49b"
+    },
+    "files/sounds/crafting_tomb": {
+      "size": 5774,
+      "crc32": "f61a8e9a"
+    },
+    "files/sounds/critical_craft": {
+      "size": 36324,
+      "crc32": "a4b19255"
+    },
+    "files/sounds/crocodile_hit_01": {
+      "size": 14162,
+      "crc32": "dbb9f559"
+    },
+    "files/sounds/crocodile_hit_02": {
+      "size": 13480,
+      "crc32": "9329664f"
+    },
+    "files/sounds/crocodile_hit_03": {
+      "size": 20213,
+      "crc32": "e0ef8ef7"
+    },
+    "files/sounds/crocodile_step_01": {
+      "size": 10370,
+      "crc32": "f8225c26"
+    },
+    "files/sounds/crocodile_step_02": {
+      "size": 11333,
+      "crc32": "d9212201"
+    },
+    "files/sounds/csepp": {
+      "size": 25336,
+      "crc32": "29e9fb46"
+    },
+    "files/sounds/csepp2": {
+      "size": 16574,
+      "crc32": "89bedf8a"
+    },
+    "files/sounds/curious_explorer": {
+      "size": 1574548,
+      "crc32": "25415aa7"
+    },
+    "files/sounds/deer_idle_01": {
+      "size": 21102,
+      "crc32": "05368d9d"
+    },
+    "files/sounds/digging01": {
+      "size": 13736,
+      "crc32": "96574c85"
+    },
+    "files/sounds/digging02": {
+      "size": 14584,
+      "crc32": "3d99a1ec"
+    },
+    "files/sounds/digging03": {
+      "size": 13190,
+      "crc32": "8f28042c"
+    },
+    "files/sounds/dragon_hit_01": {
+      "size": 13241,
+      "crc32": "738b2de1"
+    },
+    "files/sounds/dragon_hit_02": {
+      "size": 12620,
+      "crc32": "d845e1c3"
+    },
+    "files/sounds/dragon_hit_03": {
+      "size": 8947,
+      "crc32": "54ef2387"
+    },
+    "files/sounds/dragon_idle_01": {
+      "size": 36888,
+      "crc32": "77f4fd8e"
+    },
+    "files/sounds/dragon_idle_02": {
+      "size": 34738,
+      "crc32": "ff108e74"
+    },
+    "files/sounds/drums": {
+      "size": 32667,
+      "crc32": "4d17494f"
+    },
+    "files/sounds/duck_idle_01": {
+      "size": 8528,
+      "crc32": "b09002e6"
+    },
+    "files/sounds/duck_idle_02": {
+      "size": 7265,
+      "crc32": "d177bcf5"
+    },
+    "files/sounds/duck_idle_03": {
+      "size": 8675,
+      "crc32": "7f3b5e64"
+    },
+    "files/sounds/duck_idle_04": {
+      "size": 10674,
+      "crc32": "cb2d8560"
+    },
+    "files/sounds/duck_idle_05": {
+      "size": 12768,
+      "crc32": "84273f00"
+    },
+    "files/sounds/dungeon_dark": {
+      "size": 121457,
+      "crc32": "41277051"
+    },
+    "files/sounds/effect_building": {
+      "size": 18583,
+      "crc32": "8e7dc62b"
+    },
+    "files/sounds/explosived_barrel": {
+      "size": 15643,
+      "crc32": "35dfcbbf"
+    },
+    "files/sounds/fire": {
+      "size": 160790,
+      "crc32": "3e0b5d92"
+    },
+    "files/sounds/fire_extincion": {
+      "size": 16370,
+      "crc32": "0223827e"
+    },
+    "files/sounds/fire_ignite": {
+      "size": 17740,
+      "crc32": "c8c66838"
+    },
+    "files/sounds/frog_hit_01": {
+      "size": 5604,
+      "crc32": "e6793d79"
+    },
+    "files/sounds/frog_hit_02": {
+      "size": 8444,
+      "crc32": "796e6af1"
+    },
+    "files/sounds/frog_hit_03": {
+      "size": 8262,
+      "crc32": "5bb54ee9"
+    },
+    "files/sounds/frog_idle_01": {
+      "size": 7312,
+      "crc32": "b43e1a5e"
+    },
+    "files/sounds/frog_idle_02": {
+      "size": 10499,
+      "crc32": "a972bd23"
+    },
+    "files/sounds/frog_idle_03": {
+      "size": 12337,
+      "crc32": "12af51d2"
+    },
+    "files/sounds/frog_step1": {
+      "size": 6304,
+      "crc32": "b54ffc54"
+    },
+    "files/sounds/frog_step2": {
+      "size": 6170,
+      "crc32": "f0add9ed"
+    },
+    "files/sounds/gathering": {
+      "size": 8088,
+      "crc32": "63cd032a"
+    },
+    "files/sounds/golem_attack_throw_rock": {
+      "size": 45257,
+      "crc32": "16441e4f"
+    },
+    "files/sounds/golem_step1": {
+      "size": 10988,
+      "crc32": "7a6b1a8b"
+    },
+    "files/sounds/golem_step2": {
+      "size": 10149,
+      "crc32": "22a82549"
+    },
+    "files/sounds/grunt_deeper": {
+      "size": 7105,
+      "crc32": "62a6be27"
+    },
+    "files/sounds/gui_checkbox": {
+      "size": 9970,
+      "crc32": "3c895d4b"
+    },
+    "files/sounds/gui_click": {
+      "size": 8383,
+      "crc32": "86f2e89b"
+    },
+    "files/sounds/gui_close": {
+      "size": 11647,
+      "crc32": "c081ad84"
+    },
+    "files/sounds/gui_fail": {
+      "size": 5944,
+      "crc32": "10cf7f46"
+    },
+    "files/sounds/gui_lapozas": {
+      "size": 14057,
+      "crc32": "69c3c5ae"
+    },
+    "files/sounds/gui_open": {
+      "size": 8044,
+      "crc32": "006a4b86"
+    },
+    "files/sounds/hit": {
+      "size": 7908,
+      "crc32": "f538f532"
+    },
+    "files/sounds/hit_flesh_with_sword": {
+      "size": 37088,
+      "crc32": "fd201b8f"
+    },
+    "files/sounds/humanexperiment_hit_01": {
+      "size": 12337,
+      "crc32": "0487dfff"
+    },
+    "files/sounds/humanexperiment_hit_02": {
+      "size": 14276,
+      "crc32": "464ec9a0"
+    },
+    "files/sounds/humanexperiment_hit_03": {
+      "size": 18229,
+      "crc32": "86b9bccc"
+    },
+    "files/sounds/humanexperiment_hit_04": {
+      "size": 12249,
+      "crc32": "143bafdc"
+    },
+    "files/sounds/humanexperiment_hit_05": {
+      "size": 14518,
+      "crc32": "bac3b72d"
+    },
+    "files/sounds/illuminated_by_magic": {
+      "size": 1438134,
+      "crc32": "351fcc6c"
+    },
+    "files/sounds/kardfogutigris_hit_01": {
+      "size": 26967,
+      "crc32": "95b5f5ff"
+    },
+    "files/sounds/kardfogutigris_hit_02": {
+      "size": 26484,
+      "crc32": "d63154f7"
+    },
+    "files/sounds/kardfogutigris_hit_03": {
+      "size": 28092,
+      "crc32": "e46fe857"
+    },
+    "files/sounds/kardfogutigris_hit_04": {
+      "size": 21390,
+      "crc32": "070f81a4"
+    },
+    "files/sounds/kardfogutigris_hit_05": {
+      "size": 26276,
+      "crc32": "273d1c01"
+    },
+    "files/sounds/key": {
+      "size": 10963,
+      "crc32": "ab5acf10"
+    },
+    "files/sounds/larva_hit_01": {
+      "size": 29977,
+      "crc32": "553dc4a6"
+    },
+    "files/sounds/larva_hit_02": {
+      "size": 42187,
+      "crc32": "c5d465e8"
+    },
+    "files/sounds/larva_hit_03": {
+      "size": 24859,
+      "crc32": "24820466"
+    },
+    "files/sounds/larva_hit_04": {
+      "size": 35969,
+      "crc32": "7865f5a0"
+    },
+    "files/sounds/layer1_door2_close": {
+      "size": 9460,
+      "crc32": "7d29feb0"
+    },
+    "files/sounds/layer1_door2_open": {
+      "size": 12729,
+      "crc32": "39004c78"
+    },
+    "files/sounds/layer1_lever_off": {
+      "size": 11296,
+      "crc32": "f06a4aff"
+    },
+    "files/sounds/layer1_lever_on": {
+      "size": 11835,
+      "crc32": "995c304d"
+    },
+    "files/sounds/layer1_metal_door_close": {
+      "size": 15730,
+      "crc32": "28ea9157"
+    },
+    "files/sounds/layer1_metal_door_open": {
+      "size": 12246,
+      "crc32": "87adbb15"
+    },
+    "files/sounds/leavecave": {
+      "size": 25518,
+      "crc32": "d9e4d559"
+    },
+    "files/sounds/lehutes": {
+      "size": 28022,
+      "crc32": "6d7b2cd0"
+    },
+    "files/sounds/lepke_hit_01": {
+      "size": 12753,
+      "crc32": "370e40b5"
+    },
+    "files/sounds/lepke_hit_02": {
+      "size": 12029,
+      "crc32": "935ece0a"
+    },
+    "files/sounds/lepke_hit_03": {
+      "size": 11325,
+      "crc32": "eb44d7da"
+    },
+    "files/sounds/lepke_step1": {
+      "size": 11877,
+      "crc32": "b74bf8d2"
+    },
+    "files/sounds/lepke_step2": {
+      "size": 11566,
+      "crc32": "36c12841"
+    },
+    "files/sounds/levelup": {
+      "size": 59196,
+      "crc32": "fb70cc33"
+    },
+    "files/sounds/lizard_hit_01": {
+      "size": 11072,
+      "crc32": "d40b33a5"
+    },
+    "files/sounds/lizard_hit_02": {
+      "size": 11962,
+      "crc32": "698e8dec"
+    },
+    "files/sounds/lizard_hit_03": {
+      "size": 14639,
+      "crc32": "2fc63168"
+    },
+    "files/sounds/lizard_step_01": {
+      "size": 10099,
+      "crc32": "014bb8e2"
+    },
+    "files/sounds/lizard_step_02": {
+      "size": 11063,
+      "crc32": "c7349bf7"
+    },
+    "files/sounds/lockpicking_correct_01": {
+      "size": 36046,
+      "crc32": "cb53fb10"
+    },
+    "files/sounds/lockpicking_correct_02": {
+      "size": 13367,
+      "crc32": "02f84f93"
+    },
+    "files/sounds/lockpicking_correct_03": {
+      "size": 47325,
+      "crc32": "891d393f"
+    },
+    "files/sounds/lockpicking_correct_04": {
+      "size": 42178,
+      "crc32": "0202140e"
+    },
+    "files/sounds/lockpicking_correct_05": {
+      "size": 25229,
+      "crc32": "e9457608"
+    },
+    "files/sounds/lockpicking_correct_06": {
+      "size": 51100,
+      "crc32": "416a75f9"
+    },
+    "files/sounds/lockpicking_fail": {
+      "size": 20829,
+      "crc32": "0e2b56db"
+    },
+    "files/sounds/mantis_idle_01": {
+      "size": 19357,
+      "crc32": "80bfea68"
+    },
+    "files/sounds/mantis_idle_02": {
+      "size": 12357,
+      "crc32": "71eb55c1"
+    },
+    "files/sounds/mantis_idle_03": {
+      "size": 8780,
+      "crc32": "0e6b512e"
+    },
+    "files/sounds/mantis_idle_04": {
+      "size": 9035,
+      "crc32": "dab3e73c"
+    },
+    "files/sounds/mining": {
+      "size": 67232,
+      "crc32": "1b3b614d"
+    },
+    "files/sounds/morning": {
+      "size": 180514,
+      "crc32": "982f145a"
+    },
+    "files/sounds/nasrus_laugh_01": {
+      "size": 35539,
+      "crc32": "efdd120b"
+    },
+    "files/sounds/nasrus_laugh_02": {
+      "size": 36035,
+      "crc32": "6e68080f"
+    },
+    "files/sounds/newquest": {
+      "size": 19218,
+      "crc32": "94ffb3ab"
+    },
+    "files/sounds/night": {
+      "size": 232748,
+      "crc32": "2b00e21e"
+    },
+    "files/sounds/nightmare": {
+      "size": 30656,
+      "crc32": "c196389d"
+    },
+    "files/sounds/nightstand_close": {
+      "size": 9146,
+      "crc32": "ff079bf7"
+    },
+    "files/sounds/nightstand_open": {
+      "size": 9654,
+      "crc32": "828b83f4"
+    },
+    "files/sounds/npc_man_hitted_01": {
+      "size": 9153,
+      "crc32": "dd1f9bec"
+    },
+    "files/sounds/npc_man_hitted_02": {
+      "size": 7867,
+      "crc32": "80c4ea79"
+    },
+    "files/sounds/npc_mining_01": {
+      "size": 11550,
+      "crc32": "303effef"
+    },
+    "files/sounds/npc_mining_02": {
+      "size": 11374,
+      "crc32": "945a0fe5"
+    },
+    "files/sounds/npc_mining_03": {
+      "size": 12896,
+      "crc32": "95bb4659"
+    },
+    "files/sounds/npc_woman_hitted_01": {
+      "size": 8026,
+      "crc32": "dab9597b"
+    },
+    "files/sounds/npc_woman_hitted_02": {
+      "size": 8580,
+      "crc32": "56d808a0"
+    },
+    "files/sounds/npc_woodcut_01": {
+      "size": 9565,
+      "crc32": "7b590375"
+    },
+    "files/sounds/npc_woodcut_02": {
+      "size": 10482,
+      "crc32": "066fab43"
+    },
+    "files/sounds/npc_woodcut_03": {
+      "size": 8142,
+      "crc32": "d3b56f74"
+    },
+    "files/sounds/objects_drinking": {
+      "size": 10890,
+      "crc32": "c5da57eb"
+    },
+    "files/sounds/objects_eating": {
+      "size": 9596,
+      "crc32": "be8caada"
+    },
+    "files/sounds/open_map": {
+      "size": 16370,
+      "crc32": "d07d16d6"
+    },
+    "files/sounds/owl1": {
+      "size": 7041,
+      "crc32": "4140a4f3"
+    },
+    "files/sounds/owl2": {
+      "size": 8999,
+      "crc32": "290ac1de"
+    },
+    "files/sounds/pickaxe": {
+      "size": 16224,
+      "crc32": "6fe30775"
+    },
+    "files/sounds/pig_attacked1": {
+      "size": 13597,
+      "crc32": "4876b8d5"
+    },
+    "files/sounds/pig_attacked2": {
+      "size": 19512,
+      "crc32": "7a9404a0"
+    },
+    "files/sounds/pig_attacked3": {
+      "size": 16583,
+      "crc32": "53f3ec96"
+    },
+    "files/sounds/pig_standby": {
+      "size": 6078,
+      "crc32": "28a1bfe8"
+    },
+    "files/sounds/pig_standby2": {
+      "size": 11645,
+      "crc32": "21510527"
+    },
+    "files/sounds/pig_standby3": {
+      "size": 11115,
+      "crc32": "eea46ed8"
+    },
+    "files/sounds/player_dead": {
+      "size": 22684,
+      "crc32": "f109ace3"
+    },
+    "files/sounds/player_hit_01": {
+      "size": 32085,
+      "crc32": "cc302861"
+    },
+    "files/sounds/player_hit_02": {
+      "size": 26811,
+      "crc32": "b5ec4d1b"
+    },
+    "files/sounds/player_hit_03": {
+      "size": 30552,
+      "crc32": "08783a9a"
+    },
+    "files/sounds/player_hitted_01": {
+      "size": 7723,
+      "crc32": "6dca4c68"
+    },
+    "files/sounds/player_hitted_02": {
+      "size": 7795,
+      "crc32": "e7ab8911"
+    },
+    "files/sounds/player_hitted_03": {
+      "size": 7558,
+      "crc32": "1b114893"
+    },
+    "files/sounds/player_hitted_04": {
+      "size": 7235,
+      "crc32": "fdaef42d"
+    },
+    "files/sounds/player_hitted_05": {
+      "size": 6711,
+      "crc32": "8ff080a2"
+    },
+    "files/sounds/player_hitted_06": {
+      "size": 8581,
+      "crc32": "71fd0ec1"
+    },
+    "files/sounds/player_hitted_07": {
+      "size": 9141,
+      "crc32": "83964592"
+    },
+    "files/sounds/player_hitted_08": {
+      "size": 8546,
+      "crc32": "777987a4"
+    },
+    "files/sounds/player_hitted_09": {
+      "size": 9197,
+      "crc32": "d59ac8c9"
+    },
+    "files/sounds/player_step1_varient_1": {
+      "size": 9901,
+      "crc32": "197544bf"
+    },
+    "files/sounds/player_step1_varient_1_echo": {
+      "size": 9940,
+      "crc32": "6685410f"
+    },
+    "files/sounds/player_step1_varient_2": {
+      "size": 9943,
+      "crc32": "3aadad22"
+    },
+    "files/sounds/player_step1_varient_2_echo": {
+      "size": 9992,
+      "crc32": "18529854"
+    },
+    "files/sounds/player_step1_varient_3": {
+      "size": 9861,
+      "crc32": "20d91d3d"
+    },
+    "files/sounds/player_step1_varient_3_echo": {
+      "size": 9901,
+      "crc32": "a974b7fa"
+    },
+    "files/sounds/player_step1_water_01": {
+      "size": 11409,
+      "crc32": "41f759ca"
+    },
+    "files/sounds/player_step1_water_02": {
+      "size": 12220,
+      "crc32": "1b4afcd2"
+    },
+    "files/sounds/player_step2_varient_1": {
+      "size": 11076,
+      "crc32": "714d15b6"
+    },
+    "files/sounds/player_step2_varient_1_echo": {
+      "size": 11102,
+      "crc32": "24fe3c00"
+    },
+    "files/sounds/player_step2_varient_2": {
+      "size": 11042,
+      "crc32": "6cfb3bce"
+    },
+    "files/sounds/player_step2_varient_2_echo": {
+      "size": 10984,
+      "crc32": "9a951b5a"
+    },
+    "files/sounds/player_step2_varient_3": {
+      "size": 11160,
+      "crc32": "249d799e"
+    },
+    "files/sounds/player_step2_varient_3_echo": {
+      "size": 11315,
+      "crc32": "e071607c"
+    },
+    "files/sounds/player_step2_water_01": {
+      "size": 11930,
+      "crc32": "3766a193"
+    },
+    "files/sounds/player_step2_water_02": {
+      "size": 13088,
+      "crc32": "f4dc5479"
+    },
+    "files/sounds/pulse": {
+      "size": 30336,
+      "crc32": "20ee6ed3"
+    },
+    "files/sounds/push_stone_01": {
+      "size": 11655,
+      "crc32": "9ee2bfe7"
+    },
+    "files/sounds/push_stone_02": {
+      "size": 10061,
+      "crc32": "d9b5cde6"
+    },
+    "files/sounds/putcampfirewithstone": {
+      "size": 34707,
+      "crc32": "61f00d8b"
+    },
+    "files/sounds/puttent": {
+      "size": 17462,
+      "crc32": "1a800d5f"
+    },
+    "files/sounds/rain": {
+      "size": 116829,
+      "crc32": "dbe68fb1"
+    },
+    "files/sounds/raptornew1": {
+      "size": 8886,
+      "crc32": "b4ae8eec"
+    },
+    "files/sounds/raptornew2": {
+      "size": 11894,
+      "crc32": "f9e496ae"
+    },
+    "files/sounds/raptornew3": {
+      "size": 6411,
+      "crc32": "a3fcd836"
+    },
+    "files/sounds/rat_hit_01": {
+      "size": 13842,
+      "crc32": "f77f26d6"
+    },
+    "files/sounds/rat_hit_02": {
+      "size": 11844,
+      "crc32": "212e0226"
+    },
+    "files/sounds/rat_hit_03": {
+      "size": 10974,
+      "crc32": "718ee546"
+    },
+    "files/sounds/rat_hit_04": {
+      "size": 14774,
+      "crc32": "b2960c7c"
+    },
+    "files/sounds/rat_idle_01": {
+      "size": 8590,
+      "crc32": "efa321ca"
+    },
+    "files/sounds/rat_idle_02": {
+      "size": 8221,
+      "crc32": "4cb04a3d"
+    },
+    "files/sounds/rat_idle_03": {
+      "size": 7254,
+      "crc32": "9a051b05"
+    },
+    "files/sounds/rat_killed_01": {
+      "size": 9525,
+      "crc32": "b004db7b"
+    },
+    "files/sounds/rat_killed_02": {
+      "size": 8613,
+      "crc32": "56f1bda4"
+    },
+    "files/sounds/rat_killed_03": {
+      "size": 9248,
+      "crc32": "b007ca42"
+    },
+    "files/sounds/ringinventory": {
+      "size": 6571,
+      "crc32": "2e56306f"
+    },
+    "files/sounds/rockcave_wind": {
+      "size": 430875,
+      "crc32": "b163cad3"
+    },
+    "files/sounds/seesomething": {
+      "size": 13393,
+      "crc32": "9ebbf612"
+    },
+    "files/sounds/sell_buy": {
+      "size": 23134,
+      "crc32": "750980e8"
+    },
+    "files/sounds/sick": {
+      "size": 10575,
+      "crc32": "91aae22e"
+    },
+    "files/sounds/skeleton_step_01": {
+      "size": 9765,
+      "crc32": "b40295f5"
+    },
+    "files/sounds/skeleton_step_02": {
+      "size": 10088,
+      "crc32": "db701791"
+    },
+    "files/sounds/skeletondeer_hit_01": {
+      "size": 12485,
+      "crc32": "74fdae24"
+    },
+    "files/sounds/skeletondeer_hit_02": {
+      "size": 11653,
+      "crc32": "008dc3be"
+    },
+    "files/sounds/skeletondeer_hit_03": {
+      "size": 9459,
+      "crc32": "1700ba10"
+    },
+    "files/sounds/skeletonscoming1": {
+      "size": 15485,
+      "crc32": "40d381e5"
+    },
+    "files/sounds/skeletonscoming2": {
+      "size": 15821,
+      "crc32": "f69b6b8a"
+    },
+    "files/sounds/sleep": {
+      "size": 37013,
+      "crc32": "5379b66c"
+    },
+    "files/sounds/snake_hit_01": {
+      "size": 14483,
+      "crc32": "299bf7b4"
+    },
+    "files/sounds/snake_hit_02": {
+      "size": 13788,
+      "crc32": "cc3ec215"
+    },
+    "files/sounds/snake_hit_03": {
+      "size": 14418,
+      "crc32": "4ef92369"
+    },
+    "files/sounds/snake_idle_01": {
+      "size": 33256,
+      "crc32": "bd884ea4"
+    },
+    "files/sounds/snake_moving": {
+      "size": 11252,
+      "crc32": "83572b4f"
+    },
+    "files/sounds/snake_moving_02": {
+      "size": 11403,
+      "crc32": "67a0dd7a"
+    },
+    "files/sounds/spell01": {
+      "size": 15009,
+      "crc32": "013e4fa8"
+    },
+    "files/sounds/spell02": {
+      "size": 15226,
+      "crc32": "828a259f"
+    },
+    "files/sounds/spell03": {
+      "size": 18154,
+      "crc32": "c65c5e18"
+    },
+    "files/sounds/spell04": {
+      "size": 11059,
+      "crc32": "95cc657f"
+    },
+    "files/sounds/spell05": {
+      "size": 15967,
+      "crc32": "e8a4b801"
+    },
+    "files/sounds/spell06_fireball": {
+      "size": 18850,
+      "crc32": "f6bf5d64"
+    },
+    "files/sounds/spell07": {
+      "size": 26741,
+      "crc32": "38ce5fb4"
+    },
+    "files/sounds/spell08": {
+      "size": 11916,
+      "crc32": "dac9218c"
+    },
+    "files/sounds/spell09": {
+      "size": 20658,
+      "crc32": "bb8c769e"
+    },
+    "files/sounds/spell10": {
+      "size": 20155,
+      "crc32": "4d4fcce9"
+    },
+    "files/sounds/spell11": {
+      "size": 20122,
+      "crc32": "a338847a"
+    },
+    "files/sounds/spell_bear_roar": {
+      "size": 19090,
+      "crc32": "46f1ca30"
+    },
+    "files/sounds/spell_breath_of_cold": {
+      "size": 73067,
+      "crc32": "a4c2492f"
+    },
+    "files/sounds/spell_drain_mana": {
+      "size": 14608,
+      "crc32": "c6dec8bd"
+    },
+    "files/sounds/spell_fear": {
+      "size": 77005,
+      "crc32": "3a76485d"
+    },
+    "files/sounds/spell_fireball": {
+      "size": 61124,
+      "crc32": "1783bca9"
+    },
+    "files/sounds/spell_freeze": {
+      "size": 49281,
+      "crc32": "ba3fb9d8"
+    },
+    "files/sounds/spell_frog_poison": {
+      "size": 13276,
+      "crc32": "a4929062"
+    },
+    "files/sounds/spell_heal": {
+      "size": 21290,
+      "crc32": "0c968101"
+    },
+    "files/sounds/spell_miss": {
+      "size": 16352,
+      "crc32": "4a8244f2"
+    },
+    "files/sounds/spell_mob_stun": {
+      "size": 10998,
+      "crc32": "7f1713e1"
+    },
+    "files/sounds/spell_nightfall": {
+      "size": 33630,
+      "crc32": "83ebeaef"
+    },
+    "files/sounds/spell_polymorph": {
+      "size": 23230,
+      "crc32": "8c3b20a8"
+    },
+    "files/sounds/spell_pure": {
+      "size": 62216,
+      "crc32": "0ef418e7"
+    },
+    "files/sounds/spell_slash": {
+      "size": 24240,
+      "crc32": "4d32c19e"
+    },
+    "files/sounds/spell_spider_web": {
+      "size": 11707,
+      "crc32": "d9515168"
+    },
+    "files/sounds/spell_teleport": {
+      "size": 49406,
+      "crc32": "502430d1"
+    },
+    "files/sounds/spider_hit_01": {
+      "size": 9309,
+      "crc32": "773a8cf0"
+    },
+    "files/sounds/spider_hit_02": {
+      "size": 15098,
+      "crc32": "bbcddc29"
+    },
+    "files/sounds/spider_hit_03": {
+      "size": 14996,
+      "crc32": "97625678"
+    },
+    "files/sounds/spider_step1": {
+      "size": 10033,
+      "crc32": "997ffe9e"
+    },
+    "files/sounds/spider_step2": {
+      "size": 11368,
+      "crc32": "f4a35d8b"
+    },
+    "files/sounds/step1_wood": {
+      "size": 9719,
+      "crc32": "56102a39"
+    },
+    "files/sounds/step2_wood": {
+      "size": 5946,
+      "crc32": "1cd4be18"
+    },
+    "files/sounds/step_soft1": {
+      "size": 9812,
+      "crc32": "368cfed3"
+    },
+    "files/sounds/step_soft2": {
+      "size": 11378,
+      "crc32": "529e02b8"
+    },
+    "files/sounds/stomachgrumble": {
+      "size": 6762,
+      "crc32": "300eccb9"
+    },
+    "files/sounds/thaler": {
+      "size": 30669,
+      "crc32": "5b9b7251"
+    },
+    "files/sounds/the_grasses_of_balrum": {
+      "size": 2271264,
+      "crc32": "94253604"
+    },
+    "files/sounds/the_quietest_hour": {
+      "size": 2245666,
+      "crc32": "4434e3e8"
+    },
+    "files/sounds/thunder": {
+      "size": 143450,
+      "crc32": "566019b2"
+    },
+    "files/sounds/tick_hit_01": {
+      "size": 8270,
+      "crc32": "8d83ebdf"
+    },
+    "files/sounds/tick_hit_02": {
+      "size": 6577,
+      "crc32": "8b6293bb"
+    },
+    "files/sounds/tick_hit_03": {
+      "size": 8840,
+      "crc32": "e71320af"
+    },
+    "files/sounds/tick_idle_01": {
+      "size": 12449,
+      "crc32": "3ff7be23"
+    },
+    "files/sounds/tick_idle_02": {
+      "size": 12955,
+      "crc32": "115cccf4"
+    },
+    "files/sounds/tick_idle_03": {
+      "size": 12716,
+      "crc32": "1b4c2404"
+    },
+    "files/sounds/tick_idle_04": {
+      "size": 8822,
+      "crc32": "a7401f64"
+    },
+    "files/sounds/torchontheground": {
+      "size": 15816,
+      "crc32": "0b735624"
+    },
+    "files/sounds/trade": {
+      "size": 29087,
+      "crc32": "4b21a631"
+    },
+    "files/sounds/tricera_hit_01": {
+      "size": 10146,
+      "crc32": "f25c4576"
+    },
+    "files/sounds/tricera_hit_02": {
+      "size": 10043,
+      "crc32": "f45cb435"
+    },
+    "files/sounds/tricera_hit_03": {
+      "size": 11296,
+      "crc32": "1f77bc60"
+    },
+    "files/sounds/troll_hitted_01": {
+      "size": 7124,
+      "crc32": "a93ec80d"
+    },
+    "files/sounds/troll_hitted_02": {
+      "size": 9513,
+      "crc32": "499a7c69"
+    },
+    "files/sounds/troll_hitted_03": {
+      "size": 9016,
+      "crc32": "bce657d5"
+    },
+    "files/sounds/troll_hitted_04": {
+      "size": 7070,
+      "crc32": "66ad1e34"
+    },
+    "files/sounds/troll_step_01": {
+      "size": 11368,
+      "crc32": "537a045c"
+    },
+    "files/sounds/troll_step_02": {
+      "size": 12052,
+      "crc32": "683a2e7f"
+    },
+    "files/sounds/upApparel": {
+      "size": 7578,
+      "crc32": "72fce8e1"
+    },
+    "files/sounds/up_clothes": {
+      "size": 8774,
+      "crc32": "539438e7"
+    },
+    "files/sounds/up_ring": {
+      "size": 8260,
+      "crc32": "7dceffcf"
+    },
+    "files/sounds/up_sword": {
+      "size": 14848,
+      "crc32": "9a775c4f"
+    },
+    "files/sounds/vase_open": {
+      "size": 8800,
+      "crc32": "16559891"
+    },
+    "files/sounds/walkingarmor_varient1_step_01": {
+      "size": 6922,
+      "crc32": "a5fde727"
+    },
+    "files/sounds/walkingarmor_varient1_step_02": {
+      "size": 6126,
+      "crc32": "a211f5f6"
+    },
+    "files/sounds/walkingarmor_varient2_step_01": {
+      "size": 6016,
+      "crc32": "202ad77d"
+    },
+    "files/sounds/walkingarmor_varient2_step_02": {
+      "size": 7714,
+      "crc32": "deb195b2"
+    },
+    "files/sounds/waterdrip": {
+      "size": 7145,
+      "crc32": "99f9219f"
+    },
+    "files/sounds/whistle": {
+      "size": 7235,
+      "crc32": "69de7225"
+    },
+    "files/sounds/wolf": {
+      "size": 47175,
+      "crc32": "5d5eeca8"
+    },
+    "files/sounds/wolf_hit_01": {
+      "size": 14421,
+      "crc32": "cafc8168"
+    },
+    "files/sounds/wolf_hit_02": {
+      "size": 14714,
+      "crc32": "1a3a61e5"
+    },
+    "files/sounds/wolf_hit_03": {
+      "size": 16943,
+      "crc32": "f7e997cd"
+    },
+    "files/sounds/wolf_idle_01": {
+      "size": 36391,
+      "crc32": "89d4929a"
+    },
+    "files/sounds/wolf_idle_02": {
+      "size": 38752,
+      "crc32": "2b4a7de1"
+    },
+    "files/sounds/wolf_idle_03": {
+      "size": 33974,
+      "crc32": "65bc5ee0"
+    },
+    "files/sounds/woodcut": {
+      "size": 26147,
+      "crc32": "f3cbcc30"
+    },
+    "files/sounds/zombi_idle_01": {
+      "size": 15839,
+      "crc32": "a3cc28a3"
+    },
+    "files/sounds/zombi_idle_02": {
+      "size": 13833,
+      "crc32": "abfcde94"
+    },
+    "files/sounds/zombie_hit_01": {
+      "size": 15579,
+      "crc32": "aa58aaf2"
+    },
+    "files/sounds/zombie_hit_02": {
+      "size": 12276,
+      "crc32": "6dde470e"
+    },
+    "files/sounds/zombie_hit_03": {
+      "size": 12967,
+      "crc32": "7ffced5c"
+    },
+    "files/textures/armor_shieldkerek": {
+      "size": 38197,
+      "crc32": "4a0b32ae"
+    },
+    "files/textures/armor_shieldromai": {
+      "size": 50415,
+      "crc32": "98876c39"
+    },
+    "files/textures/armor_shieldromai_black": {
+      "size": 60036,
+      "crc32": "b783a159"
+    },
+    "files/textures/armor_shieldromai_blue": {
+      "size": 66068,
+      "crc32": "dcbd490d"
+    },
+    "files/textures/armor_shieldromai_green": {
+      "size": 62257,
+      "crc32": "509bf1bb"
+    },
+    "files/textures/armor_shieldromai_red": {
+      "size": 66405,
+      "crc32": "50430fe9"
+    },
+    "files/textures/armor_shieldtower": {
+      "size": 30656,
+      "crc32": "fa96639b"
+    },
+    "files/textures/armor_shieldtower_ghost": {
+      "size": 36211,
+      "crc32": "5b7592ab"
+    },
+    "files/textures/axe": {
+      "size": 5043,
+      "crc32": "3a768458"
+    },
+    "files/textures/balclogo": {
+      "size": 69359,
+      "crc32": "b6965378"
+    },
+    "files/textures/bear": {
+      "size": 251438,
+      "crc32": "2511f31a"
+    },
+    "files/textures/bearbig": {
+      "size": 456383,
+      "crc32": "8ab1e5e3"
+    },
+    "files/textures/beetleboss": {
+      "size": 425106,
+      "crc32": "9370900d"
+    },
+    "files/textures/beka": {
+      "size": 312332,
+      "crc32": "a0e44d1a"
+    },
+    "files/textures/bekabig": {
+      "size": 615271,
+      "crc32": "37ff2903"
+    },
+    "files/textures/bennszulott_ferfi": {
+      "size": 126372,
+      "crc32": "7b210619"
+    },
+    "files/textures/bennszulott_gyerek": {
+      "size": 53812,
+      "crc32": "b6395001"
+    },
+    "files/textures/bennszulott_no": {
+      "size": 96396,
+      "crc32": "a9632856"
+    },
+    "files/textures/bigdeer": {
+      "size": 150720,
+      "crc32": "4512b467"
+    },
+    "files/textures/bigdeerghost": {
+      "size": 117269,
+      "crc32": "55e4a224"
+    },
+    "files/textures/bigpig": {
+      "size": 123990,
+      "crc32": "846949e6"
+    },
+    "files/textures/bigspider": {
+      "size": 281353,
+      "crc32": "9f895597"
+    },
+    "files/textures/bigspiderbig": {
+      "size": 520610,
+      "crc32": "b4a38c81"
+    },
+    "files/textures/black_bear": {
+      "size": 200648,
+      "crc32": "41fceb15"
+    },
+    "files/textures/black_csontvaz_kardfogu": {
+      "size": 155962,
+      "crc32": "cd4b5b83"
+    },
+    "files/textures/black_csontvaz_szarvas": {
+      "size": 305647,
+      "crc32": "7e4dcae8"
+    },
+    "files/textures/black_csontvaz_tricera": {
+      "size": 372299,
+      "crc32": "c47671e4"
+    },
+    "files/textures/black_dragon": {
+      "size": 699831,
+      "crc32": "1b95a808"
+    },
+    "files/textures/black_kigyo": {
+      "size": 89625,
+      "crc32": "9feae6c8"
+    },
+    "files/textures/black_rozsabogar": {
+      "size": 202543,
+      "crc32": "9c9700d1"
+    },
+    "files/textures/black_saska": {
+      "size": 274160,
+      "crc32": "49ae1203"
+    },
+    "files/textures/black_szazlabu": {
+      "size": 159156,
+      "crc32": "91ac3f72"
+    },
+    "files/textures/blue_bigspider": {
+      "size": 282947,
+      "crc32": "f577ac46"
+    },
+    "files/textures/bootb": {
+      "size": 14544,
+      "crc32": "9c1cd091"
+    },
+    "files/textures/bootl": {
+      "size": 59914,
+      "crc32": "80e54ece"
+    },
+    "files/textures/cerapid": {
+      "size": 487957,
+      "crc32": "d1c4cba8"
+    },
+    "files/textures/claw": {
+      "size": 155422,
+      "crc32": "2f7866c3"
+    },
+    "files/textures/crystal_golem": {
+      "size": 296066,
+      "crc32": "9b33b4e8"
+    },
+    "files/textures/crystalgolembig": {
+      "size": 615478,
+      "crc32": "24612c88"
+    },
+    "files/textures/csontvaz_kardfogu": {
+      "size": 156445,
+      "crc32": "47d6d758"
+    },
+    "files/textures/csontvaz_szarvas": {
+      "size": 321333,
+      "crc32": "adadbe2f"
+    },
+    "files/textures/csontvaz_tricera": {
+      "size": 452599,
+      "crc32": "83e025df"
+    },
+    "files/textures/demon": {
+      "size": 689188,
+      "crc32": "c13dc616"
+    },
+    "files/textures/desert_bigspider": {
+      "size": 298614,
+      "crc32": "96d5393b"
+    },
+    "files/textures/desert_gyik": {
+      "size": 254709,
+      "crc32": "3db4ebff"
+    },
+    "files/textures/desert_oriaslepke": {
+      "size": 384731,
+      "crc32": "94074185"
+    },
+    "files/textures/desert_rozsabogar": {
+      "size": 224447,
+      "crc32": "5982b36d"
+    },
+    "files/textures/desert_saska": {
+      "size": 290896,
+      "crc32": "4a05ba94"
+    },
+    "files/textures/desert_velociraptor": {
+      "size": 254876,
+      "crc32": "bbec40ad"
+    },
+    "files/textures/dragonling": {
+      "size": 262353,
+      "crc32": "f01d57b5"
+    },
+    "files/textures/effects": {
+      "size": 6176239,
+      "crc32": "87e44a0d"
+    },
+    "files/textures/emberkiserletek": {
+      "size": 734611,
+      "crc32": "07eb6af6"
+    },
+    "files/textures/galamb": {
+      "size": 18241,
+      "crc32": "7ba6c472"
+    },
+    "files/textures/galamb2": {
+      "size": 16951,
+      "crc32": "8f1488e0"
+    },
+    "files/textures/ghost": {
+      "size": 85063,
+      "crc32": "61b6fa88"
+    },
+    "files/textures/ghost_sarkany": {
+      "size": 519684,
+      "crc32": "c147d831"
+    },
+    "files/textures/green_bigspider": {
+      "size": 284148,
+      "crc32": "240e719b"
+    },
+    "files/textures/green_larva": {
+      "size": 152702,
+      "crc32": "f4dd9622"
+    },
+    "files/textures/gui": {
+      "size": 6067686,
+      "crc32": "a4a9331a"
+    },
+    "files/textures/gyik": {
+      "size": 218287,
+      "crc32": "c35c7d35"
+    },
+    "files/textures/gyikboss": {
+      "size": 438363,
+      "crc32": "5e0c27b4"
+    },
+    "files/textures/head_crystal": {
+      "size": 54661,
+      "crc32": "ab866d50"
+    },
+    "files/textures/head_mas": {
+      "size": 87845,
+      "crc32": "a24e31a6"
+    },
+    "files/textures/head_stone": {
+      "size": 50770,
+      "crc32": "22bc99c9"
+    },
+    "files/textures/headwear_armor": {
+      "size": 47245,
+      "crc32": "cabf88db"
+    },
+    "files/textures/headwear_armor_black": {
+      "size": 57285,
+      "crc32": "b0d6bf98"
+    },
+    "files/textures/headwear_armor_blue": {
+      "size": 61408,
+      "crc32": "9652728d"
+    },
+    "files/textures/headwear_armor_ghostly": {
+      "size": 31897,
+      "crc32": "3735b6da"
+    },
+    "files/textures/headwear_armor_gold": {
+      "size": 61934,
+      "crc32": "12f8e453"
+    },
+    "files/textures/headwear_armour_2": {
+      "size": 62768,
+      "crc32": "99138cf3"
+    },
+    "files/textures/headwear_armour_2_red": {
+      "size": 74085,
+      "crc32": "56586d35"
+    },
+    "files/textures/headwear_black_leather": {
+      "size": 52601,
+      "crc32": "ced78268"
+    },
+    "files/textures/headwear_demon": {
+      "size": 50827,
+      "crc32": "ef089799"
+    },
+    "files/textures/headwear_green": {
+      "size": 40704,
+      "crc32": "eed65e5a"
+    },
+    "files/textures/headwear_hunter": {
+      "size": 44091,
+      "crc32": "bc3191b7"
+    },
+    "files/textures/headwear_hunter_black": {
+      "size": 58232,
+      "crc32": "45cb605a"
+    },
+    "files/textures/headwear_hunter_red": {
+      "size": 58241,
+      "crc32": "e6435672"
+    },
+    "files/textures/headwear_wizard": {
+      "size": 70088,
+      "crc32": "fb2826d9"
+    },
+    "files/textures/headwear_wizard_2": {
+      "size": 56096,
+      "crc32": "f139d572"
+    },
+    "files/textures/headwear_wizard_2_blue": {
+      "size": 70127,
+      "crc32": "ab7e4a0c"
+    },
+    "files/textures/headwear_wizard_blackred": {
+      "size": 72251,
+      "crc32": "8ea5727c"
+    },
+    "files/textures/headwear_wizard_bluecyan": {
+      "size": 84026,
+      "crc32": "66ed86e3"
+    },
+    "files/textures/headwear_wizard_red": {
+      "size": 83757,
+      "crc32": "169441ad"
+    },
+    "files/textures/headwear_wizard_white": {
+      "size": 86586,
+      "crc32": "9e27b398"
+    },
+    "files/textures/headwear_wood": {
+      "size": 26548,
+      "crc32": "6ef34454"
+    },
+    "files/textures/installing": {
+      "size": 18548,
+      "crc32": "f7e97942"
+    },
+    "files/textures/kacsa": {
+      "size": 42848,
+      "crc32": "0f6a675d"
+    },
+    "files/textures/kigyo": {
+      "size": 82871,
+      "crc32": "1e510db0"
+    },
+    "files/textures/kisfiu": {
+      "size": 73255,
+      "crc32": "402a0853"
+    },
+    "files/textures/kislany": {
+      "size": 76450,
+      "crc32": "75cc8a09"
+    },
+    "files/textures/kisoreg": {
+      "size": 100354,
+      "crc32": "8bc520a5"
+    },
+    "files/textures/kistehen": {
+      "size": 106428,
+      "crc32": "d38f8107"
+    },
+    "files/textures/krokodil": {
+      "size": 266127,
+      "crc32": "9cf14bfb"
+    },
+    "files/textures/krokodil_fire": {
+      "size": 281423,
+      "crc32": "193acdd2"
+    },
+    "files/textures/kullancs": {
+      "size": 149491,
+      "crc32": "c0cc08fd"
+    },
+    "files/textures/kullancs_green": {
+      "size": 160048,
+      "crc32": "1a8464cc"
+    },
+    "files/textures/kullancsbig": {
+      "size": 284059,
+      "crc32": "dd9a65ce"
+    },
+    "files/textures/lantman": {
+      "size": 171294,
+      "crc32": "3138fbe5"
+    },
+    "files/textures/larva": {
+      "size": 154476,
+      "crc32": "124782f1"
+    },
+    "files/textures/larvabig": {
+      "size": 299728,
+      "crc32": "1043e0a1"
+    },
+    "files/textures/layer0": {
+      "size": 942791,
+      "crc32": "c24032f0"
+    },
+    "files/textures/layer1": {
+      "size": 6955164,
+      "crc32": "3c1b2003"
+    },
+    "files/textures/layer1g": {
+      "size": 4074791,
+      "crc32": "b35ebf87"
+    },
+    "files/textures/lepkeboss": {
+      "size": 780845,
+      "crc32": "dc9a9c0b"
+    },
+    "files/textures/manoken": {
+      "size": 29003,
+      "crc32": "e24c7362"
+    },
+    "files/textures/minispider": {
+      "size": 152535,
+      "crc32": "2927276d"
+    },
+    "files/textures/mousemap": {
+      "size": 742,
+      "crc32": "320d2fe6"
+    },
+    "files/textures/necromancer": {
+      "size": 230471,
+      "crc32": "5c3f7376"
+    },
+    "files/textures/necromancer_black": {
+      "size": 193733,
+      "crc32": "95dd09ab"
+    },
+    "files/textures/nyulsas": {
+      "size": 175874,
+      "crc32": "8b817a3d"
+    },
+    "files/textures/oriaslepke": {
+      "size": 364708,
+      "crc32": "efe86278"
+    },
+    "files/textures/palette": {
+      "size": 17939,
+      "crc32": "9e656cea"
+    },
+    "files/textures/papa": {
+      "size": 109320,
+      "crc32": "b6c636b1"
+    },
+    "files/textures/patkany": {
+      "size": 222458,
+      "crc32": "46fc2152"
+    },
+    "files/textures/pickaxe": {
+      "size": 6139,
+      "crc32": "ea806aa1"
+    },
+    "files/textures/piros_sarkany_boss": {
+      "size": 814067,
+      "crc32": "e63aaf93"
+    },
+    "files/textures/playerbody": {
+      "size": 421505,
+      "crc32": "81313d9c"
+    },
+    "files/textures/playerbodyghost": {
+      "size": 291469,
+      "crc32": "4e16796a"
+    },
+    "files/textures/rak": {
+      "size": 406094,
+      "crc32": "8df626d0"
+    },
+    "files/textures/rak_grey": {
+      "size": 383046,
+      "crc32": "a1868435"
+    },
+    "files/textures/rakboss": {
+      "size": 817779,
+      "crc32": "e34c039e"
+    },
+    "files/textures/raptorboss": {
+      "size": 529875,
+      "crc32": "a96c6efc"
+    },
+    "files/textures/rozsabogar": {
+      "size": 208555,
+      "crc32": "f9ac1580"
+    },
+    "files/textures/rozsabogar_gold": {
+      "size": 232115,
+      "crc32": "5bf77e54"
+    },
+    "files/textures/saman": {
+      "size": 199363,
+      "crc32": "db678867"
+    },
+    "files/textures/saska": {
+      "size": 274190,
+      "crc32": "5705527c"
+    },
+    "files/textures/saskaember": {
+      "size": 375085,
+      "crc32": "5299298a"
+    },
+    "files/textures/savageogre": {
+      "size": 298804,
+      "crc32": "3f1d3d3e"
+    },
+    "files/textures/skeleton": {
+      "size": 125516,
+      "crc32": "a2c06b87"
+    },
+    "files/textures/skeleton_boss": {
+      "size": 336678,
+      "crc32": "36b04710"
+    },
+    "files/textures/skeleton_boss_blue": {
+      "size": 352625,
+      "crc32": "ef38c3a8"
+    },
+    "files/textures/skeleton_boss_ghost": {
+      "size": 236356,
+      "crc32": "17b80126"
+    },
+    "files/textures/smalldeer": {
+      "size": 89576,
+      "crc32": "43b8b6d5"
+    },
+    "files/textures/smallpig": {
+      "size": 88395,
+      "crc32": "478344cf"
+    },
+    "files/textures/smallspider": {
+      "size": 209546,
+      "crc32": "dda9113e"
+    },
+    "files/textures/stealthwoman": {
+      "size": 162112,
+      "crc32": "ba5a77c6"
+    },
+    "files/textures/stonegolem": {
+      "size": 295807,
+      "crc32": "6a18d814"
+    },
+    "files/textures/stonegolembig": {
+      "size": 606316,
+      "crc32": "871f3b46"
+    },
+    "files/textures/swamp_golem": {
+      "size": 301472,
+      "crc32": "308afbd1"
+    },
+    "files/textures/szazlabu": {
+      "size": 179477,
+      "crc32": "d5581476"
+    },
+    "files/textures/szazlabu_diseased": {
+      "size": 191962,
+      "crc32": "523f5046"
+    },
+    "files/textures/tehen": {
+      "size": 229055,
+      "crc32": "5437163a"
+    },
+    "files/textures/troll": {
+      "size": 325966,
+      "crc32": "11d0730e"
+    },
+    "files/textures/twoface": {
+      "size": 201991,
+      "crc32": "73ed81db"
+    },
+    "files/textures/tyuk": {
+      "size": 15603,
+      "crc32": "bd04c06e"
+    },
+    "files/textures/velociraptor": {
+      "size": 241728,
+      "crc32": "5a94325a"
+    },
+    "files/textures/velociraptor_red": {
+      "size": 250351,
+      "crc32": "5cd9dbed"
+    },
+    "files/textures/villager_female_1": {
+      "size": 132839,
+      "crc32": "e6aadcdd"
+    },
+    "files/textures/villager_female_2": {
+      "size": 103152,
+      "crc32": "26abc55a"
+    },
+    "files/textures/villager_female_3": {
+      "size": 149522,
+      "crc32": "d8c2bc79"
+    },
+    "files/textures/villager_female_fat": {
+      "size": 118819,
+      "crc32": "8a0a6cd6"
+    },
+    "files/textures/villager_male_1": {
+      "size": 224018,
+      "crc32": "5e09b969"
+    },
+    "files/textures/villager_male_2": {
+      "size": 145846,
+      "crc32": "8d21128d"
+    },
+    "files/textures/villager_male_3": {
+      "size": 124763,
+      "crc32": "18399d4e"
+    },
+    "files/textures/villager_male_4": {
+      "size": 125149,
+      "crc32": "8343bd57"
+    },
+    "files/textures/villager_male_fat": {
+      "size": 141139,
+      "crc32": "bbdc34db"
+    },
+    "files/textures/void": {
+      "size": 207,
+      "crc32": "23558730"
+    },
+    "files/textures/weapon_bigsword": {
+      "size": 34210,
+      "crc32": "7b07ae61"
+    },
+    "files/textures/weapon_bow": {
+      "size": 28564,
+      "crc32": "46f90ef5"
+    },
+    "files/textures/weapon_crystalstaff": {
+      "size": 34616,
+      "crc32": "c8c35299"
+    },
+    "files/textures/weapon_crystalstaff_black": {
+      "size": 47816,
+      "crc32": "a436935d"
+    },
+    "files/textures/weapon_crystalstaff_red": {
+      "size": 49859,
+      "crc32": "ca7b3fa7"
+    },
+    "files/textures/weapon_crystalstaff_white": {
+      "size": 49442,
+      "crc32": "4d520c24"
+    },
+    "files/textures/weapon_dagger": {
+      "size": 30726,
+      "crc32": "6d5d50d6"
+    },
+    "files/textures/weapon_greataxe": {
+      "size": 45156,
+      "crc32": "ad426b60"
+    },
+    "files/textures/weapon_greataxe_blue": {
+      "size": 44927,
+      "crc32": "9f0165dd"
+    },
+    "files/textures/weapon_greataxe_red": {
+      "size": 56748,
+      "crc32": "3718ebc2"
+    },
+    "files/textures/weapon_skullstaff": {
+      "size": 43066,
+      "crc32": "c8f8e3f4"
+    },
+    "files/textures/weapon_skullsword": {
+      "size": 45945,
+      "crc32": "99cec47f"
+    },
+    "files/textures/weapon_smallsword": {
+      "size": 19821,
+      "crc32": "8b2b96ad"
+    },
+    "files/textures/weapon_smallsword_ghostly": {
+      "size": 15384,
+      "crc32": "3971e1c7"
+    },
+    "files/textures/weapon_specialsword": {
+      "size": 23269,
+      "crc32": "3235c944"
+    },
+    "files/textures/weapon_woodstaff": {
+      "size": 33877,
+      "crc32": "0bc5e239"
+    },
+    "files/textures/weapon_woodstaff_blue": {
+      "size": 48205,
+      "crc32": "421f0e8f"
+    },
+    "files/textures/weapon_woodstaff_green": {
+      "size": 48237,
+      "crc32": "f18ae574"
+    },
+    "files/textures/wear_armor_mas": {
+      "size": 563015,
+      "crc32": "e5dbdd60"
+    },
+    "files/textures/wear_armour": {
+      "size": 403402,
+      "crc32": "2419bf5e"
+    },
+    "files/textures/wear_armour_2": {
+      "size": 437644,
+      "crc32": "93aca071"
+    },
+    "files/textures/wear_armour_2_red": {
+      "size": 436006,
+      "crc32": "8e3749b3"
+    },
+    "files/textures/wear_armour_black": {
+      "size": 370555,
+      "crc32": "dd8a02b8"
+    },
+    "files/textures/wear_armour_blue": {
+      "size": 413650,
+      "crc32": "77982d00"
+    },
+    "files/textures/wear_armour_darkblack": {
+      "size": 385981,
+      "crc32": "bcab726c"
+    },
+    "files/textures/wear_armour_ghostly": {
+      "size": 261562,
+      "crc32": "631b87f3"
+    },
+    "files/textures/wear_blackleather": {
+      "size": 361909,
+      "crc32": "3ea3c270"
+    },
+    "files/textures/wear_crystal": {
+      "size": 247496,
+      "crc32": "25d79c88"
+    },
+    "files/textures/wear_demon": {
+      "size": 324714,
+      "crc32": "02f5849c"
+    },
+    "files/textures/wear_green": {
+      "size": 374069,
+      "crc32": "195d2116"
+    },
+    "files/textures/wear_hunter": {
+      "size": 335159,
+      "crc32": "2a4e4ded"
+    },
+    "files/textures/wear_hunter_black": {
+      "size": 346297,
+      "crc32": "e631dc10"
+    },
+    "files/textures/wear_hunter_red": {
+      "size": 350878,
+      "crc32": "0be64380"
+    },
+    "files/textures/wear_stone": {
+      "size": 291887,
+      "crc32": "6a155b90"
+    },
+    "files/textures/wear_wizard": {
+      "size": 392279,
+      "crc32": "d57a3f1c"
+    },
+    "files/textures/wear_wizard_2": {
+      "size": 427778,
+      "crc32": "f01019a0"
+    },
+    "files/textures/wear_wizard_2_blue": {
+      "size": 430402,
+      "crc32": "cb8150c7"
+    },
+    "files/textures/wear_wizard_blackred": {
+      "size": 339768,
+      "crc32": "e47b822d"
+    },
+    "files/textures/wear_wizard_bluecyan": {
+      "size": 391309,
+      "crc32": "175d0bdd"
+    },
+    "files/textures/wear_wizard_red": {
+      "size": 388190,
+      "crc32": "749f115a"
+    },
+    "files/textures/wear_wizard_white": {
+      "size": 371804,
+      "crc32": "385024b1"
+    },
+    "files/textures/wear_wood": {
+      "size": 271338,
+      "crc32": "caeb21a3"
+    },
+    "files/textures/white_dragon": {
+      "size": 773331,
+      "crc32": "ec2be10f"
+    },
+    "files/textures/widowspiderbig": {
+      "size": 514012,
+      "crc32": "156ce089"
+    },
+    "files/textures/wolf": {
+      "size": 116667,
+      "crc32": "c9d7e110"
+    },
+    "files/textures/wolfbig": {
+      "size": 215931,
+      "crc32": "ae3b9638"
+    },
+    "files/textures/womanhs": {
+      "size": 163950,
+      "crc32": "fc9cea10"
+    },
+    "files/textures/womaninblack": {
+      "size": 104233,
+      "crc32": "441522ff"
+    },
+    "files/textures/womanwg": {
+      "size": 107532,
+      "crc32": "f6c128f0"
+    },
+    "files/textures/zombi": {
+      "size": 136338,
+      "crc32": "dc290fcb"
+    },
+    "files/xml/armor_shieldkerek.xml": {
+      "size": 6380,
+      "crc32": "01c936a3"
+    },
+    "files/xml/armor_shieldromai.xml": {
+      "size": 6431,
+      "crc32": "4ead3dcf"
+    },
+    "files/xml/armor_shieldtower.xml": {
+      "size": 6393,
+      "crc32": "d360938f"
+    },
+    "files/xml/axe.xml": {
+      "size": 2640,
+      "crc32": "623bcf5c"
+    },
+    "files/xml/bear.xml": {
+      "size": 6748,
+      "crc32": "e194ba5f"
+    },
+    "files/xml/bearbig.xml": {
+      "size": 6779,
+      "crc32": "29d82acf"
+    },
+    "files/xml/beetleboss.xml": {
+      "size": 7260,
+      "crc32": "8ff8d00e"
+    },
+    "files/xml/beka.xml": {
+      "size": 6764,
+      "crc32": "076a6009"
+    },
+    "files/xml/bekabig.xml": {
+      "size": 6769,
+      "crc32": "10bdbe68"
+    },
+    "files/xml/bennszulott_ferfi.xml": {
+      "size": 6287,
+      "crc32": "7f0a09d4"
+    },
+    "files/xml/bennszulott_gyerek.xml": {
+      "size": 4853,
+      "crc32": "a2721a83"
+    },
+    "files/xml/bennszulott_no.xml": {
+      "size": 4856,
+      "crc32": "f98b1c3d"
+    },
+    "files/xml/bigdeer.xml": {
+      "size": 6238,
+      "crc32": "13f56de4"
+    },
+    "files/xml/bigpig.xml": {
+      "size": 6686,
+      "crc32": "9a895af5"
+    },
+    "files/xml/bigspider.xml": {
+      "size": 6738,
+      "crc32": "dd25f80f"
+    },
+    "files/xml/bigspiderbig.xml": {
+      "size": 6788,
+      "crc32": "f6b4eab2"
+    },
+    "files/xml/cerapid.xml": {
+      "size": 8523,
+      "crc32": "2ac8d2a2"
+    },
+    "files/xml/claw.xml": {
+      "size": 6335,
+      "crc32": "d5d189ed"
+    },
+    "files/xml/csontvaz_kardfogu.xml": {
+      "size": 7219,
+      "crc32": "691210af"
+    },
+    "files/xml/csontvaz_szarvas.xml": {
+      "size": 7372,
+      "crc32": "25aa49fb"
+    },
+    "files/xml/csontvaz_tricera.xml": {
+      "size": 7354,
+      "crc32": "57f08e13"
+    },
+    "files/xml/demon.xml": {
+      "size": 8557,
+      "crc32": "49da518d"
+    },
+    "files/xml/dragonling.xml": {
+      "size": 6343,
+      "crc32": "7d24d1a1"
+    },
+    "files/xml/effects.xml": {
+      "size": 72404,
+      "crc32": "aac6aa0d"
+    },
+    "files/xml/emberkiserletek.xml": {
+      "size": 9332,
+      "crc32": "61eed5ae"
+    },
+    "files/xml/fonts.xml": {
+      "size": 376757,
+      "crc32": "bab040ad"
+    },
+    "files/xml/fontsold.xml": {
+      "size": 376455,
+      "crc32": "fc8e2a4a"
+    },
+    "files/xml/galamb.xml": {
+      "size": 1425,
+      "crc32": "3d6698b9"
+    },
+    "files/xml/gep.xml": {
+      "size": 30655,
+      "crc32": "9b97bd67"
+    },
+    "files/xml/ghost.xml": {
+      "size": 6433,
+      "crc32": "ef5abebc"
+    },
+    "files/xml/gui.xml": {
+      "size": 120830,
+      "crc32": "a51b23ef"
+    },
+    "files/xml/guixmldata.xml": {
+      "size": 62956,
+      "crc32": "e6bce04a"
+    },
+    "files/xml/gyik.xml": {
+      "size": 7358,
+      "crc32": "15d5e600"
+    },
+    "files/xml/gyikboss.xml": {
+      "size": 7387,
+      "crc32": "c13d095e"
+    },
+    "files/xml/head_mas.xml": {
+      "size": 19809,
+      "crc32": "3653577d"
+    },
+    "files/xml/head_stone.xml": {
+      "size": 19775,
+      "crc32": "e2db7c71"
+    },
+    "files/xml/headwear_armor.xml": {
+      "size": 19748,
+      "crc32": "9dcce55c"
+    },
+    "files/xml/headwear_armour_2.xml": {
+      "size": 19789,
+      "crc32": "b5f14a1d"
+    },
+    "files/xml/headwear_black_leather.xml": {
+      "size": 19878,
+      "crc32": "df5488db"
+    },
+    "files/xml/headwear_green.xml": {
+      "size": 19843,
+      "crc32": "daf8ee44"
+    },
+    "files/xml/headwear_hunter.xml": {
+      "size": 19806,
+      "crc32": "57918a59"
+    },
+    "files/xml/headwear_wizard.xml": {
+      "size": 19955,
+      "crc32": "333192ff"
+    },
+    "files/xml/headwear_wizard_2.xml": {
+      "size": 19848,
+      "crc32": "86341347"
+    },
+    "files/xml/headwear_wood.xml": {
+      "size": 19528,
+      "crc32": "5a01c153"
+    },
+    "files/xml/kacsa.xml": {
+      "size": 6241,
+      "crc32": "3ebd6a7f"
+    },
+    "files/xml/kerning.xml": {
+      "size": 34606,
+      "crc32": "0b293843"
+    },
+    "files/xml/kigyo.xml": {
+      "size": 7214,
+      "crc32": "657bcffa"
+    },
+    "files/xml/kisfiu.xml": {
+      "size": 4853,
+      "crc32": "40d1fdfa"
+    },
+    "files/xml/kislany.xml": {
+      "size": 4853,
+      "crc32": "1ec56706"
+    },
+    "files/xml/kisoreg.xml": {
+      "size": 4893,
+      "crc32": "b96e82e4"
+    },
+    "files/xml/kistehen.xml": {
+      "size": 6549,
+      "crc32": "a88cd1ee"
+    },
+    "files/xml/krokodil.xml": {
+      "size": 7344,
+      "crc32": "59fd4b93"
+    },
+    "files/xml/kullancs.xml": {
+      "size": 6752,
+      "crc32": "7758e8f8"
+    },
+    "files/xml/kullancsbig.xml": {
+      "size": 6757,
+      "crc32": "dd7b0fc8"
+    },
+    "files/xml/lantman.xml": {
+      "size": 6339,
+      "crc32": "b6281665"
+    },
+    "files/xml/larva.xml": {
+      "size": 7220,
+      "crc32": "fa54807e"
+    },
+    "files/xml/larvabig.xml": {
+      "size": 7239,
+      "crc32": "dae473bb"
+    },
+    "files/xml/layer0.xml": {
+      "size": 28582,
+      "crc32": "ce2dd127"
+    },
+    "files/xml/layer0xmldata.xml": {
+      "size": 19624,
+      "crc32": "489d998f"
+    },
+    "files/xml/layer1.xml": {
+      "size": 85035,
+      "crc32": "ef449abb"
+    },
+    "files/xml/layer1xmldata.xml": {
+      "size": 75100,
+      "crc32": "deea6f55"
+    },
+    "files/xml/layer1xmldatasames.xml": {
+      "size": 24089,
+      "crc32": "d2385dbb"
+    },
+    "files/xml/lepkeboss.xml": {
+      "size": 7286,
+      "crc32": "9b58117e"
+    },
+    "files/xml/manoken.xml": {
+      "size": 1158,
+      "crc32": "be1fbc38"
+    },
+    "files/xml/mge.xml": {
+      "size": 8132,
+      "crc32": "a3ae7b7c"
+    },
+    "files/xml/minispider.xml": {
+      "size": 6580,
+      "crc32": "42fdea9a"
+    },
+    "files/xml/necromancer.xml": {
+      "size": 8244,
+      "crc32": "307b1eae"
+    },
+    "files/xml/npcids.xml": {
+      "size": 32218,
+      "crc32": "66728681"
+    },
+    "files/xml/nyulsas.xml": {
+      "size": 7290,
+      "crc32": "053aac0c"
+    },
+    "files/xml/oriaslepke.xml": {
+      "size": 7242,
+      "crc32": "68cbc5c6"
+    },
+    "files/xml/papa.xml": {
+      "size": 4891,
+      "crc32": "dd67f67f"
+    },
+    "files/xml/patkany.xml": {
+      "size": 6724,
+      "crc32": "e388b5ae"
+    },
+    "files/xml/pickaxe.xml": {
+      "size": 2549,
+      "crc32": "1064a270"
+    },
+    "files/xml/piros_sarkany_boss.xml": {
+      "size": 7404,
+      "crc32": "ba58512c"
+    },
+    "files/xml/playerbody.xml": {
+      "size": 19965,
+      "crc32": "21926252"
+    },
+    "files/xml/rak.xml": {
+      "size": 7300,
+      "crc32": "485fedc0"
+    },
+    "files/xml/rakboss.xml": {
+      "size": 7358,
+      "crc32": "037cce77"
+    },
+    "files/xml/raptorboss.xml": {
+      "size": 7428,
+      "crc32": "0b0ac6ca"
+    },
+    "files/xml/rozsabogar.xml": {
+      "size": 7225,
+      "crc32": "a0694d8d"
+    },
+    "files/xml/saman.xml": {
+      "size": 8383,
+      "crc32": "f6937580"
+    },
+    "files/xml/saska.xml": {
+      "size": 7235,
+      "crc32": "91971fc5"
+    },
+    "files/xml/saskaember.xml": {
+      "size": 7242,
+      "crc32": "55a0ea49"
+    },
+    "files/xml/savageogre.xml": {
+      "size": 6824,
+      "crc32": "41afe5ce"
+    },
+    "files/xml/skeleton.xml": {
+      "size": 6272,
+      "crc32": "e6e64aad"
+    },
+    "files/xml/skeleton_boss.xml": {
+      "size": 8154,
+      "crc32": "92f4e46f"
+    },
+    "files/xml/smalldeer.xml": {
+      "size": 6214,
+      "crc32": "a25f2e8d"
+    },
+    "files/xml/smallpig.xml": {
+      "size": 6679,
+      "crc32": "d43c7cca"
+    },
+    "files/xml/smallspider.xml": {
+      "size": 6766,
+      "crc32": "49885b1e"
+    },
+    "files/xml/stealthwoman.xml": {
+      "size": 8203,
+      "crc32": "091d8e99"
+    },
+    "files/xml/stonegolem.xml": {
+      "size": 7238,
+      "crc32": "d2dee361"
+    },
+    "files/xml/stonegolembig.xml": {
+      "size": 7254,
+      "crc32": "cbe64ac3"
+    },
+    "files/xml/szazlabu.xml": {
+      "size": 6759,
+      "crc32": "7e722a3f"
+    },
+    "files/xml/tehen.xml": {
+      "size": 6717,
+      "crc32": "cdf706d7"
+    },
+    "files/xml/troll.xml": {
+      "size": 6753,
+      "crc32": "963bb340"
+    },
+    "files/xml/twoface.xml": {
+      "size": 6823,
+      "crc32": "6bc989da"
+    },
+    "files/xml/tyuk.xml": {
+      "size": 6175,
+      "crc32": "be96c213"
+    },
+    "files/xml/velociraptor.xml": {
+      "size": 7348,
+      "crc32": "ca8a5cfb"
+    },
+    "files/xml/villager_female_1.xml": {
+      "size": 6310,
+      "crc32": "9068d175"
+    },
+    "files/xml/villager_female_2.xml": {
+      "size": 4858,
+      "crc32": "9e458688"
+    },
+    "files/xml/villager_female_fat.xml": {
+      "size": 4856,
+      "crc32": "2c6e0013"
+    },
+    "files/xml/villager_male_1.xml": {
+      "size": 10413,
+      "crc32": "6a5fecf5"
+    },
+    "files/xml/villager_male_2.xml": {
+      "size": 7259,
+      "crc32": "390eb41f"
+    },
+    "files/xml/villager_male_3.xml": {
+      "size": 6505,
+      "crc32": "961d755c"
+    },
+    "files/xml/villager_male_4.xml": {
+      "size": 6445,
+      "crc32": "29642f5a"
+    },
+    "files/xml/villager_male_fat.xml": {
+      "size": 6445,
+      "crc32": "e45679aa"
+    },
+    "files/xml/weapon_bigsword.xml": {
+      "size": 6973,
+      "crc32": "4c98c386"
+    },
+    "files/xml/weapon_bow.xml": {
+      "size": 6843,
+      "crc32": "cf0a2dbc"
+    },
+    "files/xml/weapon_crystalstaff.xml": {
+      "size": 7006,
+      "crc32": "7abbb7d2"
+    },
+    "files/xml/weapon_dagger.xml": {
+      "size": 6331,
+      "crc32": "9dfb0647"
+    },
+    "files/xml/weapon_greataxe.xml": {
+      "size": 6876,
+      "crc32": "f37922dc"
+    },
+    "files/xml/weapon_skullstaff.xml": {
+      "size": 6964,
+      "crc32": "f79220e1"
+    },
+    "files/xml/weapon_skullsword.xml": {
+      "size": 6793,
+      "crc32": "d870c8b7"
+    },
+    "files/xml/weapon_smallsword.xml": {
+      "size": 6452,
+      "crc32": "06fc083f"
+    },
+    "files/xml/weapon_specialsword.xml": {
+      "size": 6454,
+      "crc32": "3300ca1c"
+    },
+    "files/xml/weapon_woodstaff.xml": {
+      "size": 6907,
+      "crc32": "c6ca6cfe"
+    },
+    "files/xml/wear_armor_mas.xml": {
+      "size": 20044,
+      "crc32": "ac2fb241"
+    },
+    "files/xml/wear_armour.xml": {
+      "size": 20062,
+      "crc32": "ac072985"
+    },
+    "files/xml/wear_armour_2.xml": {
+      "size": 20045,
+      "crc32": "bfd32d71"
+    },
+    "files/xml/wear_blackleather.xml": {
+      "size": 20042,
+      "crc32": "ab04090a"
+    },
+    "files/xml/wear_green.xml": {
+      "size": 20033,
+      "crc32": "b76551ca"
+    },
+    "files/xml/wear_hunter.xml": {
+      "size": 20035,
+      "crc32": "133c88ea"
+    },
+    "files/xml/wear_stone.xml": {
+      "size": 20035,
+      "crc32": "f18098e1"
+    },
+    "files/xml/wear_wizard.xml": {
+      "size": 20060,
+      "crc32": "ac4cd252"
+    },
+    "files/xml/wear_wizard_2.xml": {
+      "size": 20044,
+      "crc32": "5e6f2e78"
+    },
+    "files/xml/wear_wood.xml": {
+      "size": 20012,
+      "crc32": "34097144"
+    },
+    "files/xml/wolf.xml": {
+      "size": 6700,
+      "crc32": "f73cf108"
+    },
+    "files/xml/wolfbig.xml": {
+      "size": 6721,
+      "crc32": "1d589acb"
+    },
+    "files/xml/womanhs.xml": {
+      "size": 6794,
+      "crc32": "2d9168fe"
+    },
+    "files/xml/womanwg.xml": {
+      "size": 4893,
+      "crc32": "ddcf712e"
+    },
+    "files/xml/zombi.xml": {
+      "size": 6335,
+      "crc32": "610418fd"
+    }
+  },
+  "maps": [
+    "files/maps/balance.obc.d33map",
+    "files/maps/balrum0.obc.d33map",
+    "files/maps/balrum1.obc.d33map",
+    "files/maps/balrum2.obc.d33map",
+    "files/maps/balrum2underg.obc.d33map",
+    "files/maps/balrum3.obc.d33map",
+    "files/maps/balrum3underg.obc.d33map",
+    "files/maps/balrum4.obc.d33map",
+    "files/maps/balrum4underg.obc.d33map",
+    "files/maps/balrumpalm1.obc.d33map",
+    "files/maps/balrumpassage.obc.d33map",
+    "files/maps/balrumplains1.obc.d33map",
+    "files/maps/barrels.obc.d33map",
+    "files/maps/bearcave01.obc.d33map",
+    "files/maps/beetlecave.obc.d33map",
+    "files/maps/big_stonegolemdungeon.obc.d33map",
+    "files/maps/bodyinhalfdungeon.obc.d33map",
+    "files/maps/caveofthemissmage.obc.d33map",
+    "files/maps/changingcorridors.obc.d33map",
+    "files/maps/completedark.obc.d33map",
+    "files/maps/countdown.obc.d33map",
+    "files/maps/crazyoldwitch.obc.d33map",
+    "files/maps/crypts1.obc.d33map",
+    "files/maps/crystaldungeon01.obc.d33map",
+    "files/maps/darkwood1.obc.d33map",
+    "files/maps/darkwood1cs.obc.d33map",
+    "files/maps/darkwood2.obc.d33map",
+    "files/maps/darkwood3.obc.d33map",
+    "files/maps/darkwood4.obc.d33map",
+    "files/maps/daynascave.obc.d33map",
+    "files/maps/desert1.obc.d33map",
+    "files/maps/desert2.obc.d33map",
+    "files/maps/desert_dung1.obc.d33map",
+    "files/maps/dooropenwithlight.obc.d33map",
+    "files/maps/downthewell.obc.d33map",
+    "files/maps/everchangingwalls.obc.d33map",
+    "files/maps/exploration.obc.d33map",
+    "files/maps/faceyourself.obc.d33map",
+    "files/maps/frogkingnightmare.obc.d33map",
+    "files/maps/frogkingnightmarecs.obc.d33map",
+    "files/maps/frogsswampcave.obc.d33map",
+    "files/maps/ghostbox.obc.d33map",
+    "files/maps/ghostrealm.obc.d33map",
+    "files/maps/goldgolem.obc.d33map",
+    "files/maps/illusionofdanger.obc.d33map",
+    "files/maps/intro.obc.d33map",
+    "files/maps/iseeyou.obc.d33map",
+    "files/maps/islands1.obc.d33map",
+    "files/maps/kingscrypt.obc.d33map",
+    "files/maps/labirinth.obc.d33map",
+    "files/maps/larvadungeon01.obc.d33map",
+    "files/maps/leverdungeon.obc.d33map",
+    "files/maps/lightsdungeon.obc.d33map",
+    "files/maps/lizardcave.obc.d33map",
+    "files/maps/loop.obc.d33map",
+    "files/maps/lowercrypts1.obc.d33map",
+    "files/maps/lowercryptscs.obc.d33map",
+    "files/maps/magetower0.obc.d33map",
+    "files/maps/magetower1.obc.d33map",
+    "files/maps/magetower2.obc.d33map",
+    "files/maps/mainmenu.obc.d33map",
+    "files/maps/nasrusvessel.obc.d33map",
+    "files/maps/oldcoalmine.obc.d33map",
+    "files/maps/oldmine.obc.d33map",
+    "files/maps/onlyarat.obc.d33map",
+    "files/maps/poisongas.obc.d33map",
+    "files/maps/pressureplatepet.obc.d33map",
+    "files/maps/prismdung.obc.d33map",
+    "files/maps/raptorcave.obc.d33map",
+    "files/maps/rebelparty.obc.d33map",
+    "files/maps/reddragonlair.obc.d33map",
+    "files/maps/safeplace.obc.d33map",
+    "files/maps/scarabswarm.obc.d33map",
+    "files/maps/secretmageslibrary.obc.d33map",
+    "files/maps/smallcave.obc.d33map",
+    "files/maps/spiderdungeon01.obc.d33map",
+    "files/maps/spiderdungupper.obc.d33map",
+    "files/maps/spidernightmare.obc.d33map",
+    "files/maps/stonegolemdungeon01.obc.d33map",
+    "files/maps/thevoid.obc.d33map",
+    "files/maps/theyneedfood.obc.d33map",
+    "files/maps/thousandtraps.obc.d33map",
+    "files/maps/topofthetower.obc.d33map",
+    "files/maps/torture.obc.d33map",
+    "files/maps/trailerdragon.obc.d33map",
+    "files/maps/undead1.obc.d33map",
+    "files/maps/undeadlands1.obc.d33map",
+    "files/maps/undergroundcity.obc.d33map",
+    "files/maps/undpathchurch.obc.d33map",
+    "files/maps/wallsnightmare.obc.d33map",
+    "files/maps/watercellar.obc.d33map",
+    "files/maps/wolfcave.obc.d33map"
+  ]
+}
