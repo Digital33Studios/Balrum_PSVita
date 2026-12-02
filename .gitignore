@@ -1,0 +1,9 @@
+prepared/
+Balrum/
+files/
+*.jar
+*.vpk
+*.bin
+*.zip
+*.log
+__pycache__/

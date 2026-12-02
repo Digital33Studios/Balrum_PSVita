@@ -1,8 +1,6 @@
 # BALRUM PS Vita - revised controls
 
-V1.0 alternate control layout (full and standalone editions).
-The original V1.0 packages remain available. The game's title ID and save
-location are unchanged. Use the default keyboard bindings for this layout.
+V1.0 controls. Use the default keyboard bindings for this layout.
 
 ## Movement and interface
 
